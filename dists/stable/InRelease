@@ -6,34 +6,49 @@ Label: Soplos Dev Tools
 Suite: stable
 Codename: stable
 Version: 1.0
-Date: Wed, 18 Nov 2026 21:26:39 UTC
+Date: Sun, 29 Nov 2026 05:50:43 UTC
 Architectures: amd64
 Components: main
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ 8af585213bd596d9e5aa583628e505fd 832 main/binary-amd64/Packages
+ c57e41878ad24390fd7e3d48f67f44f6 550 main/binary-amd64/Packages.gz
  95f36ab9127626b144935a2b4e67e5cd 114 main/binary-amd64/Release
+ 649b5a469cff64b28746c3a81722ea74 21943 main/dep11/Components-amd64.yml
+ 04cda8948290783d0e0018ff0c8c1adf 7455 main/dep11/Components-amd64.yml.gz
+ 2ae83f9e57897ec44e67c86759101cb8 10240 main/dep11/icons-48x48.tar
+ a76292790df46ff642711deea5fd54b9 10240 main/dep11/icons-64x64.tar
+ 4add39b74742cac1911c7ec5fb408ef2 20480 main/dep11/icons-128x128.tar
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ a9d19984fb0e0298831d6c8dda6572d9907a3443 832 main/binary-amd64/Packages
+ d878711a8aab7d429161868f4056ed168f194bc1 550 main/binary-amd64/Packages.gz
  0467d412f41eaf7d5e13f14b16e378cfa908db5e 114 main/binary-amd64/Release
+ 4b6384ec11503d3c2848cc4872c31887c9d4dc45 21943 main/dep11/Components-amd64.yml
+ a387795fd7b5bfd72954bfae60ed42feececd78a 7455 main/dep11/Components-amd64.yml.gz
+ 2dd510576a1ce7c745bd24d3a12d2e8c47d7bc01 10240 main/dep11/icons-48x48.tar
+ 14b5b5fd027c79239198894df9668862b9da398d 10240 main/dep11/icons-64x64.tar
+ 84474a821914ae436b8a2fe5f12a05adabc9b70b 20480 main/dep11/icons-128x128.tar
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ a9567d08d591a27a67e964fb225cd30a148e23d36d1e5c12450638c3df7f570e 832 main/binary-amd64/Packages
+ 883dd372593aed264c67a6c077f0656ad852554f0ee9671ab5a69c1e55f318b5 550 main/binary-amd64/Packages.gz
  ce70de87a73811690e7b014ad4cde84bde92988960812efb36bca9ed017f45c0 114 main/binary-amd64/Release
+ 85abed70ec8e445151fd291468141572a81b8cf5a4f49762b5f65aaa403a1f06 21943 main/dep11/Components-amd64.yml
+ 7851f3268adcf2e5f7cb9e04ece51785d2c64ec8e13a28e444e20ccdc39824ae 7455 main/dep11/Components-amd64.yml.gz
+ ba249434f74facc113879637c22796087044d317006d5d0c68a35e0f01291879 10240 main/dep11/icons-48x48.tar
+ a3b5ca719bb725dddd9707291191b1f9247829bc55b29bb994e65c98e13a2bce 10240 main/dep11/icons-64x64.tar
+ 3bbe3135bfb70c032b662c1c807a33ea6a7da75810a8057e6ce735d794edf331 20480 main/dep11/icons-128x128.tar
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEcr7Rbb0rkoNNC7FkaFltYrT36EIFAmr+GA8ACgkQaFltYrT3
-6EI6JQ/+PEYcwjENWHwRlD9SOxhIyvXoAC+MgciBklXH5g9ErCaGXOMn+DpzyVzo
-FBp+ANmlKDwc4mzQW1iqnVFFbAZpttifKWcCeg+5Z40tihDyic9bBStqxlzU8bQ5
-AXuM5elA9u/1G/OpOAzkHwEUpIpCXG0Hp1Xq4m1tdGIfh7G9fX/TZ7NI8QErTSKg
-jxflxnC6P3Q/XeYf9EuBcJCCTWF4Rwkl+SkVXKuEHsuW9IXFp79bINchdBdP3SE7
-J/CeZZsDp+sXLxsHn4U1kWoy94hP7e/M8iS1Fnj7KONKiyjJwZLcW4Ha3cEefl3p
-4AM3oSUtqcVJfjlhFRqfZO+TU54uwd3Sy71OCM7KP5CQx3dlqZG6FU+pY1EM8SsE
-JPPvV6gFIArNBDzEQa0hj7fq4OiVL2xsKbdNuNpPh6fYogiCdY4fR3rPM2Qe44G9
-dAvAfelqXXchRCN6Obt0iich4JCdFRdEsmrWYGJdcYG1DJMFR4Ltb4FJYwjmwHXV
-11W0bn0mbSDRVbTIPZRtWNKUAgr/4FiwMnYOUDFgNKuiLXT7zg8nIvktVXaLioy6
-wgcVArVywlQKvT4DHVhSHPh2YaIhzwN0hT1m7VabJS0ld5nS1AC1GAp0bc/bVQnM
-vzr8z4DrdVZDvpt+ZrLeBdF4Am5PdJEqbNUaE/aj9m63dY7Qiao=
-=pdD6
+iQIzBAEBCgAdFiEEcr7Rbb0rkoNNC7FkaFltYrT36EIFAmsLvTQACgkQaFltYrT3
+6ELU/w/+JQNi6rvF3LmBn246pSQKERixRwNncXRnKtD+wY/fGiwhH7MTi/CkauNl
+JqREOghUah95V0DxPK7J1IC2k3Za6EBPUt7MHsmgOPcR03HVYEkE2E+spBx8H+1I
+7hs2nAVgDnpN9gNLQiqiOBdXn5HWGWohMUGM0ImybVW9EZvEsizM8fim90QEGKYk
+20GtfCVTt5hhkh2tX5fiXnWZiCP/30id8ihdkXRHXXVSDMa6PYRE0oyCdM/hcm7J
+v8QDbtj+4HO3/8n1aRgKN9HEEY8jjC0Tt9z8XO1VoHV1JLdSGcubYBZHf41yBSkL
+TSWTyyoWf5LwiWtkHhSfzcqGb6FXpoG+LkWYiIvoTWbqVDSiQNsNFwO9bAjb+crf
+zkWHdqK3sc2jSN06mVyvzesJvWIpV02aNRydyXio/4cjfNwp+k1hT3olcz0OTWVe
+sT01lymdJUgyLfTrBnIvMyB7RpBq5NAET5GHha6qiz2OR4Z6SZWeNh27473jA5Ub
+eKHST1LWFdMFnr/Tj7uvPQg88e1nQeJY6N+UKplIC4FoX8DcMTW4WWe7Evrncz0R
+SXQGcsjvCzHSejWViGMj7CxSskLaRvTVZleqJhnapGFV8IwJqwb6/CtKrd0WSvac
+CKhDvSZEVagXl0RkZpdjzm2Y+PwR06JS53lEm+reSKPB2gvdqCY=
+=Ms/8
 -----END PGP SIGNATURE-----

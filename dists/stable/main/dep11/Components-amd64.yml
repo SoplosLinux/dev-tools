@@ -1,0 +1,227 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: "Soplos Dev Tools"
+MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
+Time: 20261129T055043
+---
+Type: desktop-application
+ID: "org.soplos.repomanager"
+Package: "soplos-repo-manager"
+Name:
+  C: "Soplos Repo Manager"
+Summary:
+  C: "Build, check and publish APT repositories"
+  de: "APT-Paketquellen erstellen, prüfen und veröffentlichen"
+  es: "Crea, comprueba y publica repositorios APT"
+  fr: "Créer, vérifier et publier des dépôts APT"
+  it: "Crea, verifica e pubblica repository APT"
+  pt: "Criar, verificar e publicar repositórios APT"
+  ro: "Creează, verifică și publică depozite APT"
+  ru: "Создание, проверка и публикация репозиториев APT"
+Description:
+  C: "<p>Soplos Repo Manager keeps APT repositories, signed with GPG and published on GitHub: it builds Debian packages, checks them before they are published, adds them to one repository or to several at once, and makes the data software centers read. A team can send packages for review, and the administrator of the repository accepts or rejects them.</p><ul><li>Adds whole folders of packages, gone through with every folder inside, to several repositories at once</li><li>Makes the AppStream data of the repository from the packages themselves, so the program shows in software centers</li><li>Builds packages from a program, with its menu entry, its icon and its metainfo, and checks any package before it is published</li><li>Keeps the GPG keys that sign the repositories, and the GitHub tokens only in the keyring of the system</li></ul>"
+  de: "<p>Soplos Repo Manager pflegt APT-Paketquellen, mit GPG signiert und auf GitHub veröffentlicht: Es erstellt Debian-Pakete, prüft sie vor der Veröffentlichung, fügt sie einer oder mehreren Paketquellen gleichzeitig hinzu und erzeugt die Daten, die Softwarecenter lesen. Ein Team kann Pakete zur Prüfung senden, und der Verantwortliche der Paketquelle nimmt sie an oder lehnt sie ab.</p><ul><li>Fügt ganze Paketordner samt Unterordnern mehreren Paketquellen gleichzeitig hinzu</li><li>Erzeugt die AppStream-Daten der Paketquelle aus den Paketen selbst, damit die Programme in Softwarecentern erscheinen</li><li>Erstellt Pakete aus einem Programm, mit Menüeintrag, Symbol und Metainfo, und prüft jedes Paket vor der Veröffentlichung</li><li>Verwaltet die GPG-Schlüssel, die die Paketquellen signieren, und bewahrt GitHub-Token nur im Schlüsselbund des Systems auf</li></ul>"
+  es: "<p>Soplos Repo Manager mantiene repositorios APT firmados con GPG y publicados en GitHub: crea paquetes Debian, los comprueba antes de publicarlos, los añade a uno o a varios repositorios a la vez y genera los datos que leen las tiendas de software. Un equipo puede enviar paquetes a revisión, y el responsable del repositorio los acepta o los rechaza.</p><ul><li>Añade carpetas enteras de paquetes, recorridas con todas sus subcarpetas, a varios repositorios a la vez</li><li>Genera los datos AppStream del repositorio a partir de los propios paquetes, para que los programas salgan en las tiendas</li><li>Crea paquetes a partir de un programa, con su entrada de menú, su icono y su metainfo, y comprueba cualquier paquete antes de publicarlo</li><li>Gestiona las claves GPG que firman los repositorios, y guarda los tokens de GitHub solo en el llavero del sistema</li></ul>"
+  fr: "<p>Soplos Repo Manager entretient des dépôts APT signés avec GPG et publiés sur GitHub : il crée des paquets Debian, les vérifie avant de les publier, les ajoute à un ou plusieurs dépôts à la fois et produit les données que lisent les logithèques. Une équipe peut envoyer des paquets pour révision, et le responsable du dépôt les accepte ou les refuse.</p><ul><li>Ajoute des dossiers entiers de paquets, parcourus avec tous leurs sous-dossiers, à plusieurs dépôts à la fois</li><li>Produit les données AppStream du dépôt à partir des paquets eux-mêmes, pour que les programmes apparaissent dans les logithèques</li><li>Crée des paquets à partir d’un programme, avec son entrée de menu, son icône et ses métadonnées, et vérifie tout paquet avant de le publier</li><li>Gère les clés GPG qui signent les dépôts, et garde les jetons GitHub uniquement dans le trousseau du système</li></ul>"
+  it: "<p>Soplos Repo Manager gestisce repository APT firmati con GPG e pubblicati su GitHub: crea pacchetti Debian, li verifica prima di pubblicarli, li aggiunge a uno o a più repository insieme e genera i dati che leggono i software center. Un team può inviare pacchetti in revisione, e il responsabile del repository li accetta o li rifiuta.</p><ul><li>Aggiunge intere cartelle di pacchetti, con tutte le sottocartelle, a più repository insieme</li><li>Genera i dati AppStream del repository dai pacchetti stessi, perché i programmi compaiano nei software center</li><li>Crea pacchetti da un programma, con voce di menu, icona e metainfo, e verifica qualsiasi pacchetto prima di pubblicarlo</li><li>Gestisce le chiavi GPG che firmano i repository, e conserva i token GitHub solo nel portachiavi del sistema</li></ul>"
+  pt: "<p>O Soplos Repo Manager mantém repositórios APT assinados com GPG e publicados no GitHub: cria pacotes Debian, verifica-os antes de os publicar, adiciona-os a um ou a vários repositórios de uma vez e gera os dados que as lojas de software leem. Uma equipa pode enviar pacotes para revisão, e o responsável do repositório aceita-os ou rejeita-os.</p><ul><li>Adiciona pastas inteiras de pacotes, percorridas com todas as subpastas, a vários repositórios de uma vez</li><li>Gera os dados AppStream do repositório a partir dos próprios pacotes, para os programas aparecerem nas lojas de software</li><li>Cria pacotes a partir de um programa, com a sua entrada de menu, o seu ícone e a sua metainfo, e verifica qualquer pacote antes de o publicar</li><li>Gere as chaves GPG que assinam os repositórios, e guarda os tokens do GitHub apenas no porta-chaves do sistema</li></ul>"
+  ro: "<p>Soplos Repo Manager întreține depozite APT semnate cu GPG și publicate pe GitHub: creează pachete Debian, le verifică înainte de publicare, le adaugă în unul sau mai multe depozite deodată și generează datele citite de centrele de software. O echipă poate trimite pachete spre examinare, iar responsabilul depozitului le acceptă sau le respinge.</p><ul><li>Adaugă dosare întregi de pachete, cu toate subdosarele, în mai multe depozite deodată</li><li>Generează datele AppStream ale depozitului din pachetele înseși, ca programele să apară în centrele de software</li><li>Creează pachete dintr-un program, cu intrarea de meniu, pictograma și metainfo, și verifică orice pachet înainte de publicare</li><li>Gestionează cheile GPG care semnează depozitele și păstrează tokenurile GitHub doar în portcheiul sistemului</li></ul>"
+  ru: "<p>Soplos Repo Manager ведёт репозитории APT, подписанные GPG и опубликованные на GitHub: создаёт пакеты Debian, проверяет их перед публикацией, добавляет в один или сразу в несколько репозиториев и формирует данные, которые читают центры приложений. Команда может отправлять пакеты на проверку, а ответственный за репозиторий принимает или отклоняет их.</p><ul><li>Добавляет целые папки пакетов со всеми вложенными папками сразу в несколько репозиториев</li><li>Формирует данные AppStream репозитория из самих пакетов, чтобы программы появлялись в центрах приложений</li><li>Создаёт пакеты из программы с пунктом меню, значком и metainfo и проверяет любой пакет перед публикацией</li><li>Управляет ключами GPG, которыми подписаны репозитории, и хранит токены GitHub только в связке ключей системы</li></ul>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-repo-manager-3.0/issues"
+Categories:
+  - "Development"
+  - "System"
+Icon:
+  cached:
+    - name: "soplos-repo-manager.png"
+      width: 48
+      height: 48
+    - name: "soplos-repo-manager.png"
+      width: 64
+      height: 64
+    - name: "soplos-repo-manager.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-repo-manager/icons/48x48/soplos-repo-manager.png"
+      width: 48
+      height: 48
+    - url: "soplos-repo-manager/icons/64x64/soplos-repo-manager.png"
+      width: 64
+      height: 64
+    - url: "soplos-repo-manager/icons/128x128/soplos-repo-manager.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-repo-manager.desktop"
+Provides:
+  binaries:
+    - "soplos-repo-manager"
+Screenshots:
+  - default: true
+    caption:
+      C: "The repositories, each with its signing key, its packages and where it is published"
+      de: "Die Paketquellen, jede mit ihrem Signierschlüssel, ihren Paketen und ihrem Veröffentlichungsort"
+      es: "Los repositorios, cada uno con su clave de firma, sus paquetes y dónde se publica"
+      fr: "Les dépôts, chacun avec sa clé de signature, ses paquets et l’endroit où il est publié"
+      it: "I repository, ognuno con la sua chiave di firma, i suoi pacchetti e dove è pubblicato"
+      pt: "Os repositórios, cada um com a sua chave de assinatura, os seus pacotes e onde é publicado"
+      ro: "Depozitele, fiecare cu cheia de semnare, pachetele și locul unde este publicat"
+      ru: "Репозитории, каждый со своим ключом подписи, пакетами и местом публикации"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot01.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "The packages of a repository"
+      de: "Die Pakete einer Paketquelle"
+      es: "Los paquetes de un repositorio"
+      fr: "Les paquets d’un dépôt"
+      it: "I pacchetti di un repository"
+      pt: "Os pacotes de um repositório"
+      ro: "Pachetele unui depozit"
+      ru: "Пакеты репозитория"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot02.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "The review before adding: what is new, what is upgraded and what is already there"
+      de: "Die Prüfung vor dem Hinzufügen: was neu ist, was aktualisiert wird und was schon da ist"
+      es: "La revisión antes de añadir: lo nuevo, lo que se actualiza y lo que ya estaba"
+      fr: "La révision avant l’ajout : ce qui est nouveau, ce qui est mis à jour et ce qui existe déjà"
+      it: "La revisione prima di aggiungere: cosa è nuovo, cosa si aggiorna e cosa c’è già"
+      pt: "A revisão antes de adicionar: o que é novo, o que é atualizado e o que já existe"
+      ro: "Examinarea înainte de adăugare: ce este nou, ce se actualizează și ce există deja"
+      ru: "Проверка перед добавлением: что новое, что обновляется и что уже есть"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot03.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Building a package from a program, with its desktop integration"
+      de: "Ein Paket aus einem Programm erstellen, mit Desktop-Integration"
+      es: "Crear un paquete a partir de un programa, con su integración en el escritorio"
+      fr: "Créer un paquet à partir d’un programme, avec son intégration au bureau"
+      it: "Creare un pacchetto da un programma, con l’integrazione nel desktop"
+      pt: "Criar um pacote a partir de um programa, com a integração no ambiente de trabalho"
+      ro: "Crearea unui pachet dintr-un program, cu integrarea în desktop"
+      ru: "Создание пакета из программы с интеграцией в рабочий стол"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot04.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Checking packages before they are published"
+      de: "Pakete vor der Veröffentlichung prüfen"
+      es: "Comprobar paquetes antes de publicarlos"
+      fr: "Vérifier des paquets avant de les publier"
+      it: "Verificare i pacchetti prima di pubblicarli"
+      pt: "Verificar pacotes antes de os publicar"
+      ro: "Verificarea pachetelor înainte de publicare"
+      ru: "Проверка пакетов перед публикацией"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot05.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "The proposals the team sends, to accept or reject"
+      de: "Die Vorschläge des Teams, zum Annehmen oder Ablehnen"
+      es: "Las propuestas que envía el equipo, para aceptarlas o rechazarlas"
+      fr: "Les propositions envoyées par l’équipe, à accepter ou à refuser"
+      it: "Le proposte inviate dal team, da accettare o rifiutare"
+      pt: "As propostas enviadas pela equipa, para aceitar ou rejeitar"
+      ro: "Propunerile trimise de echipă, de acceptat sau de respins"
+      ru: "Предложения команды, которые можно принять или отклонить"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot06.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Sending packages to a repository for review"
+      de: "Pakete zur Prüfung an eine Paketquelle senden"
+      es: "Enviar paquetes a un repositorio para su revisión"
+      fr: "Envoyer des paquets à un dépôt pour révision"
+      it: "Inviare pacchetti a un repository per la revisione"
+      pt: "Enviar pacotes para um repositório para revisão"
+      ro: "Trimiterea pachetelor spre examinare într-un depozit"
+      ru: "Отправка пакетов в репозиторий на проверку"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot07.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "The destinations proposals are sent to"
+      de: "Die Ziele, an die Vorschläge gesendet werden"
+      es: "Los destinos a los que se envían las propuestas"
+      fr: "Les destinations auxquelles les propositions sont envoyées"
+      it: "Le destinazioni a cui si inviano le proposte"
+      pt: "Os destinos para onde as propostas são enviadas"
+      ro: "Destinațiile la care sunt trimise propunerile"
+      ru: "Цели, куда отправляются предложения"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot08.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "The GPG keys that sign the repositories"
+      de: "Die GPG-Schlüssel, die die Paketquellen signieren"
+      es: "Las claves GPG que firman los repositorios"
+      fr: "Les clés GPG qui signent les dépôts"
+      it: "Le chiavi GPG che firmano i repository"
+      pt: "As chaves GPG que assinam os repositórios"
+      ro: "Cheile GPG care semnează depozitele"
+      ru: "Ключи GPG, которыми подписаны репозитории"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot09.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Emptying a repository, or resetting its history"
+      de: "Eine Paketquelle leeren oder ihren Verlauf zurücksetzen"
+      es: "Vaciar un repositorio o reiniciar su historial"
+      fr: "Vider un dépôt ou réinitialiser son historique"
+      it: "Svuotare un repository o azzerarne la cronologia"
+      pt: "Esvaziar um repositório ou reiniciar o seu histórico"
+      ro: "Golirea unui depozit sau resetarea istoricului său"
+      ru: "Очистка репозитория или сброс его истории"
+    source-image:
+      url: "soplos-repo-manager/screenshots/screenshot10.png"
+      width: 1000
+      height: 700
+Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1795910400
+    description:
+      C: "<p>Packages, Check and Send share a large drop zone that covers the section of the page while files are dragged over the window and says what dropping there does.</p>"
+      de: "<p>Pakete, Prüfen und Senden teilen sich eine große Ablagezone, die beim Ziehen von Dateien den Inhaltsbereich der Seite bedeckt und angibt, was das Ablegen bewirkt.</p>"
+      es: "<p>Paquetes, Validar y Enviar comparten una zona de soltar grande que cubre la sección de la página mientras se arrastran archivos e indica qué se hará al soltarlos.</p>"
+      fr: "<p>Paquets, Vérifier et Envoyer partagent une grande zone de dépôt qui couvre la section de la page pendant que des fichiers sont glissés et indique ce que fera le dépôt.</p>"
+      it: "<p>Pacchetti, Controlla e Invia condividono una grande area di rilascio che copre la sezione della pagina mentre si trascinano i file e indica cosa succede al rilascio.</p>"
+      pt: "<p>Pacotes, Validar e Enviar partilham uma grande zona de largada que cobre a secção da página enquanto se arrastam ficheiros e indica o que acontece ao largá-los.</p>"
+      ro: "<p>Pachete, Validare și Trimitere au aceeași zonă mare de plasare, care acoperă secțiunea paginii în timp ce se trag fișiere și arată ce se întâmplă la eliberare.</p>"
+      ru: "<p>Страницы «Пакеты», «Проверка» и «Отправка» получили общую большую зону перетаскивания: она закрывает раздел страницы, пока перетаскиваются файлы, и показывает, что произойдёт, когда их отпустить.</p>"
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1794960000
+    description:
+      C: "<p>First version of the rewrite, which joins Soplos Repo Manager and Soplos Packager in one program. Repositories signed with GPG and published on GitHub one change at a time, packages added from whole folders to several repositories at once, AppStream data made from the packages, Build and Check pages, proposals from a team, and GitHub tokens kept only in the keyring of the system.</p>"
+      de: "<p>Erste Version der Neuentwicklung, die Soplos Repo Manager und Soplos Packager in einem Programm vereint. Mit GPG signierte Repositorys, Änderung für Änderung auf GitHub veröffentlicht, Pakete aus ganzen Ordnern in mehrere Repositorys gleichzeitig, aus den Paketen erzeugte AppStream-Daten, die Seiten Paketbau und Prüfen, Vorschläge eines Teams und GitHub-Token nur im Schlüsselbund des Systems.</p>"
+      es: "<p>Primera versión de la reescritura, que une Soplos Repo Manager y Soplos Packager en un solo programa. Repositorios firmados con GPG y publicados en GitHub cambio a cambio, paquetes añadidos desde carpetas enteras a varios repositorios a la vez, datos AppStream generados a partir de los paquetes, páginas Empaquetar y Validar, propuestas de un equipo y tokens de GitHub guardados solo en el llavero del sistema.</p>"
+      fr: "<p>Première version de la réécriture, qui réunit Soplos Repo Manager et Soplos Packager en un seul programme. Dépôts signés avec GPG et publiés sur GitHub un changement à la fois, paquets ajoutés depuis des dossiers entiers à plusieurs dépôts à la fois, données AppStream générées à partir des paquets, pages Construire et Vérifier, propositions d’une équipe et jetons GitHub conservés uniquement dans le trousseau du système.</p>"
+      it: "<p>Prima versione della riscrittura, che unisce Soplos Repo Manager e Soplos Packager in un solo programma. Repository firmati con GPG e pubblicati su GitHub una modifica alla volta, pacchetti aggiunti da cartelle intere a più repository insieme, dati AppStream generati dai pacchetti, pagine Pacchettizza e Controlla, proposte di un team e token di GitHub conservati solo nel portachiavi del sistema.</p>"
+      pt: "<p>Primeira versão da reescrita, que junta o Soplos Repo Manager e o Soplos Packager num só programa. Repositórios assinados com GPG e publicados no GitHub uma alteração de cada vez, pacotes adicionados de pastas inteiras a vários repositórios ao mesmo tempo, dados AppStream gerados a partir dos pacotes, páginas Empacotar e Validar, propostas de uma equipa e tokens do GitHub guardados apenas no porta-chaves do sistema.</p>"
+      ro: "<p>Prima versiune a rescrierii, care reunește Soplos Repo Manager și Soplos Packager într-un singur program. Depozite semnate cu GPG și publicate pe GitHub câte o modificare, pachete adăugate din dosare întregi în mai multe depozite deodată, date AppStream generate din pachete, paginile de împachetare și validare, propuneri de la o echipă și token-uri GitHub păstrate doar în inelul de chei al sistemului.</p>"
+      ru: "<p>Первая версия переписанной программы, объединяющей Soplos Repo Manager и Soplos Packager. Репозитории с подписью GPG, публикуемые на GitHub по одному изменению, добавление пакетов из целых папок сразу в несколько репозиториев, данные AppStream, создаваемые из пакетов, страницы сборки и проверки, предложения команды и токены GitHub, хранящиеся только в связке ключей системы.</p>"
+ContentRating:
+  oars-1.1: {}
