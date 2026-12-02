@@ -1,17 +1,17 @@
 Package: soplos-repo-manager
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 9451
+Installed-Size: 9672
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: dpkg-dev, gnupg, git, reprepro, curl, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: devel
-Filename: pool/main/s/soplos-repo-manager/soplos-repo-manager_3.0.0-1_amd64.deb
-Size: 4949652
-SHA256: af941c07f69dcae672514157b896f65426e2bb875245093c7a51720c530c46ae
-SHA1: b82cf7822bd7f8d779bf02df66d28a463a4e9409
-MD5sum: fee36e848d872ff05c99efb9111638e6
+Filename: pool/main/s/soplos-repo-manager/soplos-repo-manager_3.0.0-2_amd64.deb
+Size: 5134984
+SHA256: 942c7b11a57b223fe4e95bb101c36309b78f86a3e87f9df7ac1fea920347f3b2
+SHA1: 1b3fab24f8263fbb119c003d10c88cc2d74e3dc1
+MD5sum: ca7504eca161540989e27aed876fbf5e
 Description: Build, check and publish APT repositories
  Soplos Repo Manager builds Debian packages, checks them and publishes them in APT repositories, signed with GPG, on Git platforms, hostings and servers. A team can send packages for review and the administrator of the repository accepts them.
 
