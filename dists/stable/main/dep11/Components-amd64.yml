@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261202T140954
+Time: 20261207T002611
 ---
 Type: desktop-application
 ID: "org.soplos.repomanager"
