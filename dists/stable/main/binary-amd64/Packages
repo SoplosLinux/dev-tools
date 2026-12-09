@@ -1,35 +1,35 @@
 Package: soplos-iso-builder
-Version: 3.0.0~3-alpha
+Version: 3.0.0
 Architecture: amd64
-Installed-Size: 9947
+Installed-Size: 9950
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, sudo, rsync, dracut, squashfs-tools, grub-common, grub-pc-bin, grub-efi-amd64-bin, xorriso, mtools, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: dconf-cli
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-iso-builder/soplos-iso-builder_3.0.0~3-alpha_amd64.deb
-Size: 3432640
-SHA256: 2fd2e5e0d6b404fa355f738357ed4f107d6d44103feaabdba8f490a375b4f84c
-SHA1: 42d43be29b081692329d8f0bd6621ebd791c18d3
-MD5sum: 43afddb6a4607a051ab24835c476d622
+Filename: pool/main/s/soplos-iso-builder/soplos-iso-builder_3.0.0_amd64.deb
+Size: 4746210
+SHA256: 5bf8acc9df9053e36b01462a66fbd8ab90f4e55cf04fcf7066d77e6fcf85a40c
+SHA1: 5fb3100d06d7d4ddb8259b0fb5b94ba27a37f667
+MD5sum: b18b59ccf2d0ba9076f0354cee2b58d6
 Description: Build a live ISO of Soplos Linux
  Soplos ISO Builder turns a Soplos Linux installed in a virtual machine into a live ISO, step by step: it checks the system, makes the initrd of the live session, copies and cleans the system, and builds the squashfs and the ISO.
 
 Package: soplos-repo-manager
-Version: 3.0.0-3
+Version: 3.0.0-4
 Architecture: amd64
-Installed-Size: 9762
+Installed-Size: 9767
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: dpkg-dev, gnupg, git, reprepro, curl, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: devel
-Filename: pool/main/s/soplos-repo-manager/soplos-repo-manager_3.0.0-3_amd64.deb
-Size: 5236616
-SHA256: a44c2c82d32e3fbf3a75bb24022d90e7a7d24d65a673d21415d2d81a2ab39924
-SHA1: d8ea4801da0484fbe799c4a22795ad67af6c0e55
-MD5sum: 0ca143fad0b7ca43f8e0ff67a94bf553
+Filename: pool/main/s/soplos-repo-manager/soplos-repo-manager_3.0.0-4_amd64.deb
+Size: 5239372
+SHA256: 1d1bc490196a4a22a9cfd8984bd6d9e6c26c043407dcdaf33b98db7e3fac4afc
+SHA1: f26386a53ed58c08292d33c827d79aeae93cae81
+MD5sum: 575984b26ced9b71da907dcd8fc81330
 Description: Build, check and publish APT repositories
  Soplos Repo Manager builds Debian packages, checks them and publishes them in APT repositories, signed with GPG, on Git platforms, hostings and servers. A team can send packages for review and the administrator of the repository accepts them.
 
