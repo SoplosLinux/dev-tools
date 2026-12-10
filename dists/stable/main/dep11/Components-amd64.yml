@@ -3,7 +3,237 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261209T130809
+Time: 20261210T142918
+---
+Type: desktop-application
+ID: "org.soplos.isobuilder"
+Package: "soplos-iso-builder"
+Name:
+  C: "Soplos ISO Builder"
+Summary:
+  C: "Build a live ISO of Soplos Linux"
+  de: "Eine Live-ISO von Soplos Linux erstellen"
+  es: "Crea una ISO live de Soplos Linux"
+  fr: "Créer une ISO live de Soplos Linux"
+  it: "Crea un’ISO live di Soplos Linux"
+  pt: "Criar uma ISO live do Soplos Linux"
+  ro: "Creează un ISO live de Soplos Linux"
+  ru: "Сборка live-образа ISO Soplos Linux"
+Description:
+  C: "<p>Soplos ISO Builder turns a Soplos Linux installed in a virtual machine into a live ISO, step by step: it checks the system, makes the initrd of the live session, copies and cleans the system, and builds the squashfs and the ISO.</p><ul><li>Checks the system and offers to fix what is missing, after a confirmation and with the commands in view</li><li>Editions Boro, Tyron and Tyson built in, and new editions made from a form</li><li>Interface in eight languages, with light and dark theme</li></ul>"
+  de: "<p>Soplos ISO Builder macht aus einem in einer virtuellen Maschine installierten Soplos Linux Schritt für Schritt eine Live-ISO: Es prüft das System, erzeugt die Initrd der Live-Sitzung, kopiert und bereinigt das System und baut das Squashfs und die ISO.</p><ul><li>Prüft das System und bietet an, Fehlendes nach Bestätigung zu beheben, mit sichtbaren Befehlen</li><li>Die Editionen Boro, Tyron und Tyson sind enthalten, neue Editionen entstehen über ein Formular</li><li>Oberfläche in acht Sprachen, mit hellem und dunklem Design</li></ul>"
+  es: "<p>Soplos ISO Builder convierte un Soplos Linux instalado en una máquina virtual en una ISO live, paso a paso: comprueba el sistema, genera el initrd de la sesión live, copia y limpia el sistema y construye el squashfs y la ISO.</p><ul><li>Comprueba el sistema y ofrece arreglar lo que falta, tras una confirmación y con las órdenes a la vista</li><li>Ediciones Boro, Tyron y Tyson incluidas, y ediciones nuevas creadas desde un formulario</li><li>Interfaz en ocho idiomas, con tema claro y oscuro</li></ul>"
+  fr: "<p>Soplos ISO Builder transforme un Soplos Linux installé dans une machine virtuelle en une ISO live, étape par étape : il vérifie le système, crée l’initrd de la session live, copie et nettoie le système, puis construit le squashfs et l’ISO.</p><ul><li>Vérifie le système et propose de corriger ce qui manque, après confirmation et avec les commandes affichées</li><li>Éditions Boro, Tyron et Tyson intégrées, et nouvelles éditions créées à partir d’un formulaire</li><li>Interface en huit langues, avec thème clair et sombre</li></ul>"
+  it: "<p>Soplos ISO Builder trasforma un Soplos Linux installato in una macchina virtuale in un’ISO live, passo dopo passo: controlla il sistema, crea l’initrd della sessione live, copia e pulisce il sistema e costruisce lo squashfs e l’ISO.</p><ul><li>Controlla il sistema e propone di correggere ciò che manca, dopo una conferma e con i comandi in vista</li><li>Edizioni Boro, Tyron e Tyson incluse, e nuove edizioni create da un modulo</li><li>Interfaccia in otto lingue, con tema chiaro e scuro</li></ul>"
+  pt: "<p>O Soplos ISO Builder transforma um Soplos Linux instalado numa máquina virtual numa ISO live, passo a passo: verifica o sistema, cria o initrd da sessão live, copia e limpa o sistema e constrói o squashfs e a ISO.</p><ul><li>Verifica o sistema e propõe corrigir o que falta, após confirmação e com os comandos à vista</li><li>Edições Boro, Tyron e Tyson incluídas, e novas edições criadas a partir de um formulário</li><li>Interface em oito idiomas, com tema claro e escuro</li></ul>"
+  ro: "<p>Soplos ISO Builder transformă un Soplos Linux instalat într-o mașină virtuală într-un ISO live, pas cu pas: verifică sistemul, creează initrd-ul sesiunii live, copiază și curăță sistemul și construiește squashfs-ul și ISO-ul.</p><ul><li>Verifică sistemul și propune să repare ce lipsește, după o confirmare și cu comenzile la vedere</li><li>Edițiile Boro, Tyron și Tyson incluse și ediții noi create dintr-un formular</li><li>Interfață în opt limbi, cu temă luminoasă și întunecată</li></ul>"
+  ru: "<p>Soplos ISO Builder шаг за шагом превращает Soplos Linux, установленный в виртуальной машине, в live-образ ISO: проверяет систему, создаёт initrd live-сеанса, копирует и очищает систему, собирает squashfs и ISO.</p><ul><li>Проверяет систему и предлагает исправить недостающее после подтверждения, показывая команды</li><li>Встроенные редакции Boro, Tyron и Tyson и создание новых редакций через форму</li><li>Интерфейс на восьми языках, светлая и тёмная темы</li></ul>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-iso-builder/issues"
+Categories:
+  - "System"
+Icon:
+  cached:
+    - name: "soplos-iso-builder.png"
+      width: 48
+      height: 48
+    - name: "soplos-iso-builder.png"
+      width: 64
+      height: 64
+    - name: "soplos-iso-builder.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-iso-builder/icons/48x48/soplos-iso-builder.png"
+      width: 48
+      height: 48
+    - url: "soplos-iso-builder/icons/64x64/soplos-iso-builder.png"
+      width: 64
+      height: 64
+    - url: "soplos-iso-builder/icons/128x128/soplos-iso-builder.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-iso-builder.desktop"
+Provides:
+  binaries:
+    - "soplos-iso-builder"
+Screenshots:
+  - default: true
+    caption:
+      C: "The cover: what the builder needs and the way to create an edition"
+      de: "Die Startseite: was das Programm braucht und der Weg zur eigenen Edition"
+      es: "La portada: lo que necesita el programa y el acceso para crear una edición"
+      fr: "La page d’accueil : ce qu’il faut au programme et l’accès à la création d’une édition"
+      it: "La copertina: cosa serve al programma e l’accesso per creare un’edizione"
+      pt: "A capa: o que o programa precisa e o acesso para criar uma edição"
+      ro: "Pagina de întâmpinare: de ce are nevoie programul și accesul la crearea unei ediții"
+      ru: "Стартовая страница: что нужно программе и переход к созданию редакции"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot01.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "The editions, with the data and identity files of the chosen one"
+      de: "Die Editionen mit den Daten und Identitätsdateien der gewählten"
+      es: "Las ediciones, con los datos y los ficheros de identidad de la elegida"
+      fr: "Les éditions, avec les données et les fichiers d’identité de celle choisie"
+      it: "Le edizioni, con i dati e i file di identità di quella scelta"
+      pt: "As edições, com os dados e os ficheiros de identidade da escolhida"
+      ro: "Edițiile, cu datele și fișierele de identitate ale celei alese"
+      ru: "Редакции с данными и файлами идентификации выбранной"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot02.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "The details of an edition"
+      de: "Die Einzelheiten einer Edition"
+      es: "Los detalles de una edición"
+      fr: "Les détails d’une édition"
+      it: "I dettagli di un’edizione"
+      pt: "Os detalhes de uma edição"
+      ro: "Detaliile unei ediții"
+      ru: "Подробности редакции"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot03.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Preparing the system: what has to be solved before building"
+      de: "Das System vorbereiten: was vor dem Bauen zu lösen ist"
+      es: "Preparar el sistema: lo que hay que resolver antes de construir"
+      fr: "Préparer le système : ce qu’il faut régler avant de construire"
+      it: "Preparare il sistema: cosa risolvere prima di creare"
+      pt: "Preparar o sistema: o que é preciso resolver antes de construir"
+      ro: "Pregătirea sistemului: ce trebuie rezolvat înainte de construire"
+      ru: "Подготовка системы: что нужно исправить перед сборкой"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot04.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "All the checks of the system"
+      de: "Alle Prüfungen des Systems"
+      es: "Todas las comprobaciones del sistema"
+      fr: "Toutes les vérifications du système"
+      it: "Tutti i controlli del sistema"
+      pt: "Todas as verificações do sistema"
+      ro: "Toate verificările sistemului"
+      ru: "Все проверки системы"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot05.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "Building the ISO: version, release date and stages"
+      de: "Die ISO bauen: Version, Veröffentlichungsdatum und Schritte"
+      es: "Construir la ISO: versión, fecha de publicación y etapas"
+      fr: "Construire l’ISO : version, date de publication et étapes"
+      it: "Creare l’ISO: versione, data di rilascio e fasi"
+      pt: "Construir a ISO: versão, data de lançamento e etapas"
+      ro: "Construirea ISO-ului: versiunea, data lansării și etapele"
+      ru: "Сборка ISO: версия, дата выпуска и этапы"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot06.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "The identity files and the metainfo that the ISO will carry"
+      de: "Die Identitätsdateien und die Metainfo, die die ISO enthalten wird"
+      es: "Los ficheros de identidad y el metainfo que llevará la ISO"
+      fr: "Les fichiers d’identité et les métadonnées que contiendra l’ISO"
+      it: "I file di identità e il metainfo che avrà l’ISO"
+      pt: "Os ficheiros de identidade e o metainfo que a ISO terá"
+      ro: "Fișierele de identitate și metainfo-ul pe care le va avea ISO-ul"
+      ru: "Файлы идентификации и метаданные, которые получит ISO"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot07.png"
+      width: 1100
+      height: 720
+  - caption:
+      C: "The history of the ISOs built"
+      de: "Der Verlauf der gebauten ISOs"
+      es: "El historial de las ISOs construidas"
+      fr: "L’historique des ISO construites"
+      it: "La cronologia delle ISO create"
+      pt: "O histórico das ISOs construídas"
+      ro: "Istoricul ISO-urilor construite"
+      ru: "История собранных ISO"
+    source-image:
+      url: "soplos-iso-builder/screenshots/screenshot08.png"
+      width: 1100
+      height: 720
+Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>Information of the program for software centers and soplos.org.</p><ul><li>Added: AppStream metainfo, with the notes of every version in eight languages.</li><li>Added: screenshots of the program.</li></ul>"
+      de: "<p>Programminformationen für Softwarecenter und soplos.org.</p><ul><li>Neu: AppStream-Metainfo mit den Hinweisen zu jeder Version in acht Sprachen.</li><li>Neu: Bildschirmfotos des Programms.</li></ul>"
+      es: "<p>Información del programa para las tiendas de software y soplos.org.</p><ul><li>Añadido: metainfo de AppStream, con las notas de cada versión en ocho idiomas.</li><li>Añadido: capturas del programa.</li></ul>"
+      fr: "<p>Informations du programme pour les logithèques et soplos.org.</p><ul><li>Ajouté : métadonnées AppStream, avec les notes de chaque version en huit langues.</li><li>Ajouté : captures d’écran du programme.</li></ul>"
+      it: "<p>Informazioni sul programma per i software center e soplos.org.</p><ul><li>Aggiunto: metainfo AppStream, con le note di ogni versione in otto lingue.</li><li>Aggiunto: schermate del programma.</li></ul>"
+      pt: "<p>Informação do programa para as lojas de software e o soplos.org.</p><ul><li>Adicionado: metainfo AppStream, com as notas de cada versão em oito idiomas.</li><li>Adicionado: capturas de ecrã do programa.</li></ul>"
+      ro: "<p>Informații despre program pentru centrele de software și soplos.org.</p><ul><li>Adăugat: metainfo AppStream, cu notele fiecărei versiuni în opt limbi.</li><li>Adăugat: capturi de ecran ale programului.</li></ul>"
+      ru: "<p>Сведения о программе для центров приложений и soplos.org.</p><ul><li>Добавлено: метаданные AppStream с описанием каждой версии на восьми языках.</li><li>Добавлено: снимки экрана программы.</li></ul>"
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>First stable release: the program is no longer in alpha.</p><ul><li>Fixed: in virtual machines, with WebKitGTK 2.54 the window no longer shows only the parts that changed, in pieces and flickering.</li></ul>"
+      de: "<p>Erste stabile Version: Das Programm ist nicht mehr im Alpha-Stadium.</p><ul><li>Behoben: In virtuellen Maschinen zeigt das Fenster mit WebKitGTK 2.54 nicht mehr nur die geänderten Teile, stückweise und flackernd.</li></ul>"
+      es: "<p>Primera versión estable: el programa deja de estar en alpha.</p><ul><li>Corregido: en máquinas virtuales, con WebKitGTK 2.54 la ventana ya no muestra solo las partes que cambiaban, a trozos y parpadeando.</li></ul>"
+      fr: "<p>Première version stable : le programme n’est plus en alpha.</p><ul><li>Corrigé : dans les machines virtuelles, avec WebKitGTK 2.54, la fenêtre n’affiche plus seulement les parties modifiées, par morceaux et en clignotant.</li></ul>"
+      it: "<p>Prima versione stabile: il programma non è più in alpha.</p><ul><li>Risolto: nelle macchine virtuali, con WebKitGTK 2.54 la finestra non mostra più solo le parti modificate, a pezzi e con sfarfallio.</li></ul>"
+      pt: "<p>Primeira versão estável: o programa deixa de estar em alpha.</p><ul><li>Corrigido: em máquinas virtuais, com o WebKitGTK 2.54 a janela já não mostra apenas as partes alteradas, aos pedaços e a piscar.</li></ul>"
+      ro: "<p>Prima versiune stabilă: programul nu mai este în stadiul alpha.</p><ul><li>Corectat: în mașinile virtuale, cu WebKitGTK 2.54 fereastra nu mai afișează doar părțile modificate, pe bucăți și pâlpâind.</li></ul>"
+      ru: "<p>Первый стабильный выпуск: программа вышла из стадии альфа.</p><ul><li>Исправлено: в виртуальных машинах с WebKitGTK 2.54 окно больше не показывает только изменившиеся части, фрагментами и с мерцанием.</li></ul>"
+  - version: "3.0.0-3-alpha"
+    type: stable
+    unix-timestamp: 1796515200
+    description:
+      C: "<p>A section of their own for the official ISOs, and the password asked only once.</p><ul><li>Added: a polkit policy, so that when the build needs pkexec the password is asked once and kept for a few minutes. The package depends on pkexec.</li><li>Changed: the official ISOs (Boro, Tyron and Tyson) have their own section, \"My ISOs\", for the developer of Soplos. They are built from the machine as it is, without modifying /home/iso.</li><li>Changed: everything the build of an official ISO does is on one page and can be changed, saved per edition and taken back to the original settings.</li><li>Fixed: the interface follows the language of the session.</li><li>Fixed: the version of the ISO is written by itself in its identity files and in the release of the distribution, and the rest of those files stays as the machine has it.</li><li>Fixed: dconf-cli is now only a recommendation of the package, since only Boro uses it.</li></ul>"
+      de: "<p>Ein eigener Bereich für die offiziellen ISOs, und das Passwort wird nur einmal abgefragt.</p><ul><li>Neu: eine Polkit-Richtlinie, damit beim Bauen mit pkexec das Passwort nur einmal abgefragt und einige Minuten behalten wird. Das Paket hängt von pkexec ab.</li><li>Geändert: Die offiziellen ISOs (Boro, Tyron und Tyson) haben einen eigenen Bereich, „Meine ISOs“, für den Entwickler von Soplos. Sie werden aus der Maschine so gebaut, wie sie ist, ohne /home/iso zu verändern.</li><li>Geändert: Alles, was beim Bau einer offiziellen ISO geschieht, steht auf einer Seite, lässt sich ändern, wird pro Edition gespeichert und kann zurückgesetzt werden.</li><li>Behoben: Die Oberfläche folgt der Sprache der Sitzung.</li><li>Behoben: Die Version der ISO wird selbstständig in ihre Identitätsdateien und in die Version der Distribution geschrieben; der Rest dieser Dateien bleibt wie auf der Maschine.</li><li>Behoben: dconf-cli ist nur noch eine Empfehlung des Pakets, da nur Boro es verwendet.</li></ul>"
+      es: "<p>Una sección propia para las ISOs oficiales, y la contraseña pedida una sola vez.</p><ul><li>Añadido: una política de polkit, para que cuando la construcción necesite pkexec la contraseña se pida una vez y se recuerde unos minutos. El paquete depende de pkexec.</li><li>Cambiado: las ISOs oficiales (Boro, Tyron y Tyson) tienen su propia sección, «Mis ISOs», para el desarrollador de Soplos. Se construyen con la máquina tal como está, sin modificar /home/iso.</li><li>Cambiado: todo lo que hace la construcción de una ISO oficial está en una página y se puede cambiar, se guarda por edición y se puede volver a los ajustes originales.</li><li>Corregido: la interfaz sigue el idioma de la sesión.</li><li>Corregido: la versión de la ISO se escribe sola en sus ficheros de identidad y en la versión de la distribución, y el resto de esos ficheros queda como en la máquina.</li><li>Corregido: dconf-cli pasa a ser solo una recomendación del paquete, porque solo lo usa Boro.</li></ul>"
+      fr: "<p>Une section à part pour les ISO officielles, et le mot de passe demandé une seule fois.</p><ul><li>Ajouté : une politique polkit, pour que, lorsque la construction a besoin de pkexec, le mot de passe soit demandé une fois et conservé quelques minutes. Le paquet dépend de pkexec.</li><li>Modifié : les ISO officielles (Boro, Tyron et Tyson) ont leur propre section, « Mes ISO », destinée au développeur de Soplos. Elles sont construites à partir de la machine telle qu’elle est, sans modifier /home/iso.</li><li>Modifié : tout ce que fait la construction d’une ISO officielle tient sur une page, peut être modifié, est enregistré par édition et peut revenir aux réglages d’origine.</li><li>Corrigé : l’interface suit la langue de la session.</li><li>Corrigé : la version de l’ISO s’inscrit d’elle-même dans ses fichiers d’identité et dans la version de la distribution, et le reste de ces fichiers reste comme sur la machine.</li><li>Corrigé : dconf-cli n’est plus qu’une recommandation du paquet, car seul Boro l’utilise.</li></ul>"
+      it: "<p>Una sezione dedicata alle ISO ufficiali, e la password richiesta una sola volta.</p><ul><li>Aggiunto: una policy di polkit, così quando la creazione richiede pkexec la password viene chiesta una volta e mantenuta per alcuni minuti. Il pacchetto dipende da pkexec.</li><li>Modificato: le ISO ufficiali (Boro, Tyron e Tyson) hanno una sezione propria, «Le mie ISO», per lo sviluppatore di Soplos. Vengono create dalla macchina così com’è, senza modificare /home/iso.</li><li>Modificato: tutto ciò che fa la creazione di un’ISO ufficiale è in una sola pagina, si può modificare, viene salvato per edizione e si può ripristinare.</li><li>Risolto: l’interfaccia segue la lingua della sessione.</li><li>Risolto: la versione dell’ISO viene scritta da sola nei file di identità e nella versione della distribuzione, e il resto di quei file resta come nella macchina.</li><li>Risolto: dconf-cli è ora solo un pacchetto raccomandato, perché lo usa soltanto Boro.</li></ul>"
+      pt: "<p>Uma secção própria para as ISOs oficiais, e a palavra-passe pedida uma só vez.</p><ul><li>Adicionado: uma política do polkit, para que, quando a construção precisa do pkexec, a palavra-passe seja pedida uma vez e guardada durante alguns minutos. O pacote depende do pkexec.</li><li>Alterado: as ISOs oficiais (Boro, Tyron e Tyson) têm a sua própria secção, «As minhas ISOs», para o programador do Soplos. São construídas com a máquina tal como está, sem modificar /home/iso.</li><li>Alterado: tudo o que a construção de uma ISO oficial faz está numa página e pode ser alterado, é guardado por edição e pode voltar às definições originais.</li><li>Corrigido: a interface segue o idioma da sessão.</li><li>Corrigido: a versão da ISO é escrita automaticamente nos ficheiros de identidade e na versão da distribuição, e o resto desses ficheiros fica como na máquina.</li><li>Corrigido: o dconf-cli passa a ser apenas uma recomendação do pacote, porque só o Boro o usa.</li></ul>"
+      ro: "<p>O secțiune proprie pentru ISO-urile oficiale, iar parola este cerută o singură dată.</p><ul><li>Adăugat: o politică polkit, astfel încât atunci când construirea are nevoie de pkexec parola este cerută o dată și păstrată câteva minute. Pachetul depinde de pkexec.</li><li>Modificat: ISO-urile oficiale (Boro, Tyron și Tyson) au propria secțiune, „ISO-urile mele”, pentru dezvoltatorul Soplos. Sunt construite din mașină așa cum este, fără a modifica /home/iso.</li><li>Modificat: tot ce face construirea unui ISO oficial se află pe o singură pagină, poate fi schimbat, este salvat pe ediție și poate reveni la setările inițiale.</li><li>Corectat: interfața urmează limba sesiunii.</li><li>Corectat: versiunea ISO-ului este scrisă automat în fișierele de identitate și în versiunea distribuției, iar restul acestor fișiere rămâne ca pe mașină.</li><li>Corectat: dconf-cli este acum doar o recomandare a pachetului, deoarece îl folosește numai Boro.</li></ul>"
+      ru: "<p>Отдельный раздел для официальных ISO, а пароль запрашивается только один раз.</p><ul><li>Добавлено: политика polkit — когда для сборки нужен pkexec, пароль запрашивается один раз и запоминается на несколько минут. Пакет зависит от pkexec.</li><li>Изменено: у официальных ISO (Boro, Tyron и Tyson) появился отдельный раздел «Мои ISO» для разработчика Soplos. Они собираются из машины как есть, без изменения /home/iso.</li><li>Изменено: все действия сборки официального ISO собраны на одной странице, их можно изменить; настройки сохраняются для каждой редакции и сбрасываются к исходным.</li><li>Исправлено: язык интерфейса соответствует языку сеанса.</li><li>Исправлено: версия ISO сама записывается в файлы идентификации и в версию дистрибутива, остальное содержимое этих файлов остаётся как на машине.</li><li>Исправлено: dconf-cli теперь только рекомендуемый пакет, так как его использует лишь Boro.</li></ul>"
+  - version: "3.0.0-2-alpha"
+    type: stable
+    unix-timestamp: 1796428800
+    description:
+      C: "<p>New style for the GRUB theme of the live ISO.</p><ul><li>Changed: the GRUB2 live theme and its templates take the Soplos v2 visual style, with the Noto Sans and DejaVu Sans Mono fonts.</li><li>Fixed: the theme files already in /home/iso, including custom ones, are no longer overwritten on every build.</li></ul>"
+      de: "<p>Neuer Stil für das GRUB-Design der Live-ISO.</p><ul><li>Geändert: Das GRUB2-Live-Design und seine Vorlagen übernehmen den visuellen Stil Soplos v2 mit den Schriften Noto Sans und DejaVu Sans Mono.</li><li>Behoben: Bereits in /home/iso vorhandene Design-Dateien, auch angepasste, werden nicht mehr bei jedem Bau überschrieben.</li></ul>"
+      es: "<p>Nuevo estilo del tema de GRUB de la ISO live.</p><ul><li>Cambiado: el tema live de GRUB2 y sus plantillas adoptan el estilo visual Soplos v2, con las fuentes Noto Sans y DejaVu Sans Mono.</li><li>Corregido: los ficheros del tema que ya están en /home/iso, también los personalizados, ya no se sobrescriben en cada construcción.</li></ul>"
+      fr: "<p>Nouveau style pour le thème GRUB de l’ISO live.</p><ul><li>Modifié : le thème live de GRUB2 et ses modèles adoptent le style visuel Soplos v2, avec les polices Noto Sans et DejaVu Sans Mono.</li><li>Corrigé : les fichiers du thème déjà présents dans /home/iso, y compris les fichiers personnalisés, ne sont plus écrasés à chaque construction.</li></ul>"
+      it: "<p>Nuovo stile per il tema GRUB dell’ISO live.</p><ul><li>Modificato: il tema live di GRUB2 e i suoi modelli adottano lo stile visivo Soplos v2, con i font Noto Sans e DejaVu Sans Mono.</li><li>Risolto: i file del tema già presenti in /home/iso, anche quelli personalizzati, non vengono più sovrascritti a ogni creazione.</li></ul>"
+      pt: "<p>Novo estilo do tema do GRUB da ISO live.</p><ul><li>Alterado: o tema live do GRUB2 e os seus modelos adotam o estilo visual Soplos v2, com os tipos de letra Noto Sans e DejaVu Sans Mono.</li><li>Corrigido: os ficheiros do tema que já estão em /home/iso, incluindo os personalizados, já não são substituídos em cada construção.</li></ul>"
+      ro: "<p>Stil nou pentru tema GRUB a ISO-ului live.</p><ul><li>Modificat: tema live GRUB2 și șabloanele ei preiau stilul vizual Soplos v2, cu fonturile Noto Sans și DejaVu Sans Mono.</li><li>Corectat: fișierele temei aflate deja în /home/iso, inclusiv cele personalizate, nu mai sunt suprascrise la fiecare construire.</li></ul>"
+      ru: "<p>Новое оформление темы GRUB для live-образа.</p><ul><li>Изменено: live-тема GRUB2 и её шаблоны переведены на визуальный стиль Soplos v2 со шрифтами Noto Sans и DejaVu Sans Mono.</li><li>Исправлено: файлы темы, уже находящиеся в /home/iso, включая изменённые пользователем, больше не перезаписываются при каждой сборке.</li></ul>"
+  - version: "3.0.0-1-alpha"
+    type: stable
+    unix-timestamp: 1796428800
+    description:
+      C: "<p>First version of the new Soplos ISO Builder, written in Tauri 2, Rust and Svelte, which replaces the shell scripts used until now.</p><ul><li>Added: a cover page and a manager with the sections Editions, Prepare, Build and History.</li><li>Added: Boro, Tyron and Tyson editions, new editions from a form, and their identity files.</li><li>Added: system checks with solutions run as administrator after a confirmation, including the creation of the live user.</li><li>Added: the build of the ISO in four stages, which can be cancelled and is logged to /var/log/soplos-iso-builder.log.</li><li>Added: the desktop settings of Xfce and Plasma are saved to /etc/skel, and the copy of the system leaves out ssh and gnupg keys and ISO Builder itself.</li><li>Added: a history of the ISOs, with their size and date.</li><li>Added: interface in eight languages, light and dark theme and a window without the frame of the system.</li></ul>"
+      de: "<p>Erste Version des neuen Soplos ISO Builder, geschrieben mit Tauri 2, Rust und Svelte, der die bisherigen Shell-Skripte ersetzt.</p><ul><li>Neu: eine Startseite und eine Verwaltung mit den Bereichen Editionen, Vorbereiten, Bauen und Verlauf.</li><li>Neu: die Editionen Boro, Tyron und Tyson, neue Editionen über ein Formular und ihre Identitätsdateien.</li><li>Neu: Systemprüfungen mit Lösungen, die nach Bestätigung als Administrator ausgeführt werden, einschließlich des Anlegens des Live-Benutzers.</li><li>Neu: der Bau der ISO in vier Schritten, abbrechbar und in /var/log/soplos-iso-builder.log protokolliert.</li><li>Neu: Die Desktop-Einstellungen von Xfce und Plasma werden in /etc/skel gespeichert; die Systemkopie lässt ssh- und gnupg-Schlüssel und den ISO Builder selbst aus.</li><li>Neu: ein Verlauf der ISOs mit Größe und Datum.</li><li>Neu: Oberfläche in acht Sprachen, helles und dunkles Design und ein Fenster ohne Systemrahmen.</li></ul>"
+      es: "<p>Primera versión del nuevo Soplos ISO Builder, escrito en Tauri 2, Rust y Svelte, que sustituye a los scripts usados hasta ahora.</p><ul><li>Añadido: una portada y un gestor con las secciones Ediciones, Preparar, Construir e Historial.</li><li>Añadido: las ediciones Boro, Tyron y Tyson, ediciones nuevas desde un formulario y sus ficheros de identidad.</li><li>Añadido: comprobaciones del sistema con soluciones que se ejecutan como administrador tras una confirmación, incluida la creación del usuario live.</li><li>Añadido: la construcción de la ISO en cuatro etapas, que se puede cancelar y queda registrada en /var/log/soplos-iso-builder.log.</li><li>Añadido: los ajustes de escritorio de Xfce y Plasma se guardan en /etc/skel, y la copia del sistema deja fuera las claves de ssh y gnupg y el propio ISO Builder.</li><li>Añadido: un historial de las ISOs, con su tamaño y fecha.</li><li>Añadido: interfaz en ocho idiomas, tema claro y oscuro y ventana sin el marco del sistema.</li></ul>"
+      fr: "<p>Première version du nouveau Soplos ISO Builder, écrit avec Tauri 2, Rust et Svelte, qui remplace les scripts utilisés jusqu’ici.</p><ul><li>Ajouté : une page d’accueil et un gestionnaire avec les sections Éditions, Préparer, Construire et Historique.</li><li>Ajouté : les éditions Boro, Tyron et Tyson, de nouvelles éditions à partir d’un formulaire et leurs fichiers d’identité.</li><li>Ajouté : des vérifications du système avec des solutions exécutées en administrateur après confirmation, dont la création de l’utilisateur live.</li><li>Ajouté : la construction de l’ISO en quatre étapes, annulable et journalisée dans /var/log/soplos-iso-builder.log.</li><li>Ajouté : les réglages de bureau de Xfce et Plasma sont enregistrés dans /etc/skel, et la copie du système exclut les clés ssh et gnupg ainsi qu’ISO Builder.</li><li>Ajouté : un historique des ISO, avec leur taille et leur date.</li><li>Ajouté : interface en huit langues, thème clair et sombre et fenêtre sans le cadre du système.</li></ul>"
+      it: "<p>Prima versione del nuovo Soplos ISO Builder, scritto in Tauri 2, Rust e Svelte, che sostituisce gli script usati finora.</p><ul><li>Aggiunto: una copertina e un gestore con le sezioni Edizioni, Prepara, Crea e Cronologia.</li><li>Aggiunto: le edizioni Boro, Tyron e Tyson, nuove edizioni da un modulo e i relativi file di identità.</li><li>Aggiunto: controlli del sistema con soluzioni eseguite come amministratore dopo una conferma, compresa la creazione dell’utente live.</li><li>Aggiunto: la creazione dell’ISO in quattro fasi, annullabile e registrata in /var/log/soplos-iso-builder.log.</li><li>Aggiunto: le impostazioni del desktop di Xfce e Plasma vengono salvate in /etc/skel, e la copia del sistema esclude le chiavi ssh e gnupg e lo stesso ISO Builder.</li><li>Aggiunto: una cronologia delle ISO, con dimensione e data.</li><li>Aggiunto: interfaccia in otto lingue, tema chiaro e scuro e finestra senza la cornice del sistema.</li></ul>"
+      pt: "<p>Primeira versão do novo Soplos ISO Builder, escrito em Tauri 2, Rust e Svelte, que substitui os scripts usados até agora.</p><ul><li>Adicionado: uma capa e um gestor com as secções Edições, Preparar, Construir e Histórico.</li><li>Adicionado: as edições Boro, Tyron e Tyson, novas edições a partir de um formulário e os seus ficheiros de identidade.</li><li>Adicionado: verificações do sistema com soluções executadas como administrador após confirmação, incluindo a criação do utilizador live.</li><li>Adicionado: a construção da ISO em quatro etapas, que pode ser cancelada e fica registada em /var/log/soplos-iso-builder.log.</li><li>Adicionado: as definições do ambiente de trabalho do Xfce e do Plasma são guardadas em /etc/skel, e a cópia do sistema exclui as chaves ssh e gnupg e o próprio ISO Builder.</li><li>Adicionado: um histórico das ISOs, com o tamanho e a data.</li><li>Adicionado: interface em oito idiomas, tema claro e escuro e janela sem a moldura do sistema.</li></ul>"
+      ro: "<p>Prima versiune a noului Soplos ISO Builder, scris în Tauri 2, Rust și Svelte, care înlocuiește scripturile folosite până acum.</p><ul><li>Adăugat: o pagină de întâmpinare și un manager cu secțiunile Ediții, Pregătire, Construire și Istoric.</li><li>Adăugat: edițiile Boro, Tyron și Tyson, ediții noi dintr-un formular și fișierele lor de identitate.</li><li>Adăugat: verificări ale sistemului cu soluții rulate ca administrator după o confirmare, inclusiv crearea utilizatorului live.</li><li>Adăugat: construirea ISO-ului în patru etape, care poate fi anulată și este jurnalizată în /var/log/soplos-iso-builder.log.</li><li>Adăugat: setările de desktop Xfce și Plasma sunt salvate în /etc/skel, iar copia sistemului omite cheile ssh și gnupg și chiar ISO Builder.</li><li>Adăugat: un istoric al ISO-urilor, cu dimensiunea și data.</li><li>Adăugat: interfață în opt limbi, temă luminoasă și întunecată și fereastră fără cadrul sistemului.</li></ul>"
+      ru: "<p>Первая версия нового Soplos ISO Builder на Tauri 2, Rust и Svelte, заменяющая использовавшиеся ранее shell-скрипты.</p><ul><li>Добавлено: стартовая страница и менеджер с разделами «Редакции», «Подготовка», «Сборка» и «История».</li><li>Добавлено: редакции Boro, Tyron и Tyson, создание новых редакций через форму и их файлы идентификации.</li><li>Добавлено: проверки системы с исправлениями, выполняемыми от имени администратора после подтверждения, включая создание live-пользователя.</li><li>Добавлено: сборка ISO в четыре этапа с возможностью отмены и журналом в /var/log/soplos-iso-builder.log.</li><li>Добавлено: настройки рабочего стола Xfce и Plasma сохраняются в /etc/skel, а в копию системы не попадают ключи ssh и gnupg и сам ISO Builder.</li><li>Добавлено: история образов ISO с размером и датой.</li><li>Добавлено: интерфейс на восьми языках, светлая и тёмная темы и окно без системной рамки.</li></ul>"
+ContentRating:
+  oars-1.1: {}
 ---
 Type: desktop-application
 ID: "org.soplos.repomanager"

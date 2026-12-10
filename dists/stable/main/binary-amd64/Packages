@@ -1,18 +1,18 @@
 Package: soplos-iso-builder
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 9950
+Installed-Size: 10953
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, sudo, rsync, dracut, squashfs-tools, grub-common, grub-pc-bin, grub-efi-amd64-bin, xorriso, mtools, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: dconf-cli
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-iso-builder/soplos-iso-builder_3.0.0_amd64.deb
-Size: 4746210
-SHA256: 5bf8acc9df9053e36b01462a66fbd8ab90f4e55cf04fcf7066d77e6fcf85a40c
-SHA1: 5fb3100d06d7d4ddb8259b0fb5b94ba27a37f667
-MD5sum: b18b59ccf2d0ba9076f0354cee2b58d6
+Filename: pool/main/s/soplos-iso-builder/soplos-iso-builder_3.0.0-1_amd64.deb
+Size: 5710618
+SHA256: 25f7b6dd37a303ea47e2108bc90d37e563c3bd891a83e9a6c4a1c4f2c838b3df
+SHA1: 1e519b42b63af3c649a3d6450927218707079f8e
+MD5sum: bfd5a7195b183809ce5dacf3c4e24ada
 Description: Build a live ISO of Soplos Linux
  Soplos ISO Builder turns a Soplos Linux installed in a virtual machine into a live ISO, step by step: it checks the system, makes the initrd of the live session, copies and cleans the system, and builds the squashfs and the ISO.
 
