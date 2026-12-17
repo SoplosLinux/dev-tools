@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261210T142918
+Time: 20261217T054836
 ---
 Type: desktop-application
 ID: "org.soplos.isobuilder"
@@ -172,6 +172,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1797465600
+    description:
+      C: "<p>Official Soplos Linux Sway edition support.</p><ul><li>Added: Soplos Linux Sway as an official edition in My ISOs.</li></ul>"
+      de: "<p>Unterstützung für die offizielle Edition Soplos Linux Sway.</p><ul><li>Neu: Soplos Linux Sway als offizielle Edition unter Meine ISOs.</li></ul>"
+      es: "<p>Soporte para la edición oficial Soplos Linux Sway.</p><ul><li>Añadido: Soplos Linux Sway como edición oficial en Mis ISOs.</li></ul>"
+      fr: "<p>Prise en charge de l’édition officielle Soplos Linux Sway.</p><ul><li>Ajouté : Soplos Linux Sway comme édition officielle dans Mes ISO.</li></ul>"
+      it: "<p>Supporto per l’edizione ufficiale Soplos Linux Sway.</p><ul><li>Aggiunto: Soplos Linux Sway come edizione ufficiale in Le mie ISO.</li></ul>"
+      pt: "<p>Suporte para a edição oficial Soplos Linux Sway.</p><ul><li>Adicionado: Soplos Linux Sway como edição oficial em Minhas ISOs.</li></ul>"
+      ro: "<p>Suport pentru ediția oficială Soplos Linux Sway.</p><ul><li>Adăugat: Soplos Linux Sway ca ediție oficială în ISO-urile mele.</li></ul>"
+      ru: "<p>Поддержка официального выпуска Soplos Linux Sway.</p><ul><li>Добавлено: Soplos Linux Sway как официальный выпуск в «Моих ISO».</li></ul>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1796860800
