@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261217T054836
+Time: 20261220T151619
 ---
 Type: desktop-application
 ID: "org.soplos.isobuilder"
@@ -172,6 +172,30 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-4"
+    type: stable
+    unix-timestamp: 1797724800
+    description:
+      C: "<p>Sway ISOs keep the icons, theme, cursor and font of the live user for new users.</p>"
+      de: "<p>Sway-ISOs behalten für neue Benutzer die Symbole, das Thema, den Zeiger und die Schrift des Live-Benutzers.</p>"
+      es: "<p>Las ISO de Sway conservan para los usuarios nuevos los iconos, el tema, el cursor y la fuente del usuario live.</p>"
+      fr: "<p>Les ISO Sway conservent pour les nouveaux utilisateurs les icônes, le thème, le curseur et la police de l’utilisateur live.</p>"
+      it: "<p>Le ISO di Sway mantengono per i nuovi utenti icone, tema, cursore e carattere dell’utente live.</p>"
+      pt: "<p>As ISOs do Sway mantêm para os novos utilizadores os ícones, o tema, o cursor e a fonte do utilizador live.</p>"
+      ro: "<p>ISO-urile Sway păstrează pentru utilizatorii noi pictogramele, tema, cursorul și fontul utilizatorului live.</p>"
+      ru: "<p>Образы Sway сохраняют для новых пользователей значки, тему, курсор и шрифт пользователя live.</p>"
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1797724800
+    description:
+      C: "<p>Sway ISOs now keep the icons, theme, cursor and font for new users.</p><ul><li>Fixed: the Sway edition copies the dconf settings of the user to /etc/skel.</li></ul>"
+      de: "<p>Sway-ISOs behalten jetzt Symbole, Thema, Zeiger und Schrift für neue Benutzer.</p><ul><li>Behoben: Die Sway-Edition kopiert die dconf-Einstellungen des Benutzers nach /etc/skel.</li></ul>"
+      es: "<p>Las ISO de Sway conservan ahora los iconos, el tema, el cursor y la fuente para los usuarios nuevos.</p><ul><li>Corregido: la edición Sway copia los ajustes de dconf del usuario a /etc/skel.</li></ul>"
+      fr: "<p>Les ISO Sway conservent désormais les icônes, le thème, le curseur et la police pour les nouveaux utilisateurs.</p><ul><li>Corrigé : l’édition Sway copie les réglages dconf de l’utilisateur dans /etc/skel.</li></ul>"
+      it: "<p>Le ISO di Sway ora mantengono icone, tema, cursore e carattere per i nuovi utenti.</p><ul><li>Risolto: l’edizione Sway copia le impostazioni dconf dell’utente in /etc/skel.</li></ul>"
+      pt: "<p>As ISOs do Sway passam a manter os ícones, o tema, o cursor e a fonte para os novos utilizadores.</p><ul><li>Corrigido: a edição Sway copia as definições dconf do utilizador para /etc/skel.</li></ul>"
+      ro: "<p>ISO-urile Sway păstrează acum pictogramele, tema, cursorul și fontul pentru utilizatorii noi.</p><ul><li>Remediat: ediția Sway copiază setările dconf ale utilizatorului în /etc/skel.</li></ul>"
+      ru: "<p>Образы Sway теперь сохраняют значки, тему, курсор и шрифт для новых пользователей.</p><ul><li>Исправлено: выпуск Sway копирует настройки dconf пользователя в /etc/skel.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1797465600
