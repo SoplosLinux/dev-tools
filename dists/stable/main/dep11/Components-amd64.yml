@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261220T151619
+Time: 20261223T045013
 ---
 Type: desktop-application
 ID: "org.soplos.isobuilder"
@@ -172,6 +172,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-5"
+    type: stable
+    unix-timestamp: 1797984000
+    description:
+      C: "<p>The ISOs no longer carry the browsing history, the recent files or other traces of the live user.</p>"
+      de: "<p>Die ISOs enthalten keinen Browserverlauf, keine zuletzt verwendeten Dateien und keine anderen Spuren des Live-Benutzers mehr.</p>"
+      es: "<p>Las ISO ya no llevan el historial de navegación, los archivos recientes ni otros restos del usuario live.</p>"
+      fr: "<p>Les ISO ne contiennent plus l’historique de navigation, les fichiers récents ni d’autres traces de l’utilisateur live.</p>"
+      it: "<p>Le ISO non contengono più la cronologia di navigazione, i file recenti né altre tracce dell’utente live.</p>"
+      pt: "<p>As ISOs já não levam o histórico de navegação, os ficheiros recentes nem outros restos do utilizador live.</p>"
+      ro: "<p>ISO-urile nu mai conțin istoricul de navigare, fișierele recente sau alte urme ale utilizatorului live.</p>"
+      ru: "<p>Образы больше не содержат историю браузера, недавние файлы и другие следы пользователя live.</p>"
   - version: "3.0.0-4"
     type: stable
     unix-timestamp: 1797724800
