@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261223T045013
+Time: 20261223T071819
 ---
 Type: desktop-application
 ID: "org.soplos.isobuilder"
@@ -172,6 +172,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-6"
+    type: stable
+    unix-timestamp: 1797984000
+    description:
+      C: "<p>Installed systems of the four editions get the settings of the live user: default programs, icons, theme and terminal.</p>"
+      de: "<p>Installierte Systeme der vier Editionen erhalten die Einstellungen des Live-Benutzers: Standardprogramme, Symbole, Thema und Terminal.</p>"
+      es: "<p>Los sistemas instalados de las cuatro ediciones reciben los ajustes del usuario live: programas predeterminados, iconos, tema y terminal.</p>"
+      fr: "<p>Les systèmes installés des quatre éditions reçoivent les réglages de l’utilisateur live : programmes par défaut, icônes, thème et terminal.</p>"
+      it: "<p>I sistemi installati delle quattro edizioni ricevono le impostazioni dell’utente live: programmi predefiniti, icone, tema e terminale.</p>"
+      pt: "<p>Os sistemas instalados das quatro edições recebem as definições do utilizador live: programas predefinidos, ícones, tema e terminal.</p>"
+      ro: "<p>Sistemele instalate din cele patru ediții primesc setările utilizatorului live: programe implicite, pictograme, temă și terminal.</p>"
+      ru: "<p>Установленные системы всех четырёх выпусков получают настройки пользователя live: программы по умолчанию, значки, тему и терминал.</p>"
   - version: "3.0.0-5"
     type: stable
     unix-timestamp: 1797984000
