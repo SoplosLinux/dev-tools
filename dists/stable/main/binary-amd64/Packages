@@ -1,3 +1,55 @@
+Package: soplos-archive
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6380
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: 7zip, tar, gzip, bzip2, xz-utils, zstd, squashfs-tools, ostree, rar, xdg-utils, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: 7zip-rar
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-archive/soplos-archive_3.0.0_amd64.deb
+Size: 2845172
+SHA256: a1d54c7ab6bad4b166e1cdc00e38b06accd219bd0d2c3300d38d7ca90f494fba
+SHA1: b86477d8a4b8bc02491201bac5f7da1812786d83
+MD5sum: 8b3e31957c14629825cf026832ed1830
+Description: Archive manager for Soplos Linux
+ Open, extract and create ZIP, 7z, RAR and TAR archives.
+
+Package: soplos-calc
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6060
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-calc/soplos-calc_3.0.0_amd64.deb
+Size: 2674118
+SHA256: 6e6332f3c34714df48250f5bfa6b7cacb7b6d636c077108227dd4209093cbf2a
+SHA1: 1f53464e3e6d80d1b1b69b893ca284f12ed4f69a
+MD5sum: e17707a4fb499fcd24347f412c78ec06
+Description: Calculator for Soplos Linux
+ Basic, scientific and graphing calculator for Soplos Linux.
+
+Package: soplos-editor
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 7449
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: editors
+Filename: pool/main/s/soplos-editor/soplos-editor_3.0.0_amd64.deb
+Size: 3881224
+SHA256: 8da46f75d42cbdd11b343691eed73db23ad6cab7ce3264d82c63a7c3cef6e49d
+SHA1: e6d31085a3556d45ae0a38069970b002bf0a5fee
+MD5sum: 2e4938a24623e6687f945e139f1ad6cd
+Description: Text and code editor for Soplos Linux
+ Text and code editor with tabs, syntax highlighting and search in folders.
+
 Package: soplos-iso-builder
 Version: 3.0.0-6
 Architecture: amd64
@@ -15,6 +67,40 @@ SHA1: e100731e16f35ac26599f85ffc72462f5d6a4357
 MD5sum: 820b5beddeee31812121fa59c1a0b961
 Description: Build a live ISO of Soplos Linux
  Soplos ISO Builder turns a Soplos Linux installed in a virtual machine into a live ISO, step by step: it checks the system, makes the initrd of the live session, copies and cleans the system, and builds the squashfs and the ISO.
+
+Package: soplos-monitor
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6536
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, procps, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: utils
+Filename: pool/main/s/soplos-monitor/soplos-monitor_3.0.0_amd64.deb
+Size: 3003948
+SHA256: af3e2b8d9c9a60b2468872ddb88bad232b0ac501613c185b6f2aa20f020c3ae2
+SHA1: 5928375b9c4d1ab45078e8076c914896a6849767
+MD5sum: f6c25e0d764d8bc03f3cdb793a9778dd
+Description: System monitor for Soplos Linux
+ Graphs of processor, memory, network, disk and graphics, and the list of processes.
+
+Package: soplos-photos
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 11295
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: graphics
+Filename: pool/main/s/soplos-photos/soplos-photos_3.0.0_amd64.deb
+Size: 5633134
+SHA256: 1c6a4f0cd51b81114cbc8e8da965e78a6695a1fb9dad94b44ca51aea1c094fa5
+SHA1: dee45749edbd27886a6151aab168df67f7c4f0e3
+MD5sum: 6600a5fcdf6503936f415448e1dba66e
+Description: Image viewer for Soplos Linux
+ Image viewer with thumbnails, preview of RAW photos and saving to other formats.
 
 Package: soplos-repo-manager
 Version: 3.0.0-4

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.monitor</id>
+  <pkgname>soplos-monitor</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <name>Soplos Monitor</name>
+  <name xml:lang="es">Monitor de Soplos</name>
+  <name xml:lang="fr">Moniteur Soplos</name>
+  <name xml:lang="de">Soplos Monitor</name>
+  <name xml:lang="pt">Monitor do Soplos</name>
+  <name xml:lang="it">Monitor di Soplos</name>
+  <name xml:lang="ro">Monitor Soplos</name>
+  <name xml:lang="ru">Монитор Soplos</name>
+
+  <summary>Watch the system and manage its processes</summary>
+  <summary xml:lang="es">Vigilar el sistema y gestionar sus procesos</summary>
+  <summary xml:lang="fr">Surveiller le système et gérer ses processus</summary>
+  <summary xml:lang="de">System beobachten und Prozesse verwalten</summary>
+  <summary xml:lang="pt">Vigiar o sistema e gerir os seus processos</summary>
+  <summary xml:lang="it">Controllare il sistema e gestirne i processi</summary>
+  <summary xml:lang="ro">Urmărește sistemul și gestionează procesele</summary>
+  <summary xml:lang="ru">Наблюдение за системой и управление процессами</summary>
+
+  <description>
+    <p>Soplos Monitor shows graphs of the processor, memory, network, disks and graphics card, and lists the processes, which can be ended or given another priority.</p>
+    <p xml:lang="es">El Monitor de Soplos muestra gráficas del procesador, la memoria, la red, los discos y la tarjeta gráfica, y lista los procesos, que se pueden terminar o cambiar de prioridad.</p>
+    <p xml:lang="fr">Moniteur Soplos affiche des graphiques du processeur, de la mémoire, du réseau, des disques et de la carte graphique, et liste les processus, que l'on peut terminer ou dont on peut changer la priorité.</p>
+    <p xml:lang="de">Soplos Monitor zeigt Diagramme zu Prozessor, Speicher, Netzwerk, Datenträgern und Grafikkarte und listet die Prozesse auf, die beendet oder neu priorisiert werden können.</p>
+    <p xml:lang="pt">O Monitor do Soplos mostra gráficos do processador, da memória, da rede, dos discos e da placa gráfica, e lista os processos, que se podem terminar ou mudar de prioridade.</p>
+    <p xml:lang="it">Monitor di Soplos mostra i grafici di processore, memoria, rete, dischi e scheda grafica, ed elenca i processi, che si possono terminare o di cui si può cambiare la priorità.</p>
+    <p xml:lang="ro">Monitorul Soplos afișează grafice pentru procesor, memorie, rețea, discuri și placa grafică și listează procesele, care pot fi închise sau li se poate schimba prioritatea.</p>
+    <p xml:lang="ru">Монитор Soplos показывает графики процессора, памяти, сети, дисков и видеокарты и список процессов, которые можно завершить или изменить их приоритет.</p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>Monitor</category>
+  </categories>
+  <launchable type="desktop-id">soplos-monitor.desktop</launchable>
+  <url type="homepage">https://soplos.org</url>
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-monitor/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Running applications and what they use</caption>
+      <caption xml:lang="es">Aplicaciones abiertas y lo que consumen</caption>
+      <caption xml:lang="fr">Applications ouvertes et leur consommation</caption>
+      <caption xml:lang="de">Laufende Anwendungen und ihr Verbrauch</caption>
+      <caption xml:lang="pt">Aplicações abertas e o que consomem</caption>
+      <caption xml:lang="it">Applicazioni aperte e le risorse che usano</caption>
+      <caption xml:lang="ro">Aplicațiile deschise și consumul lor</caption>
+      <caption xml:lang="ru">Запущенные приложения и их потребление</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-monitor/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Processor use, core by core</caption>
+      <caption xml:lang="es">Uso del procesador, núcleo a núcleo</caption>
+      <caption xml:lang="fr">Utilisation du processeur, cœur par cœur</caption>
+      <caption xml:lang="de">Prozessorauslastung je Kern</caption>
+      <caption xml:lang="pt">Utilização do processador, núcleo a núcleo</caption>
+      <caption xml:lang="it">Utilizzo del processore, core per core</caption>
+      <caption xml:lang="ro">Utilizarea procesorului, nucleu cu nucleu</caption>
+      <caption xml:lang="ru">Загрузка процессора по ядрам</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-monitor/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Memory and the programs that use the most</caption>
+      <caption xml:lang="es">Memoria y los programas que más usan</caption>
+      <caption xml:lang="fr">Mémoire et programmes les plus gourmands</caption>
+      <caption xml:lang="de">Speicher und die größten Verbraucher</caption>
+      <caption xml:lang="pt">Memória e os programas que mais usam</caption>
+      <caption xml:lang="it">Memoria e programmi che ne usano di più</caption>
+      <caption xml:lang="ro">Memoria și programele care folosesc cel mai mult</caption>
+      <caption xml:lang="ru">Память и самые прожорливые программы</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-monitor/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>A drive with its activity and partitions</caption>
+      <caption xml:lang="es">Una unidad con su actividad y sus particiones</caption>
+      <caption xml:lang="fr">Un disque avec son activité et ses partitions</caption>
+      <caption xml:lang="de">Ein Laufwerk mit Aktivität und Partitionen</caption>
+      <caption xml:lang="pt">Uma unidade com a sua atividade e partições</caption>
+      <caption xml:lang="it">Un'unità con la sua attività e le partizioni</caption>
+      <caption xml:lang="ro">O unitate cu activitatea și partițiile ei</caption>
+      <caption xml:lang="ru">Накопитель, его активность и разделы</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.0" date="2026-12-28">
+      <description>
+        <p>First version.</p>
+        <p xml:lang="es">Primera versión.</p>
+        <p xml:lang="fr">Première version.</p>
+        <p xml:lang="de">Erste Version.</p>
+        <p xml:lang="pt">Primeira versão.</p>
+        <p xml:lang="it">Prima versione.</p>
+        <p xml:lang="ro">Prima versiune.</p>
+        <p xml:lang="ru">Первая версия.</p>
+        <ul>
+          <li>Graphs of processor, memory, network, disk and graphics card</li>
+          <li xml:lang="es">Gráficas de procesador, memoria, red, disco y tarjeta gráfica</li>
+          <li xml:lang="fr">Graphiques du processeur, de la mémoire, du réseau, du disque et de la carte graphique</li>
+          <li xml:lang="de">Diagramme zu Prozessor, Speicher, Netzwerk, Datenträger und Grafikkarte</li>
+          <li xml:lang="pt">Gráficos de processador, memória, rede, disco e placa gráfica</li>
+          <li xml:lang="it">Grafici di processore, memoria, rete, disco e scheda grafica</li>
+          <li xml:lang="ro">Grafice pentru procesor, memorie, rețea, disc și placa grafică</li>
+          <li xml:lang="ru">Графики процессора, памяти, сети, диска и видеокарты</li>
+          <li>Process list with search, sorting, ending and priority</li>
+          <li xml:lang="es">Lista de procesos con búsqueda, orden, cierre y prioridad</li>
+          <li xml:lang="fr">Liste des processus avec recherche, tri, arrêt et priorité</li>
+          <li xml:lang="de">Prozessliste mit Suche, Sortierung, Beenden und Priorität</li>
+          <li xml:lang="pt">Lista de processos com pesquisa, ordenação, fecho e prioridade</li>
+          <li xml:lang="it">Elenco dei processi con ricerca, ordinamento, chiusura e priorità</li>
+          <li xml:lang="ro">Lista proceselor cu căutare, sortare, închidere și prioritate</li>
+          <li xml:lang="ru">Список процессов с поиском, сортировкой, завершением и приоритетом</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -3,7 +3,398 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261223T071819
+Time: 20261228T075737
+---
+Type: desktop-application
+ID: "org.soplos.archive"
+Package: "soplos-archive"
+Name:
+  C: "Soplos Archive"
+  de: "Soplos Archiv"
+  es: "Archivador de Soplos"
+  fr: "Archives Soplos"
+  it: "Archivi di Soplos"
+  pt: "Arquivador do Soplos"
+  ro: "Arhivator Soplos"
+  ru: "Архиватор Soplos"
+Summary:
+  C: "Open, extract and create compressed archives"
+  de: "Archive öffnen, entpacken und erstellen"
+  es: "Abrir, extraer y crear archivos comprimidos"
+  fr: "Ouvrir, extraire et créer des archives"
+  it: "Aprire, estrarre e creare archivi compressi"
+  pt: "Abrir, extrair e criar arquivos comprimidos"
+  ro: "Deschide, extrage și creează arhive"
+  ru: "Открытие, извлечение и создание архивов"
+Description:
+  C: "<p>Soplos Archive opens, extracts and creates ZIP, 7z, RAR and TAR archives.</p>"
+  de: "<p>Soplos Archiv öffnet, entpackt und erstellt ZIP-, 7z-, RAR- und TAR-Archive.</p>"
+  es: "<p>El Archivador de Soplos abre, extrae y crea comprimidos ZIP, 7z, RAR y TAR.</p>"
+  fr: "<p>Archives Soplos ouvre, extrait et crée des archives ZIP, 7z, RAR et TAR.</p>"
+  it: "<p>Archivi di Soplos apre, estrae e crea archivi ZIP, 7z, RAR e TAR.</p>"
+  pt: "<p>O Arquivador do Soplos abre, extrai e cria arquivos ZIP, 7z, RAR e TAR.</p>"
+  ro: "<p>Arhivatorul Soplos deschide, extrage și creează arhive ZIP, 7z, RAR și TAR.</p>"
+  ru: "<p>Архиватор Soplos открывает, извлекает и создаёт архивы ZIP, 7z, RAR и TAR.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "Utility"
+  - "Archiving"
+Icon:
+  cached:
+    - name: "soplos-archive.png"
+      width: 48
+      height: 48
+    - name: "soplos-archive.png"
+      width: 64
+      height: 64
+    - name: "soplos-archive.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-archive/icons/48x48/soplos-archive.png"
+      width: 48
+      height: 48
+    - url: "soplos-archive/icons/64x64/soplos-archive.png"
+      width: 64
+      height: 64
+    - url: "soplos-archive/icons/128x128/soplos-archive.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-archive.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "Contents of an ISO image"
+      de: "Inhalt eines ISO-Abbilds"
+      es: "Contenido de una imagen ISO"
+      fr: "Contenu d'une image ISO"
+      it: "Contenuto di un'immagine ISO"
+      pt: "Conteúdo de uma imagem ISO"
+      ro: "Conținutul unei imagini ISO"
+      ru: "Содержимое образа ISO"
+    source-image:
+      url: "soplos-archive/screenshots/screenshot01.png"
+      width: 820
+      height: 560
+  - caption:
+      C: "Creating an archive"
+      de: "Ein Archiv erstellen"
+      es: "Crear un comprimido"
+      fr: "Créer une archive"
+      it: "Creare un archivio"
+      pt: "Criar um arquivo"
+      ro: "Crearea unei arhive"
+      ru: "Создание архива"
+    source-image:
+      url: "soplos-archive/screenshots/screenshot02.png"
+      width: 820
+      height: 560
+  - caption:
+      C: "Contents of a .deb package"
+      de: "Inhalt eines .deb-Pakets"
+      es: "Contenido de un paquete .deb"
+      fr: "Contenu d'un paquet .deb"
+      it: "Contenuto di un pacchetto .deb"
+      pt: "Conteúdo de um pacote .deb"
+      ro: "Conținutul unui pachet .deb"
+      ru: "Содержимое пакета .deb"
+    source-image:
+      url: "soplos-archive/screenshots/screenshot03.png"
+      width: 820
+      height: 560
+  - caption:
+      C: "Light theme and a RAR with password"
+      de: "Helles Design und ein RAR mit Passwort"
+      es: "Tema claro y un RAR con contraseña"
+      fr: "Thème clair et un RAR avec mot de passe"
+      it: "Tema chiaro e un RAR con password"
+      pt: "Tema claro e um RAR com palavra-passe"
+      ro: "Temă deschisă și un RAR cu parolă"
+      ru: "Светлая тема и RAR с паролем"
+    source-image:
+      url: "soplos-archive/screenshots/screenshot04.png"
+      width: 820
+      height: 560
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>First version.</p><ul><li>Opens, extracts and creates compressed archives, with password.</li><li>Shows the contents of ISO images without mounting them.</li><li>Looks inside .deb, AppImage and Flatpak packages without running them.</li></ul>"
+      de: "<p>Erste Version.</p><ul><li>Öffnet, entpackt und erstellt Archive, mit Passwort.</li><li>Zeigt den Inhalt von ISO-Abbildern, ohne sie einzuhängen.</li><li>Zeigt den Inhalt von .deb-, AppImage- und Flatpak-Paketen, ohne sie auszuführen.</li></ul>"
+      es: "<p>Primera versión.</p><ul><li>Abre, extrae y crea archivos comprimidos, con contraseña.</li><li>Muestra el contenido de imágenes ISO sin montarlas.</li><li>Muestra el contenido de paquetes .deb, AppImage y Flatpak sin ejecutarlos.</li></ul>"
+      fr: "<p>Première version.</p><ul><li>Ouvre, extrait et crée des archives, avec mot de passe.</li><li>Montre le contenu des images ISO sans les monter.</li><li>Montre le contenu des paquets .deb, AppImage et Flatpak sans les exécuter.</li></ul>"
+      it: "<p>Prima versione.</p><ul><li>Apre, estrae e crea archivi compressi, con password.</li><li>Mostra il contenuto delle immagini ISO senza montarle.</li><li>Mostra il contenuto dei pacchetti .deb, AppImage e Flatpak senza eseguirli.</li></ul>"
+      pt: "<p>Primeira versão.</p><ul><li>Abre, extrai e cria arquivos comprimidos, com palavra-passe.</li><li>Mostra o conteúdo de imagens ISO sem as montar.</li><li>Mostra o conteúdo de pacotes .deb, AppImage e Flatpak sem os executar.</li></ul>"
+      ro: "<p>Prima versiune.</p><ul><li>Deschide, extrage și creează arhive, cu parolă.</li><li>Arată conținutul imaginilor ISO fără să le monteze.</li><li>Arată conținutul pachetelor .deb, AppImage și Flatpak fără să le execute.</li></ul>"
+      ru: "<p>Первая версия.</p><ul><li>Открывает, извлекает и создаёт архивы, с паролем.</li><li>Показывает содержимое образов ISO, не монтируя их.</li><li>Показывает содержимое пакетов .deb, AppImage и Flatpak, не запуская их.</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.calc"
+Package: "soplos-calc"
+Name:
+  C: "Soplos Calc"
+  de: "Soplos Calc"
+  en: "Soplos Calc"
+  es: "Calculadora de Soplos"
+  fr: "Calculatrice Soplos"
+  it: "Calcolatrice Soplos"
+  pt: "Calculadora do Soplos"
+  ro: "Calculator Soplos"
+  ru: "Калькулятор Soplos"
+Summary:
+  C: "Basic, scientific and graphing calculator"
+  de: "Einfacher, wissenschaftlicher und grafischer Rechner"
+  en: "Basic, scientific and graphing calculator"
+  es: "Calculadora básica, científica y de gráficas"
+  fr: "Calculatrice simple, scientifique et graphique"
+  it: "Calcolatrice semplice, scientifica e grafica"
+  pt: "Calculadora básica, científica e de gráficos"
+  ro: "Calculator simplu, științific și grafic"
+  ru: "Обычный, инженерный и графический калькулятор"
+Description:
+  C: "<p>Soplos Calc has a basic mode, a scientific one and graphs of several functions, in the style of the other Soplos 3.0 applications.</p>"
+  de: "<p>Soplos Calc bietet einen einfachen und einen wissenschaftlichen Modus sowie Graphen mehrerer Funktionen, im Stil der übrigen Soplos-3.0-Anwendungen.</p>"
+  es: "<p>La Calculadora de Soplos tiene modo básico, científico y gráficas de varias funciones, con el aspecto de las demás aplicaciones 3.0 de Soplos.</p>"
+  fr: "<p>La Calculatrice Soplos propose un mode simple, un mode scientifique et les graphiques de plusieurs fonctions, dans le style des autres applications 3.0 de Soplos.</p>"
+  it: "<p>La Calcolatrice Soplos offre la modalità semplice, quella scientifica e i grafici di più funzioni, con lo stile delle altre applicazioni 3.0 di Soplos.</p>"
+  pt: "<p>A Calculadora do Soplos tem modo básico, científico e gráficos de várias funções, com o aspeto das restantes aplicações 3.0 do Soplos.</p>"
+  ro: "<p>Calculatorul Soplos are modul simplu, cel științific și grafice pentru mai multe funcții, în stilul celorlalte aplicații Soplos 3.0.</p>"
+  ru: "<p>В Калькуляторе Soplos есть обычный и инженерный режимы и графики нескольких функций, в стиле остальных приложений Soplos 3.0.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "Utility"
+  - "Calculator"
+Icon:
+  cached:
+    - name: "soplos-calc.png"
+      width: 48
+      height: 48
+    - name: "soplos-calc.png"
+      width: 64
+      height: 64
+    - name: "soplos-calc.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-calc/icons/48x48/soplos-calc.png"
+      width: 48
+      height: 48
+    - url: "soplos-calc/icons/64x64/soplos-calc.png"
+      width: 64
+      height: 64
+    - url: "soplos-calc/icons/128x128/soplos-calc.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-calc.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "Basic mode"
+      de: "Einfacher Modus"
+      es: "Modo básico"
+      fr: "Mode simple"
+      it: "Modalità semplice"
+      pt: "Modo básico"
+      ro: "Modul simplu"
+      ru: "Обычный режим"
+    source-image:
+      url: "soplos-calc/screenshots/screenshot01.png"
+      width: 340
+      height: 448
+  - caption:
+      C: "Scientific mode"
+      de: "Wissenschaftlicher Modus"
+      es: "Modo científico"
+      fr: "Mode scientifique"
+      it: "Modalità scientifica"
+      pt: "Modo científico"
+      ro: "Modul științific"
+      ru: "Инженерный режим"
+    source-image:
+      url: "soplos-calc/screenshots/screenshot02.png"
+      width: 580
+      height: 448
+  - caption:
+      C: "Graph of a function"
+      de: "Graph einer Funktion"
+      es: "Gráfica de una función"
+      fr: "Graphique d'une fonction"
+      it: "Grafico di una funzione"
+      pt: "Gráfico de uma função"
+      ro: "Graficul unei funcții"
+      ru: "График функции"
+    source-image:
+      url: "soplos-calc/screenshots/screenshot03.png"
+      width: 800
+      height: 448
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>First version.</p><ul><li>Basic, scientific and graphing modes.</li><li>Light and dark theme and 8 languages.</li></ul>"
+      de: "<p>Erste Version.</p><ul><li>Einfacher, wissenschaftlicher und grafischer Modus.</li><li>Helles und dunkles Design und 8 Sprachen.</li></ul>"
+      es: "<p>Primera versión.</p><ul><li>Modos básico, científico y de gráficas.</li><li>Tema claro y oscuro y 8 idiomas.</li></ul>"
+      fr: "<p>Première version.</p><ul><li>Modes simple, scientifique et graphique.</li><li>Thème clair et sombre et 8 langues.</li></ul>"
+      it: "<p>Prima versione.</p><ul><li>Modalità semplice, scientifica e grafica.</li><li>Tema chiaro e scuro e 8 lingue.</li></ul>"
+      pt: "<p>Primeira versão.</p><ul><li>Modos básico, científico e de gráficos.</li><li>Tema claro e escuro e 8 idiomas.</li></ul>"
+      ro: "<p>Prima versiune.</p><ul><li>Moduri simplu, științific și grafic.</li><li>Temă deschisă și închisă și 8 limbi.</li></ul>"
+      ru: "<p>Первая версия.</p><ul><li>Обычный, инженерный и графический режимы.</li><li>Светлая и тёмная тема и 8 языков.</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.editor"
+Package: "soplos-editor"
+Name:
+  C: "Soplos Editor"
+  de: "Soplos Editor"
+  es: "Editor de Soplos"
+  fr: "Éditeur Soplos"
+  it: "Editor di Soplos"
+  pt: "Editor do Soplos"
+  ro: "Editorul Soplos"
+  ru: "Редактор Soplos"
+Summary:
+  C: "Text and code editor"
+  de: "Text- und Code-Editor"
+  es: "Editor de texto y código"
+  fr: "Éditeur de texte et de code"
+  it: "Editor di testo e codice"
+  pt: "Editor de texto e código"
+  ro: "Editor de text și cod"
+  ru: "Редактор текста и кода"
+Description:
+  C: "<p>Soplos Editor edits text and code, with tabs, syntax highlighting and search in folders.</p>"
+  de: "<p>Soplos Editor bearbeitet Text und Code, mit Tabs, Syntaxhervorhebung und Suche in Ordnern.</p>"
+  es: "<p>El Editor de Soplos edita texto y código, con pestañas, resaltado de sintaxis y búsqueda en carpetas.</p>"
+  fr: "<p>Éditeur Soplos modifie le texte et le code, avec onglets, coloration syntaxique et recherche dans les dossiers.</p>"
+  it: "<p>Editor di Soplos modifica testo e codice, con schede, evidenziazione della sintassi e ricerca nelle cartelle.</p>"
+  pt: "<p>O Editor do Soplos edita texto e código, com separadores, realce de sintaxe e procura em pastas.</p>"
+  ro: "<p>Editorul Soplos editează text și cod, cu file, evidențierea sintaxei și căutare în dosare.</p>"
+  ru: "<p>Редактор Soplos редактирует текст и код: вкладки, подсветка синтаксиса и поиск в папках.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "Utility"
+  - "TextEditor"
+Icon:
+  cached:
+    - name: "soplos-editor.png"
+      width: 48
+      height: 48
+    - name: "soplos-editor.png"
+      width: 64
+      height: 64
+    - name: "soplos-editor.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-editor/icons/48x48/soplos-editor.png"
+      width: 48
+      height: 48
+    - url: "soplos-editor/icons/64x64/soplos-editor.png"
+      width: 64
+      height: 64
+    - url: "soplos-editor/icons/128x128/soplos-editor.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-editor.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "File tree, code and minimap"
+      de: "Dateibaum, Code und Minimap"
+      es: "Árbol de archivos, código y minimapa"
+      fr: "Arborescence, code et mini-carte"
+      it: "Albero dei file, codice e minimappa"
+      pt: "Árvore de ficheiros, código e minimapa"
+      ro: "Arborele de fișiere, cod și minihartă"
+      ru: "Дерево файлов, код и мини-карта"
+    source-image:
+      url: "soplos-editor/screenshots/screenshot01.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Split view with several tabs"
+      de: "Geteilte Ansicht mit mehreren Tabs"
+      es: "Vista dividida con varias pestañas"
+      fr: "Vue partagée avec plusieurs onglets"
+      it: "Vista divisa con più schede"
+      pt: "Vista dividida com vários separadores"
+      ro: "Vizualizare divizată cu mai multe file"
+      ru: "Разделённый вид с несколькими вкладками"
+    source-image:
+      url: "soplos-editor/screenshots/screenshot02.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Markdown file without the sidebar"
+      de: "Markdown-Datei ohne Seitenleiste"
+      es: "Archivo Markdown sin la barra lateral"
+      fr: "Fichier Markdown sans la barre latérale"
+      it: "File Markdown senza la barra laterale"
+      pt: "Ficheiro Markdown sem a barra lateral"
+      ro: "Fișier Markdown fără bara laterală"
+      ru: "Файл Markdown без боковой панели"
+    source-image:
+      url: "soplos-editor/screenshots/screenshot03.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Find and replace with the built-in terminal"
+      de: "Suchen und Ersetzen mit integriertem Terminal"
+      es: "Buscar y reemplazar con la terminal integrada"
+      fr: "Rechercher et remplacer avec le terminal intégré"
+      it: "Trova e sostituisci con il terminale integrato"
+      pt: "Procurar e substituir com o terminal integrado"
+      ro: "Găsire și înlocuire cu terminalul integrat"
+      ru: "Поиск и замена со встроенным терминалом"
+    source-image:
+      url: "soplos-editor/screenshots/screenshot04.png"
+      width: 1000
+      height: 700
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>First version.</p><ul><li>Tabs, folder tree, search and replace, and several encodings.</li><li>Split view, minimap, terminal and installed language servers.</li></ul>"
+      de: "<p>Erste Version.</p><ul><li>Tabs, Ordnerbaum, Suchen und Ersetzen und mehrere Kodierungen.</li><li>Geteilte Ansicht, Minikarte, Terminal und installierte Sprachserver.</li></ul>"
+      es: "<p>Primera versión.</p><ul><li>Pestañas, árbol de carpetas, buscar y reemplazar, y varias codificaciones.</li><li>Pantalla dividida, minimapa, terminal y los servidores de lenguaje instalados.</li></ul>"
+      fr: "<p>Première version.</p><ul><li>Onglets, arborescence, rechercher et remplacer, et plusieurs encodages.</li><li>Vue partagée, mini-carte, terminal et les serveurs de langage installés.</li></ul>"
+      it: "<p>Prima versione.</p><ul><li>Schede, albero delle cartelle, trova e sostituisci e diverse codifiche.</li><li>Vista divisa, minimappa, terminale e i server di linguaggio installati.</li></ul>"
+      pt: "<p>Primeira versão.</p><ul><li>Separadores, árvore de pastas, procurar e substituir, e várias codificações.</li><li>Vista dividida, minimapa, terminal e os servidores de linguagem instalados.</li></ul>"
+      ro: "<p>Prima versiune.</p><ul><li>File, arbore de dosare, căutare și înlocuire și mai multe codificări.</li><li>Vedere divizată, minihartă, terminal și serverele de limbaj instalate.</li></ul>"
+      ru: "<p>Первая версия.</p><ul><li>Вкладки, дерево папок, поиск и замена, несколько кодировок.</li><li>Разделение экрана, мини-карта, терминал и установленные языковые серверы.</li></ul>"
+ContentRating:
+  oars-1.1: {}
 ---
 Type: desktop-application
 ID: "org.soplos.isobuilder"
@@ -292,6 +683,274 @@ Releases:
       pt: "<p>Primeira versão do novo Soplos ISO Builder, escrito em Tauri 2, Rust e Svelte, que substitui os scripts usados até agora.</p><ul><li>Adicionado: uma capa e um gestor com as secções Edições, Preparar, Construir e Histórico.</li><li>Adicionado: as edições Boro, Tyron e Tyson, novas edições a partir de um formulário e os seus ficheiros de identidade.</li><li>Adicionado: verificações do sistema com soluções executadas como administrador após confirmação, incluindo a criação do utilizador live.</li><li>Adicionado: a construção da ISO em quatro etapas, que pode ser cancelada e fica registada em /var/log/soplos-iso-builder.log.</li><li>Adicionado: as definições do ambiente de trabalho do Xfce e do Plasma são guardadas em /etc/skel, e a cópia do sistema exclui as chaves ssh e gnupg e o próprio ISO Builder.</li><li>Adicionado: um histórico das ISOs, com o tamanho e a data.</li><li>Adicionado: interface em oito idiomas, tema claro e escuro e janela sem a moldura do sistema.</li></ul>"
       ro: "<p>Prima versiune a noului Soplos ISO Builder, scris în Tauri 2, Rust și Svelte, care înlocuiește scripturile folosite până acum.</p><ul><li>Adăugat: o pagină de întâmpinare și un manager cu secțiunile Ediții, Pregătire, Construire și Istoric.</li><li>Adăugat: edițiile Boro, Tyron și Tyson, ediții noi dintr-un formular și fișierele lor de identitate.</li><li>Adăugat: verificări ale sistemului cu soluții rulate ca administrator după o confirmare, inclusiv crearea utilizatorului live.</li><li>Adăugat: construirea ISO-ului în patru etape, care poate fi anulată și este jurnalizată în /var/log/soplos-iso-builder.log.</li><li>Adăugat: setările de desktop Xfce și Plasma sunt salvate în /etc/skel, iar copia sistemului omite cheile ssh și gnupg și chiar ISO Builder.</li><li>Adăugat: un istoric al ISO-urilor, cu dimensiunea și data.</li><li>Adăugat: interfață în opt limbi, temă luminoasă și întunecată și fereastră fără cadrul sistemului.</li></ul>"
       ru: "<p>Первая версия нового Soplos ISO Builder на Tauri 2, Rust и Svelte, заменяющая использовавшиеся ранее shell-скрипты.</p><ul><li>Добавлено: стартовая страница и менеджер с разделами «Редакции», «Подготовка», «Сборка» и «История».</li><li>Добавлено: редакции Boro, Tyron и Tyson, создание новых редакций через форму и их файлы идентификации.</li><li>Добавлено: проверки системы с исправлениями, выполняемыми от имени администратора после подтверждения, включая создание live-пользователя.</li><li>Добавлено: сборка ISO в четыре этапа с возможностью отмены и журналом в /var/log/soplos-iso-builder.log.</li><li>Добавлено: настройки рабочего стола Xfce и Plasma сохраняются в /etc/skel, а в копию системы не попадают ключи ssh и gnupg и сам ISO Builder.</li><li>Добавлено: история образов ISO с размером и датой.</li><li>Добавлено: интерфейс на восьми языках, светлая и тёмная темы и окно без системной рамки.</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.monitor"
+Package: "soplos-monitor"
+Name:
+  C: "Soplos Monitor"
+  de: "Soplos Monitor"
+  es: "Monitor de Soplos"
+  fr: "Moniteur Soplos"
+  it: "Monitor di Soplos"
+  pt: "Monitor do Soplos"
+  ro: "Monitor Soplos"
+  ru: "Монитор Soplos"
+Summary:
+  C: "Watch the system and manage its processes"
+  de: "System beobachten und Prozesse verwalten"
+  es: "Vigilar el sistema y gestionar sus procesos"
+  fr: "Surveiller le système et gérer ses processus"
+  it: "Controllare il sistema e gestirne i processi"
+  pt: "Vigiar o sistema e gerir os seus processos"
+  ro: "Urmărește sistemul și gestionează procesele"
+  ru: "Наблюдение за системой и управление процессами"
+Description:
+  C: "<p>Soplos Monitor shows graphs of the processor, memory, network, disks and graphics card, and lists the processes, which can be ended or given another priority.</p>"
+  de: "<p>Soplos Monitor zeigt Diagramme zu Prozessor, Speicher, Netzwerk, Datenträgern und Grafikkarte und listet die Prozesse auf, die beendet oder neu priorisiert werden können.</p>"
+  es: "<p>El Monitor de Soplos muestra gráficas del procesador, la memoria, la red, los discos y la tarjeta gráfica, y lista los procesos, que se pueden terminar o cambiar de prioridad.</p>"
+  fr: "<p>Moniteur Soplos affiche des graphiques du processeur, de la mémoire, du réseau, des disques et de la carte graphique, et liste les processus, que l'on peut terminer ou dont on peut changer la priorité.</p>"
+  it: "<p>Monitor di Soplos mostra i grafici di processore, memoria, rete, dischi e scheda grafica, ed elenca i processi, che si possono terminare o di cui si può cambiare la priorità.</p>"
+  pt: "<p>O Monitor do Soplos mostra gráficos do processador, da memória, da rede, dos discos e da placa gráfica, e lista os processos, que se podem terminar ou mudar de prioridade.</p>"
+  ro: "<p>Monitorul Soplos afișează grafice pentru procesor, memorie, rețea, discuri și placa grafică și listează procesele, care pot fi închise sau li se poate schimba prioritatea.</p>"
+  ru: "<p>Монитор Soplos показывает графики процессора, памяти, сети, дисков и видеокарты и список процессов, которые можно завершить или изменить их приоритет.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "System"
+  - "Monitor"
+Icon:
+  cached:
+    - name: "soplos-monitor.png"
+      width: 48
+      height: 48
+    - name: "soplos-monitor.png"
+      width: 64
+      height: 64
+    - name: "soplos-monitor.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-monitor/icons/48x48/soplos-monitor.png"
+      width: 48
+      height: 48
+    - url: "soplos-monitor/icons/64x64/soplos-monitor.png"
+      width: 64
+      height: 64
+    - url: "soplos-monitor/icons/128x128/soplos-monitor.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-monitor.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "Running applications and what they use"
+      de: "Laufende Anwendungen und ihr Verbrauch"
+      es: "Aplicaciones abiertas y lo que consumen"
+      fr: "Applications ouvertes et leur consommation"
+      it: "Applicazioni aperte e le risorse che usano"
+      pt: "Aplicações abertas e o que consomem"
+      ro: "Aplicațiile deschise și consumul lor"
+      ru: "Запущенные приложения и их потребление"
+    source-image:
+      url: "soplos-monitor/screenshots/screenshot01.png"
+      width: 960
+      height: 640
+  - caption:
+      C: "Processor use, core by core"
+      de: "Prozessorauslastung je Kern"
+      es: "Uso del procesador, núcleo a núcleo"
+      fr: "Utilisation du processeur, cœur par cœur"
+      it: "Utilizzo del processore, core per core"
+      pt: "Utilização do processador, núcleo a núcleo"
+      ro: "Utilizarea procesorului, nucleu cu nucleu"
+      ru: "Загрузка процессора по ядрам"
+    source-image:
+      url: "soplos-monitor/screenshots/screenshot02.png"
+      width: 960
+      height: 640
+  - caption:
+      C: "Memory and the programs that use the most"
+      de: "Speicher und die größten Verbraucher"
+      es: "Memoria y los programas que más usan"
+      fr: "Mémoire et programmes les plus gourmands"
+      it: "Memoria e programmi che ne usano di più"
+      pt: "Memória e os programas que mais usam"
+      ro: "Memoria și programele care folosesc cel mai mult"
+      ru: "Память и самые прожорливые программы"
+    source-image:
+      url: "soplos-monitor/screenshots/screenshot03.png"
+      width: 960
+      height: 640
+  - caption:
+      C: "A drive with its activity and partitions"
+      de: "Ein Laufwerk mit Aktivität und Partitionen"
+      es: "Una unidad con su actividad y sus particiones"
+      fr: "Un disque avec son activité et ses partitions"
+      it: "Un'unità con la sua attività e le partizioni"
+      pt: "Uma unidade com a sua atividade e partições"
+      ro: "O unitate cu activitatea și partițiile ei"
+      ru: "Накопитель, его активность и разделы"
+    source-image:
+      url: "soplos-monitor/screenshots/screenshot04.png"
+      width: 960
+      height: 640
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>First version.</p><ul><li>Graphs of processor, memory, network, disk and graphics card</li><li>Process list with search, sorting, ending and priority</li></ul>"
+      de: "<p>Erste Version.</p><ul><li>Diagramme zu Prozessor, Speicher, Netzwerk, Datenträger und Grafikkarte</li><li>Prozessliste mit Suche, Sortierung, Beenden und Priorität</li></ul>"
+      es: "<p>Primera versión.</p><ul><li>Gráficas de procesador, memoria, red, disco y tarjeta gráfica</li><li>Lista de procesos con búsqueda, orden, cierre y prioridad</li></ul>"
+      fr: "<p>Première version.</p><ul><li>Graphiques du processeur, de la mémoire, du réseau, du disque et de la carte graphique</li><li>Liste des processus avec recherche, tri, arrêt et priorité</li></ul>"
+      it: "<p>Prima versione.</p><ul><li>Grafici di processore, memoria, rete, disco e scheda grafica</li><li>Elenco dei processi con ricerca, ordinamento, chiusura e priorità</li></ul>"
+      pt: "<p>Primeira versão.</p><ul><li>Gráficos de processador, memória, rede, disco e placa gráfica</li><li>Lista de processos com pesquisa, ordenação, fecho e prioridade</li></ul>"
+      ro: "<p>Prima versiune.</p><ul><li>Grafice pentru procesor, memorie, rețea, disc și placa grafică</li><li>Lista proceselor cu căutare, sortare, închidere și prioritate</li></ul>"
+      ru: "<p>Первая версия.</p><ul><li>Графики процессора, памяти, сети, диска и видеокарты</li><li>Список процессов с поиском, сортировкой, завершением и приоритетом</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.photos"
+Package: "soplos-photos"
+Name:
+  C: "Soplos Photos"
+  de: "Soplos Fotos"
+  es: "Fotos de Soplos"
+  fr: "Photos Soplos"
+  it: "Foto di Soplos"
+  pt: "Fotos do Soplos"
+  ro: "Fotografii Soplos"
+  ru: "Фото Soplos"
+Summary:
+  C: "Image viewer with RAW preview"
+  de: "Bildbetrachter mit RAW-Vorschau"
+  es: "Visor de imágenes con vista previa de RAW"
+  fr: "Visionneuse d'images avec aperçu des RAW"
+  it: "Visualizzatore di immagini con anteprima RAW"
+  pt: "Visualizador de imagens com pré-visualização de RAW"
+  ro: "Vizualizator de imagini cu previzualizare RAW"
+  ru: "Просмотрщик изображений с предпросмотром RAW"
+Description:
+  C: "<p>Soplos Photos shows the images of a folder with their thumbnails, previews RAW photos and saves copies in other formats.</p>"
+  de: "<p>Soplos Fotos zeigt die Bilder eines Ordners mit Vorschaubildern, bietet eine Vorschau von RAW-Fotos und speichert Kopien in anderen Formaten.</p>"
+  es: "<p>Fotos de Soplos muestra las imágenes de una carpeta con sus miniaturas, previsualiza fotos RAW y guarda copias en otros formatos.</p>"
+  fr: "<p>Photos Soplos affiche les images d'un dossier avec leurs miniatures, prévisualise les photos RAW et enregistre des copies dans d'autres formats.</p>"
+  it: "<p>Foto di Soplos mostra le immagini di una cartella con le miniature, offre l'anteprima delle foto RAW e salva copie in altri formati.</p>"
+  pt: "<p>As Fotos do Soplos mostram as imagens de uma pasta com as suas miniaturas, pré-visualizam fotos RAW e guardam cópias noutros formatos.</p>"
+  ro: "<p>Fotografii Soplos arată imaginile dintr-un dosar cu miniaturile lor, previzualizează fotografii RAW și salvează copii în alte formate.</p>"
+  ru: "<p>Фото Soplos показывает изображения из папки с миниатюрами, даёт предпросмотр фото RAW и сохраняет копии в других форматах.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "Graphics"
+  - "Viewer"
+Icon:
+  cached:
+    - name: "soplos-photos.png"
+      width: 48
+      height: 48
+    - name: "soplos-photos.png"
+      width: 64
+      height: 64
+    - name: "soplos-photos.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-photos/icons/48x48/soplos-photos.png"
+      width: 48
+      height: 48
+    - url: "soplos-photos/icons/64x64/soplos-photos.png"
+      width: 64
+      height: 64
+    - url: "soplos-photos/icons/128x128/soplos-photos.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-photos.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "An image with the thumbnails of its folder"
+      de: "Ein Bild mit den Vorschaubildern seines Ordners"
+      es: "Una imagen con las miniaturas de su carpeta"
+      fr: "Une image avec les miniatures de son dossier"
+      it: "Un'immagine con le miniature della sua cartella"
+      pt: "Uma imagem com as miniaturas da sua pasta"
+      ro: "O imagine cu miniaturile dosarului ei"
+      ru: "Изображение с миниатюрами его папки"
+    source-image:
+      url: "soplos-photos/screenshots/screenshot02.png"
+      width: 960
+      height: 640
+  - caption:
+      C: "Ready to open an image"
+      de: "Bereit, ein Bild zu öffnen"
+      es: "Lista para abrir una imagen"
+      fr: "Prête à ouvrir une image"
+      it: "Pronta ad aprire un'immagine"
+      pt: "Pronta para abrir uma imagem"
+      ro: "Gata să deschidă o imagine"
+      ru: "Готов открыть изображение"
+    source-image:
+      url: "soplos-photos/screenshots/screenshot01.png"
+      width: 960
+      height: 640
+  - caption:
+      C: "Controls over the picture"
+      de: "Steuerung über dem Bild"
+      es: "Controles sobre la imagen"
+      fr: "Commandes sur l'image"
+      it: "Comandi sopra l'immagine"
+      pt: "Controlos sobre a imagem"
+      ro: "Comenzi peste imagine"
+      ru: "Кнопки поверх изображения"
+    source-image:
+      url: "soplos-photos/screenshots/screenshot03.png"
+      width: 960
+      height: 640
+  - caption:
+      C: "An image at its actual size"
+      de: "Ein Bild in Originalgröße"
+      es: "Una imagen a tamaño real"
+      fr: "Une image en taille réelle"
+      it: "Un'immagine a dimensione reale"
+      pt: "Uma imagem em tamanho real"
+      ro: "O imagine la mărime reală"
+      ru: "Изображение в настоящем размере"
+    source-image:
+      url: "soplos-photos/screenshots/screenshot04.png"
+      width: 960
+      height: 640
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>First version.</p><ul><li>Thumbnails, RAW preview and saving to other formats.</li></ul>"
+      de: "<p>Erste Version.</p><ul><li>Vorschaubilder, RAW-Vorschau und Speichern in anderen Formaten.</li></ul>"
+      es: "<p>Primera versión.</p><ul><li>Miniaturas, vista previa de RAW y guardado en otros formatos.</li></ul>"
+      fr: "<p>Première version.</p><ul><li>Miniatures, aperçu des RAW et enregistrement dans d'autres formats.</li></ul>"
+      it: "<p>Prima versione.</p><ul><li>Miniature, anteprima RAW e salvataggio in altri formati.</li></ul>"
+      pt: "<p>Primeira versão.</p><ul><li>Miniaturas, pré-visualização de RAW e gravação noutros formatos.</li></ul>"
+      ro: "<p>Prima versiune.</p><ul><li>Miniaturi, previzualizare RAW și salvare în alte formate.</li></ul>"
+      ru: "<p>Первая версия.</p><ul><li>Миниатюры, предпросмотр RAW и сохранение в других форматах.</li></ul>"
 ContentRating:
   oars-1.1: {}
 ---

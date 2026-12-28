@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.archive</id>
+  <pkgname>soplos-archive</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <name>Soplos Archive</name>
+  <name xml:lang="es">Archivador de Soplos</name>
+  <name xml:lang="fr">Archives Soplos</name>
+  <name xml:lang="de">Soplos Archiv</name>
+  <name xml:lang="pt">Arquivador do Soplos</name>
+  <name xml:lang="it">Archivi di Soplos</name>
+  <name xml:lang="ro">Arhivator Soplos</name>
+  <name xml:lang="ru">Архиватор Soplos</name>
+
+  <summary>Open, extract and create compressed archives</summary>
+  <summary xml:lang="es">Abrir, extraer y crear archivos comprimidos</summary>
+  <summary xml:lang="fr">Ouvrir, extraire et créer des archives</summary>
+  <summary xml:lang="de">Archive öffnen, entpacken und erstellen</summary>
+  <summary xml:lang="pt">Abrir, extrair e criar arquivos comprimidos</summary>
+  <summary xml:lang="it">Aprire, estrarre e creare archivi compressi</summary>
+  <summary xml:lang="ro">Deschide, extrage și creează arhive</summary>
+  <summary xml:lang="ru">Открытие, извлечение и создание архивов</summary>
+
+  <description>
+    <p>Soplos Archive opens, extracts and creates ZIP, 7z, RAR and TAR archives.</p>
+    <p xml:lang="es">El Archivador de Soplos abre, extrae y crea comprimidos ZIP, 7z, RAR y TAR.</p>
+    <p xml:lang="fr">Archives Soplos ouvre, extrait et crée des archives ZIP, 7z, RAR et TAR.</p>
+    <p xml:lang="de">Soplos Archiv öffnet, entpackt und erstellt ZIP-, 7z-, RAR- und TAR-Archive.</p>
+    <p xml:lang="pt">O Arquivador do Soplos abre, extrai e cria arquivos ZIP, 7z, RAR e TAR.</p>
+    <p xml:lang="it">Archivi di Soplos apre, estrae e crea archivi ZIP, 7z, RAR e TAR.</p>
+    <p xml:lang="ro">Arhivatorul Soplos deschide, extrage și creează arhive ZIP, 7z, RAR și TAR.</p>
+    <p xml:lang="ru">Архиватор Soplos открывает, извлекает и создаёт архивы ZIP, 7z, RAR и TAR.</p>
+  </description>
+
+  <categories>
+    <category>Utility</category>
+    <category>Archiving</category>
+  </categories>
+  <launchable type="desktop-id">soplos-archive.desktop</launchable>
+  <url type="homepage">https://soplos.org</url>
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-archive/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Contents of an ISO image</caption>
+      <caption xml:lang="es">Contenido de una imagen ISO</caption>
+      <caption xml:lang="fr">Contenu d'une image ISO</caption>
+      <caption xml:lang="de">Inhalt eines ISO-Abbilds</caption>
+      <caption xml:lang="pt">Conteúdo de uma imagem ISO</caption>
+      <caption xml:lang="it">Contenuto di un'immagine ISO</caption>
+      <caption xml:lang="ro">Conținutul unei imagini ISO</caption>
+      <caption xml:lang="ru">Содержимое образа ISO</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-archive/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Creating an archive</caption>
+      <caption xml:lang="es">Crear un comprimido</caption>
+      <caption xml:lang="fr">Créer une archive</caption>
+      <caption xml:lang="de">Ein Archiv erstellen</caption>
+      <caption xml:lang="pt">Criar um arquivo</caption>
+      <caption xml:lang="it">Creare un archivio</caption>
+      <caption xml:lang="ro">Crearea unei arhive</caption>
+      <caption xml:lang="ru">Создание архива</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-archive/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Contents of a .deb package</caption>
+      <caption xml:lang="es">Contenido de un paquete .deb</caption>
+      <caption xml:lang="fr">Contenu d'un paquet .deb</caption>
+      <caption xml:lang="de">Inhalt eines .deb-Pakets</caption>
+      <caption xml:lang="pt">Conteúdo de um pacote .deb</caption>
+      <caption xml:lang="it">Contenuto di un pacchetto .deb</caption>
+      <caption xml:lang="ro">Conținutul unui pachet .deb</caption>
+      <caption xml:lang="ru">Содержимое пакета .deb</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-archive/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Light theme and a RAR with password</caption>
+      <caption xml:lang="es">Tema claro y un RAR con contraseña</caption>
+      <caption xml:lang="fr">Thème clair et un RAR avec mot de passe</caption>
+      <caption xml:lang="de">Helles Design und ein RAR mit Passwort</caption>
+      <caption xml:lang="pt">Tema claro e um RAR com palavra-passe</caption>
+      <caption xml:lang="it">Tema chiaro e un RAR con password</caption>
+      <caption xml:lang="ro">Temă deschisă și un RAR cu parolă</caption>
+      <caption xml:lang="ru">Светлая тема и RAR с паролем</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.0" date="2026-12-28">
+      <description>
+        <p>First version.</p>
+        <p xml:lang="es">Primera versión.</p>
+        <p xml:lang="fr">Première version.</p>
+        <p xml:lang="de">Erste Version.</p>
+        <p xml:lang="pt">Primeira versão.</p>
+        <p xml:lang="it">Prima versione.</p>
+        <p xml:lang="ro">Prima versiune.</p>
+        <p xml:lang="ru">Первая версия.</p>
+        <ul>
+          <li>Opens, extracts and creates compressed archives, with password.</li>
+          <li xml:lang="es">Abre, extrae y crea archivos comprimidos, con contraseña.</li>
+          <li xml:lang="fr">Ouvre, extrait et crée des archives, avec mot de passe.</li>
+          <li xml:lang="de">Öffnet, entpackt und erstellt Archive, mit Passwort.</li>
+          <li xml:lang="pt">Abre, extrai e cria arquivos comprimidos, com palavra-passe.</li>
+          <li xml:lang="it">Apre, estrae e crea archivi compressi, con password.</li>
+          <li xml:lang="ro">Deschide, extrage și creează arhive, cu parolă.</li>
+          <li xml:lang="ru">Открывает, извлекает и создаёт архивы, с паролем.</li>
+          <li>Shows the contents of ISO images without mounting them.</li>
+          <li xml:lang="es">Muestra el contenido de imágenes ISO sin montarlas.</li>
+          <li xml:lang="fr">Montre le contenu des images ISO sans les monter.</li>
+          <li xml:lang="de">Zeigt den Inhalt von ISO-Abbildern, ohne sie einzuhängen.</li>
+          <li xml:lang="pt">Mostra o conteúdo de imagens ISO sem as montar.</li>
+          <li xml:lang="it">Mostra il contenuto delle immagini ISO senza montarle.</li>
+          <li xml:lang="ro">Arată conținutul imaginilor ISO fără să le monteze.</li>
+          <li xml:lang="ru">Показывает содержимое образов ISO, не монтируя их.</li>
+          <li>Looks inside .deb, AppImage and Flatpak packages without running them.</li>
+          <li xml:lang="es">Muestra el contenido de paquetes .deb, AppImage y Flatpak sin ejecutarlos.</li>
+          <li xml:lang="fr">Montre le contenu des paquets .deb, AppImage et Flatpak sans les exécuter.</li>
+          <li xml:lang="de">Zeigt den Inhalt von .deb-, AppImage- und Flatpak-Paketen, ohne sie auszuführen.</li>
+          <li xml:lang="pt">Mostra o conteúdo de pacotes .deb, AppImage e Flatpak sem os executar.</li>
+          <li xml:lang="it">Mostra il contenuto dei pacchetti .deb, AppImage e Flatpak senza eseguirli.</li>
+          <li xml:lang="ro">Arată conținutul pachetelor .deb, AppImage și Flatpak fără să le execute.</li>
+          <li xml:lang="ru">Показывает содержимое пакетов .deb, AppImage и Flatpak, не запуская их.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

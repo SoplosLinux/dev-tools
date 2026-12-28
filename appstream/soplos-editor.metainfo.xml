@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.editor</id>
+  <pkgname>soplos-editor</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <name>Soplos Editor</name>
+  <name xml:lang="es">Editor de Soplos</name>
+  <name xml:lang="fr">Éditeur Soplos</name>
+  <name xml:lang="de">Soplos Editor</name>
+  <name xml:lang="pt">Editor do Soplos</name>
+  <name xml:lang="it">Editor di Soplos</name>
+  <name xml:lang="ro">Editorul Soplos</name>
+  <name xml:lang="ru">Редактор Soplos</name>
+
+  <summary>Text and code editor</summary>
+  <summary xml:lang="es">Editor de texto y código</summary>
+  <summary xml:lang="fr">Éditeur de texte et de code</summary>
+  <summary xml:lang="de">Text- und Code-Editor</summary>
+  <summary xml:lang="pt">Editor de texto e código</summary>
+  <summary xml:lang="it">Editor di testo e codice</summary>
+  <summary xml:lang="ro">Editor de text și cod</summary>
+  <summary xml:lang="ru">Редактор текста и кода</summary>
+
+  <description>
+    <p>Soplos Editor edits text and code, with tabs, syntax highlighting and search in folders.</p>
+    <p xml:lang="es">El Editor de Soplos edita texto y código, con pestañas, resaltado de sintaxis y búsqueda en carpetas.</p>
+    <p xml:lang="fr">Éditeur Soplos modifie le texte et le code, avec onglets, coloration syntaxique et recherche dans les dossiers.</p>
+    <p xml:lang="de">Soplos Editor bearbeitet Text und Code, mit Tabs, Syntaxhervorhebung und Suche in Ordnern.</p>
+    <p xml:lang="pt">O Editor do Soplos edita texto e código, com separadores, realce de sintaxe e procura em pastas.</p>
+    <p xml:lang="it">Editor di Soplos modifica testo e codice, con schede, evidenziazione della sintassi e ricerca nelle cartelle.</p>
+    <p xml:lang="ro">Editorul Soplos editează text și cod, cu file, evidențierea sintaxei și căutare în dosare.</p>
+    <p xml:lang="ru">Редактор Soplos редактирует текст и код: вкладки, подсветка синтаксиса и поиск в папках.</p>
+  </description>
+
+  <categories>
+    <category>Utility</category>
+    <category>TextEditor</category>
+  </categories>
+  <launchable type="desktop-id">soplos-editor.desktop</launchable>
+  <url type="homepage">https://soplos.org</url>
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-editor/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>File tree, code and minimap</caption>
+      <caption xml:lang="es">Árbol de archivos, código y minimapa</caption>
+      <caption xml:lang="fr">Arborescence, code et mini-carte</caption>
+      <caption xml:lang="de">Dateibaum, Code und Minimap</caption>
+      <caption xml:lang="pt">Árvore de ficheiros, código e minimapa</caption>
+      <caption xml:lang="it">Albero dei file, codice e minimappa</caption>
+      <caption xml:lang="ro">Arborele de fișiere, cod și minihartă</caption>
+      <caption xml:lang="ru">Дерево файлов, код и мини-карта</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-editor/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Split view with several tabs</caption>
+      <caption xml:lang="es">Vista dividida con varias pestañas</caption>
+      <caption xml:lang="fr">Vue partagée avec plusieurs onglets</caption>
+      <caption xml:lang="de">Geteilte Ansicht mit mehreren Tabs</caption>
+      <caption xml:lang="pt">Vista dividida com vários separadores</caption>
+      <caption xml:lang="it">Vista divisa con più schede</caption>
+      <caption xml:lang="ro">Vizualizare divizată cu mai multe file</caption>
+      <caption xml:lang="ru">Разделённый вид с несколькими вкладками</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-editor/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Markdown file without the sidebar</caption>
+      <caption xml:lang="es">Archivo Markdown sin la barra lateral</caption>
+      <caption xml:lang="fr">Fichier Markdown sans la barre latérale</caption>
+      <caption xml:lang="de">Markdown-Datei ohne Seitenleiste</caption>
+      <caption xml:lang="pt">Ficheiro Markdown sem a barra lateral</caption>
+      <caption xml:lang="it">File Markdown senza la barra laterale</caption>
+      <caption xml:lang="ro">Fișier Markdown fără bara laterală</caption>
+      <caption xml:lang="ru">Файл Markdown без боковой панели</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-editor/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Find and replace with the built-in terminal</caption>
+      <caption xml:lang="es">Buscar y reemplazar con la terminal integrada</caption>
+      <caption xml:lang="fr">Rechercher et remplacer avec le terminal intégré</caption>
+      <caption xml:lang="de">Suchen und Ersetzen mit integriertem Terminal</caption>
+      <caption xml:lang="pt">Procurar e substituir com o terminal integrado</caption>
+      <caption xml:lang="it">Trova e sostituisci con il terminale integrato</caption>
+      <caption xml:lang="ro">Găsire și înlocuire cu terminalul integrat</caption>
+      <caption xml:lang="ru">Поиск и замена со встроенным терминалом</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.0" date="2026-12-28">
+      <description>
+        <p>First version.</p>
+        <p xml:lang="es">Primera versión.</p>
+        <p xml:lang="fr">Première version.</p>
+        <p xml:lang="de">Erste Version.</p>
+        <p xml:lang="pt">Primeira versão.</p>
+        <p xml:lang="it">Prima versione.</p>
+        <p xml:lang="ro">Prima versiune.</p>
+        <p xml:lang="ru">Первая версия.</p>
+        <ul>
+          <li>Tabs, folder tree, search and replace, and several encodings.</li>
+          <li xml:lang="es">Pestañas, árbol de carpetas, buscar y reemplazar, y varias codificaciones.</li>
+          <li xml:lang="fr">Onglets, arborescence, rechercher et remplacer, et plusieurs encodages.</li>
+          <li xml:lang="de">Tabs, Ordnerbaum, Suchen und Ersetzen und mehrere Kodierungen.</li>
+          <li xml:lang="pt">Separadores, árvore de pastas, procurar e substituir, e várias codificações.</li>
+          <li xml:lang="it">Schede, albero delle cartelle, trova e sostituisci e diverse codifiche.</li>
+          <li xml:lang="ro">File, arbore de dosare, căutare și înlocuire și mai multe codificări.</li>
+          <li xml:lang="ru">Вкладки, дерево папок, поиск и замена, несколько кодировок.</li>
+          <li>Split view, minimap, terminal and installed language servers.</li>
+          <li xml:lang="es">Pantalla dividida, minimapa, terminal y los servidores de lenguaje instalados.</li>
+          <li xml:lang="fr">Vue partagée, mini-carte, terminal et les serveurs de langage installés.</li>
+          <li xml:lang="de">Geteilte Ansicht, Minikarte, Terminal und installierte Sprachserver.</li>
+          <li xml:lang="pt">Vista dividida, minimapa, terminal e os servidores de linguagem instalados.</li>
+          <li xml:lang="it">Vista divisa, minimappa, terminale e i server di linguaggio installati.</li>
+          <li xml:lang="ro">Vedere divizată, minihartă, terminal și serverele de limbaj instalate.</li>
+          <li xml:lang="ru">Разделение экрана, мини-карта, терминал и установленные языковые серверы.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>
