@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261228T075737
+Time: 20261229T114046
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -381,6 +381,18 @@ Screenshots:
       width: 1000
       height: 700
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1798502400
+    description:
+      C: "<p>Minimap improvement.</p><ul><li>The box that marks the visible part takes the accent color.</li></ul>"
+      de: "<p>Verbesserung der Minikarte.</p><ul><li>Der Rahmen, der den sichtbaren Teil markiert, nimmt die Akzentfarbe an.</li></ul>"
+      es: "<p>Mejora del minimapa.</p><ul><li>El cuadro que marca la parte visible toma el color de acento.</li></ul>"
+      fr: "<p>Amélioration de la mini-carte.</p><ul><li>Le cadre qui indique la partie visible prend la couleur d'accentuation.</li></ul>"
+      it: "<p>Miglioramento della minimappa.</p><ul><li>Il riquadro che indica la parte visibile prende il colore di accento.</li></ul>"
+      pt: "<p>Melhoria do minimapa.</p><ul><li>A caixa que marca a parte visível usa a cor de destaque.</li></ul>"
+      ro: "<p>Îmbunătățirea miniharții.</p><ul><li>Caseta care marchează partea vizibilă preia culoarea de accent.</li></ul>"
+      ru: "<p>Улучшение мини-карты.</p><ul><li>Рамка видимой области окрашивается в акцентный цвет.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1798416000

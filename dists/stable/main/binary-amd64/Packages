@@ -34,19 +34,19 @@ Description: Calculator for Soplos Linux
  Basic, scientific and graphing calculator for Soplos Linux.
 
 Package: soplos-editor
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 7449
+Installed-Size: 7451
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: editors
-Filename: pool/main/s/soplos-editor/soplos-editor_3.0.0_amd64.deb
-Size: 3881224
-SHA256: 8da46f75d42cbdd11b343691eed73db23ad6cab7ce3264d82c63a7c3cef6e49d
-SHA1: e6d31085a3556d45ae0a38069970b002bf0a5fee
-MD5sum: 2e4938a24623e6687f945e139f1ad6cd
+Filename: pool/main/s/soplos-editor/soplos-editor_3.0.0-1_amd64.deb
+Size: 3881872
+SHA256: b952dfcb3799f8747f715641aaf3e0d464e231146812581aac281f5b939117d3
+SHA1: 628fb729cac7bc6067ff53d33bdc250f4be34c7e
+MD5sum: 0c5875d6a3e79f69be898c5a8ae881f7
 Description: Text and code editor for Soplos Linux
  Text and code editor with tabs, syntax highlighting and search in folders.
 

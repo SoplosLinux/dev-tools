@@ -94,6 +94,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-29">
+      <description>
+        <p>Minimap improvement.</p>
+        <p xml:lang="es">Mejora del minimapa.</p>
+        <p xml:lang="fr">Amélioration de la mini-carte.</p>
+        <p xml:lang="de">Verbesserung der Minikarte.</p>
+        <p xml:lang="pt">Melhoria do minimapa.</p>
+        <p xml:lang="it">Miglioramento della minimappa.</p>
+        <p xml:lang="ro">Îmbunătățirea miniharții.</p>
+        <p xml:lang="ru">Улучшение мини-карты.</p>
+        <ul>
+          <li>The box that marks the visible part takes the accent color.</li>
+          <li xml:lang="es">El cuadro que marca la parte visible toma el color de acento.</li>
+          <li xml:lang="fr">Le cadre qui indique la partie visible prend la couleur d'accentuation.</li>
+          <li xml:lang="de">Der Rahmen, der den sichtbaren Teil markiert, nimmt die Akzentfarbe an.</li>
+          <li xml:lang="pt">A caixa que marca a parte visível usa a cor de destaque.</li>
+          <li xml:lang="it">Il riquadro che indica la parte visibile prende il colore di accento.</li>
+          <li xml:lang="ro">Caseta care marchează partea vizibilă preia culoarea de accent.</li>
+          <li xml:lang="ru">Рамка видимой области окрашивается в акцентный цвет.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-28">
       <description>
         <p>First version.</p>
