@@ -94,6 +94,44 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-29">
+      <description>
+        <p>Cropping, opening with other programs and wallpaper.</p>
+        <p xml:lang="es">Recorte, abrir con otros programas y fondo de pantalla.</p>
+        <p xml:lang="fr">Recadrage, ouverture avec d'autres programmes et fond d'écran.</p>
+        <p xml:lang="de">Zuschneiden, mit anderen Programmen öffnen und Hintergrundbild.</p>
+        <p xml:lang="pt">Recorte, abrir com outros programas e fundo do ecrã.</p>
+        <p xml:lang="it">Ritaglio, apertura con altri programmi e sfondo.</p>
+        <p xml:lang="ro">Decupare, deschidere cu alte programe și fundal.</p>
+        <p xml:lang="ru">Обрезка, открытие другими программами и обои.</p>
+        <ul>
+          <li>Cropping an area and saving it as a new file.</li>
+          <li xml:lang="es">Recortar una zona y guardarla como un archivo nuevo.</li>
+          <li xml:lang="fr">Recadrer une zone et l'enregistrer dans un nouveau fichier.</li>
+          <li xml:lang="de">Einen Bereich zuschneiden und als neue Datei speichern.</li>
+          <li xml:lang="pt">Recortar uma zona e guardá-la num ficheiro novo.</li>
+          <li xml:lang="it">Ritagliare un'area e salvarla in un nuovo file.</li>
+          <li xml:lang="ro">Decuparea unei zone și salvarea ei într-un fișier nou.</li>
+          <li xml:lang="ru">Обрезка области и сохранение в новый файл.</li>
+          <li>Opening the image with another program.</li>
+          <li xml:lang="es">Abrir la imagen con otro programa.</li>
+          <li xml:lang="fr">Ouvrir l'image avec un autre programme.</li>
+          <li xml:lang="de">Das Bild mit einem anderen Programm öffnen.</li>
+          <li xml:lang="pt">Abrir a imagem com outro programa.</li>
+          <li xml:lang="it">Aprire l'immagine con un altro programma.</li>
+          <li xml:lang="ro">Deschiderea imaginii cu alt program.</li>
+          <li xml:lang="ru">Открытие изображения в другой программе.</li>
+          <li>Setting the image as the wallpaper.</li>
+          <li xml:lang="es">Poner la imagen de fondo de pantalla.</li>
+          <li xml:lang="fr">Définir l'image comme fond d'écran.</li>
+          <li xml:lang="de">Das Bild als Hintergrund verwenden.</li>
+          <li xml:lang="pt">Definir a imagem como fundo do ecrã.</li>
+          <li xml:lang="it">Impostare l'immagine come sfondo.</li>
+          <li xml:lang="ro">Punerea imaginii ca fundal.</li>
+          <li xml:lang="ru">Установка изображения как обоев.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-28">
       <description>
         <p>First version.</p>

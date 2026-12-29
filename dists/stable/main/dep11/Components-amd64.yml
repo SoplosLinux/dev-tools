@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261229T115342
+Time: 20261229T121022
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -963,6 +963,18 @@ Screenshots:
       width: 960
       height: 640
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1798502400
+    description:
+      C: "<p>Cropping, opening with other programs and wallpaper.</p><ul><li>Cropping an area and saving it as a new file.</li><li>Opening the image with another program.</li><li>Setting the image as the wallpaper.</li></ul>"
+      de: "<p>Zuschneiden, mit anderen Programmen öffnen und Hintergrundbild.</p><ul><li>Einen Bereich zuschneiden und als neue Datei speichern.</li><li>Das Bild mit einem anderen Programm öffnen.</li><li>Das Bild als Hintergrund verwenden.</li></ul>"
+      es: "<p>Recorte, abrir con otros programas y fondo de pantalla.</p><ul><li>Recortar una zona y guardarla como un archivo nuevo.</li><li>Abrir la imagen con otro programa.</li><li>Poner la imagen de fondo de pantalla.</li></ul>"
+      fr: "<p>Recadrage, ouverture avec d'autres programmes et fond d'écran.</p><ul><li>Recadrer une zone et l'enregistrer dans un nouveau fichier.</li><li>Ouvrir l'image avec un autre programme.</li><li>Définir l'image comme fond d'écran.</li></ul>"
+      it: "<p>Ritaglio, apertura con altri programmi e sfondo.</p><ul><li>Ritagliare un'area e salvarla in un nuovo file.</li><li>Aprire l'immagine con un altro programma.</li><li>Impostare l'immagine come sfondo.</li></ul>"
+      pt: "<p>Recorte, abrir com outros programas e fundo do ecrã.</p><ul><li>Recortar uma zona e guardá-la num ficheiro novo.</li><li>Abrir a imagem com outro programa.</li><li>Definir a imagem como fundo do ecrã.</li></ul>"
+      ro: "<p>Decupare, deschidere cu alte programe și fundal.</p><ul><li>Decuparea unei zone și salvarea ei într-un fișier nou.</li><li>Deschiderea imaginii cu alt program.</li><li>Punerea imaginii ca fundal.</li></ul>"
+      ru: "<p>Обрезка, открытие другими программами и обои.</p><ul><li>Обрезка области и сохранение в новый файл.</li><li>Открытие изображения в другой программе.</li><li>Установка изображения как обоев.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1798416000

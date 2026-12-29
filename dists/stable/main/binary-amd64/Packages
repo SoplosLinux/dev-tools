@@ -86,19 +86,19 @@ Description: System monitor for Soplos Linux
  Graphs of processor, memory, network, disk and graphics, and the list of processes.
 
 Package: soplos-photos
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 11295
+Installed-Size: 11343
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: graphics
-Filename: pool/main/s/soplos-photos/soplos-photos_3.0.0_amd64.deb
-Size: 5633134
-SHA256: 1c6a4f0cd51b81114cbc8e8da965e78a6695a1fb9dad94b44ca51aea1c094fa5
-SHA1: dee45749edbd27886a6151aab168df67f7c4f0e3
-MD5sum: 6600a5fcdf6503936f415448e1dba66e
+Filename: pool/main/s/soplos-photos/soplos-photos_3.0.0-1_amd64.deb
+Size: 5656428
+SHA256: 348b621861d08f75d5d14e2c2985fadbb64a339f70ac0acb0c3815ea2c65758f
+SHA1: 5df0285e0f7496a8cfb4e1a7eabd260bc345e2ec
+MD5sum: 15a5528820a0686f06113f443731dc3b
 Description: Image viewer for Soplos Linux
  Image viewer with thumbnails, preview of RAW photos and saving to other formats.
 
