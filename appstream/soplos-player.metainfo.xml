@@ -94,6 +94,68 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-29">
+      <description>
+        <p>Better playlists and web videos.</p>
+        <p xml:lang="es">Mejoras en las listas y en los vídeos web.</p>
+        <p xml:lang="fr">Listes et vidéos web améliorées.</p>
+        <p xml:lang="de">Bessere Wiedergabelisten und Webvideos.</p>
+        <p xml:lang="pt">Melhorias nas listas e nos vídeos da web.</p>
+        <p xml:lang="it">Scalette e video web migliorati.</p>
+        <p xml:lang="ro">Liste și videoclipuri web îmbunătățite.</p>
+        <p xml:lang="ru">Улучшены списки и видео из интернета.</p>
+        <ul>
+          <li>Open a list from its own menu entry, which only offers M3U files.</li>
+          <li xml:lang="es">Abrir lista tiene su propia entrada en el menú, que solo ofrece ficheros M3U.</li>
+          <li xml:lang="fr">Ouvrir une liste a sa propre entrée de menu, qui ne propose que des fichiers M3U.</li>
+          <li xml:lang="de">Eigener Menüeintrag zum Öffnen einer Liste, der nur M3U-Dateien anbietet.</li>
+          <li xml:lang="pt">Abrir lista tem a sua própria entrada no menu, que só mostra ficheiros M3U.</li>
+          <li xml:lang="it">Apri scaletta ha una propria voce di menu, che propone solo file M3U.</li>
+          <li xml:lang="ro">Deschiderea unei liste are propria intrare în meniu, care oferă doar fișiere M3U.</li>
+          <li xml:lang="ru">Отдельный пункт меню для открытия списка, который показывает только файлы M3U.</li>
+          <li>Add an address to the current list instead of replacing it.</li>
+          <li xml:lang="es">Se puede añadir una dirección a la lista actual en lugar de sustituirla.</li>
+          <li xml:lang="fr">Une adresse peut être ajoutée à la liste actuelle sans la remplacer.</li>
+          <li xml:lang="de">Eine Adresse kann zur aktuellen Liste hinzugefügt werden, statt sie zu ersetzen.</li>
+          <li xml:lang="pt">É possível adicionar um endereço à lista atual em vez de a substituir.</li>
+          <li xml:lang="it">Un indirizzo si può aggiungere alla scaletta attuale senza sostituirla.</li>
+          <li xml:lang="ro">O adresă poate fi adăugată în lista curentă fără să o înlocuiască.</li>
+          <li xml:lang="ru">Адрес можно добавить в текущий список, не заменяя его.</li>
+          <li>Web videos show their title, and any entry can be renamed and saved with the list.</li>
+          <li xml:lang="es">Los vídeos web muestran su título, y cualquier entrada se puede renombrar y guardar con la lista.</li>
+          <li xml:lang="fr">Les vidéos web affichent leur titre, et chaque entrée peut être renommée et enregistrée avec la liste.</li>
+          <li xml:lang="de">Webvideos zeigen ihren Titel, und jeder Eintrag kann umbenannt und mit der Liste gespeichert werden.</li>
+          <li xml:lang="pt">Os vídeos da web mostram o título, e qualquer entrada pode ser renomeada e guardada com a lista.</li>
+          <li xml:lang="it">I video web mostrano il titolo, e ogni voce si può rinominare e salvare con la scaletta.</li>
+          <li xml:lang="ro">Videoclipurile web își arată titlul, iar orice intrare poate fi redenumită și salvată cu lista.</li>
+          <li xml:lang="ru">Видео из интернета показывают название, а любой пункт можно переименовать и сохранить в списке.</li>
+          <li>Open files only offers video and audio files.</li>
+          <li xml:lang="es">Abrir archivos solo ofrece ficheros de vídeo y audio.</li>
+          <li xml:lang="fr">Ouvrir des fichiers ne propose que des fichiers vidéo et audio.</li>
+          <li xml:lang="de">Dateien öffnen bietet nur Video- und Audiodateien an.</li>
+          <li xml:lang="pt">Abrir ficheiros só mostra ficheiros de vídeo e áudio.</li>
+          <li xml:lang="it">Apri file propone solo file video e audio.</li>
+          <li xml:lang="ro">Deschide fișiere oferă doar fișiere video și audio.</li>
+          <li xml:lang="ru">Открытие файлов показывает только видео и аудио.</li>
+          <li>On web videos, repeated skips make a single jump and loading is shown.</li>
+          <li xml:lang="es">En los vídeos web, varios saltos seguidos hacen uno solo y se indica la carga.</li>
+          <li xml:lang="fr">Sur les vidéos web, des sauts répétés n'en font qu'un et le chargement est indiqué.</li>
+          <li xml:lang="de">Bei Webvideos werden mehrere Sprünge zu einem zusammengefasst und das Laden angezeigt.</li>
+          <li xml:lang="pt">Nos vídeos da web, vários saltos seguidos fazem um só e o carregamento é indicado.</li>
+          <li xml:lang="it">Nei video web, più salti di fila ne fanno uno solo e viene mostrato il caricamento.</li>
+          <li xml:lang="ro">La videoclipurile web, salturile repetate devin unul singur și se indică încărcarea.</li>
+          <li xml:lang="ru">В видео из интернета несколько переходов подряд объединяются в один, загрузка отображается.</li>
+          <li>The audio menu is no longer empty on web videos such as YouTube.</li>
+          <li xml:lang="es">El menú de audio ya no aparece vacío en vídeos web como los de YouTube.</li>
+          <li xml:lang="fr">Le menu audio n'est plus vide sur les vidéos web comme celles de YouTube.</li>
+          <li xml:lang="de">Das Audiomenü ist bei Webvideos wie von YouTube nicht mehr leer.</li>
+          <li xml:lang="pt">O menu de áudio já não aparece vazio em vídeos da web como os do YouTube.</li>
+          <li xml:lang="it">Il menu audio non è più vuoto nei video web come quelli di YouTube.</li>
+          <li xml:lang="ro">Meniul audio nu mai este gol la videoclipurile web precum cele de pe YouTube.</li>
+          <li xml:lang="ru">Меню звука больше не пустое для видео из интернета, например с YouTube.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-29">
       <description>
         <p>First version.</p>

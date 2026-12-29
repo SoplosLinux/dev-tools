@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261229T211632
+Time: 20261229T213119
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -1121,6 +1121,18 @@ Screenshots:
       width: 960
       height: 600
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1798502400
+    description:
+      C: "<p>Better playlists and web videos.</p><ul><li>Open a list from its own menu entry, which only offers M3U files.</li><li>Add an address to the current list instead of replacing it.</li><li>Web videos show their title, and any entry can be renamed and saved with the list.</li><li>Open files only offers video and audio files.</li><li>On web videos, repeated skips make a single jump and loading is shown.</li><li>The audio menu is no longer empty on web videos such as YouTube.</li></ul>"
+      de: "<p>Bessere Wiedergabelisten und Webvideos.</p><ul><li>Eigener Menüeintrag zum Öffnen einer Liste, der nur M3U-Dateien anbietet.</li><li>Eine Adresse kann zur aktuellen Liste hinzugefügt werden, statt sie zu ersetzen.</li><li>Webvideos zeigen ihren Titel, und jeder Eintrag kann umbenannt und mit der Liste gespeichert werden.</li><li>Dateien öffnen bietet nur Video- und Audiodateien an.</li><li>Bei Webvideos werden mehrere Sprünge zu einem zusammengefasst und das Laden angezeigt.</li><li>Das Audiomenü ist bei Webvideos wie von YouTube nicht mehr leer.</li></ul>"
+      es: "<p>Mejoras en las listas y en los vídeos web.</p><ul><li>Abrir lista tiene su propia entrada en el menú, que solo ofrece ficheros M3U.</li><li>Se puede añadir una dirección a la lista actual en lugar de sustituirla.</li><li>Los vídeos web muestran su título, y cualquier entrada se puede renombrar y guardar con la lista.</li><li>Abrir archivos solo ofrece ficheros de vídeo y audio.</li><li>En los vídeos web, varios saltos seguidos hacen uno solo y se indica la carga.</li><li>El menú de audio ya no aparece vacío en vídeos web como los de YouTube.</li></ul>"
+      fr: "<p>Listes et vidéos web améliorées.</p><ul><li>Ouvrir une liste a sa propre entrée de menu, qui ne propose que des fichiers M3U.</li><li>Une adresse peut être ajoutée à la liste actuelle sans la remplacer.</li><li>Les vidéos web affichent leur titre, et chaque entrée peut être renommée et enregistrée avec la liste.</li><li>Ouvrir des fichiers ne propose que des fichiers vidéo et audio.</li><li>Sur les vidéos web, des sauts répétés n'en font qu'un et le chargement est indiqué.</li><li>Le menu audio n'est plus vide sur les vidéos web comme celles de YouTube.</li></ul>"
+      it: "<p>Scalette e video web migliorati.</p><ul><li>Apri scaletta ha una propria voce di menu, che propone solo file M3U.</li><li>Un indirizzo si può aggiungere alla scaletta attuale senza sostituirla.</li><li>I video web mostrano il titolo, e ogni voce si può rinominare e salvare con la scaletta.</li><li>Apri file propone solo file video e audio.</li><li>Nei video web, più salti di fila ne fanno uno solo e viene mostrato il caricamento.</li><li>Il menu audio non è più vuoto nei video web come quelli di YouTube.</li></ul>"
+      pt: "<p>Melhorias nas listas e nos vídeos da web.</p><ul><li>Abrir lista tem a sua própria entrada no menu, que só mostra ficheiros M3U.</li><li>É possível adicionar um endereço à lista atual em vez de a substituir.</li><li>Os vídeos da web mostram o título, e qualquer entrada pode ser renomeada e guardada com a lista.</li><li>Abrir ficheiros só mostra ficheiros de vídeo e áudio.</li><li>Nos vídeos da web, vários saltos seguidos fazem um só e o carregamento é indicado.</li><li>O menu de áudio já não aparece vazio em vídeos da web como os do YouTube.</li></ul>"
+      ro: "<p>Liste și videoclipuri web îmbunătățite.</p><ul><li>Deschiderea unei liste are propria intrare în meniu, care oferă doar fișiere M3U.</li><li>O adresă poate fi adăugată în lista curentă fără să o înlocuiască.</li><li>Videoclipurile web își arată titlul, iar orice intrare poate fi redenumită și salvată cu lista.</li><li>Deschide fișiere oferă doar fișiere video și audio.</li><li>La videoclipurile web, salturile repetate devin unul singur și se indică încărcarea.</li><li>Meniul audio nu mai este gol la videoclipurile web precum cele de pe YouTube.</li></ul>"
+      ru: "<p>Улучшены списки и видео из интернета.</p><ul><li>Отдельный пункт меню для открытия списка, который показывает только файлы M3U.</li><li>Адрес можно добавить в текущий список, не заменяя его.</li><li>Видео из интернета показывают название, а любой пункт можно переименовать и сохранить в списке.</li><li>Открытие файлов показывает только видео и аудио.</li><li>В видео из интернета несколько переходов подряд объединяются в один, загрузка отображается.</li><li>Меню звука больше не пустое для видео из интернета, например с YouTube.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1798502400
