@@ -102,6 +102,24 @@ MD5sum: 15a5528820a0686f06113f443731dc3b
 Description: Image viewer for Soplos Linux
  Image viewer with thumbnails, preview of RAW photos and saving to other formats.
 
+Package: soplos-player
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 8720
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: libavcodec63 | libavcodec-extra63, libavformat63, libavutil61, libswscale10, libswresample7, libpulse0, yt-dlp, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: nodejs
+Priority: optional
+Section: video
+Filename: pool/main/s/soplos-player/soplos-player_3.0.0_amd64.deb
+Size: 3802316
+SHA256: 7f0e90ff96f43680ec3f99729d6cd21212d6ec7dcf8a674ae60cca321cd8d1c4
+SHA1: 492015cb549966fcde9969a747a1c8f0685ceff9
+MD5sum: 1e23857403052f47f2941f14039fd1f6
+Description: Media player for Soplos Linux
+ Video and audio player with its own playback engine, playlists, subtitles, equalizer and videos from web pages.
+
 Package: soplos-repo-manager
 Version: 3.0.0-4
 Architecture: amd64

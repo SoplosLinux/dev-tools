@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261229T121022
+Time: 20261229T133511
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -987,6 +987,140 @@ Releases:
       pt: "<p>Primeira versão.</p><ul><li>Miniaturas, pré-visualização de RAW e gravação noutros formatos.</li></ul>"
       ro: "<p>Prima versiune.</p><ul><li>Miniaturi, previzualizare RAW și salvare în alte formate.</li></ul>"
       ru: "<p>Первая версия.</p><ul><li>Миниатюры, предпросмотр RAW и сохранение в других форматах.</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.player"
+Package: "soplos-player"
+Name:
+  C: "Soplos Player"
+  de: "Soplos Player"
+  es: "Reproductor de Soplos"
+  fr: "Lecteur Soplos"
+  it: "Lettore di Soplos"
+  pt: "Reprodutor do Soplos"
+  ro: "Player Soplos"
+  ru: "Проигрыватель Soplos"
+Summary:
+  C: "Video and audio player"
+  de: "Video- und Audioplayer"
+  es: "Reproductor de vídeo y audio"
+  fr: "Lecteur vidéo et audio"
+  it: "Lettore video e audio"
+  pt: "Reprodutor de vídeo e áudio"
+  ro: "Player video și audio"
+  ru: "Проигрыватель видео и аудио"
+Description:
+  C: "<p>Soplos Player plays videos and music with its own playback engine, with playlists, subtitles, an equalizer and videos from web pages.</p>"
+  de: "<p>Soplos Player spielt Videos und Musik mit einer eigenen Wiedergabe-Engine ab, mit Wiedergabelisten, Untertiteln, Equalizer und Videos von Webseiten.</p>"
+  es: "<p>El Reproductor de Soplos reproduce vídeos y música con su propio motor, con listas, subtítulos, ecualizador y vídeos de páginas web.</p>"
+  fr: "<p>Le Lecteur Soplos lit les vidéos et la musique avec son propre moteur, avec des listes, des sous-titres, un égaliseur et des vidéos de pages web.</p>"
+  it: "<p>Il Lettore di Soplos riproduce video e musica con un proprio motore, con scalette, sottotitoli, equalizzatore e video dalle pagine web.</p>"
+  pt: "<p>O Reprodutor do Soplos reproduz vídeos e música com o seu próprio motor, com listas, legendas, equalizador e vídeos de páginas web.</p>"
+  ro: "<p>Playerul Soplos redă videoclipuri și muzică cu propriul motor, cu liste, subtitrări, egalizator și videoclipuri din pagini web.</p>"
+  ru: "<p>Проигрыватель Soplos воспроизводит видео и музыку собственным движком: списки, субтитры, эквалайзер и видео с веб-страниц.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "AudioVideo"
+  - "Player"
+Icon:
+  cached:
+    - name: "soplos-player.png"
+      width: 48
+      height: 48
+    - name: "soplos-player.png"
+      width: 64
+      height: 64
+    - name: "soplos-player.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-player/icons/48x48/soplos-player.png"
+      width: 48
+      height: 48
+    - url: "soplos-player/icons/64x64/soplos-player.png"
+      width: 64
+      height: 64
+    - url: "soplos-player/icons/128x128/soplos-player.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-player.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "Playing a film"
+      de: "Wiedergabe eines Films"
+      es: "Reproduciendo una película"
+      fr: "Lecture d'un film"
+      it: "Riproduzione di un film"
+      pt: "A reproduzir um filme"
+      ro: "Redarea unui film"
+      ru: "Воспроизведение фильма"
+    source-image:
+      url: "soplos-player/screenshots/screenshot03.png"
+      width: 960
+      height: 600
+  - caption:
+      C: "The start of a film"
+      de: "Der Anfang eines Films"
+      es: "El comienzo de una película"
+      fr: "Le début d'un film"
+      it: "L'inizio di un film"
+      pt: "O início de um filme"
+      ro: "Începutul unui film"
+      ru: "Начало фильма"
+    source-image:
+      url: "soplos-player/screenshots/screenshot02.png"
+      width: 960
+      height: 600
+  - caption:
+      C: "Ready to play"
+      de: "Bereit zur Wiedergabe"
+      es: "Listo para reproducir"
+      fr: "Prêt à lire"
+      it: "Pronto a riprodurre"
+      pt: "Pronto para reproduzir"
+      ro: "Gata de redare"
+      ru: "Готов к воспроизведению"
+    source-image:
+      url: "soplos-player/screenshots/screenshot01.png"
+      width: 960
+      height: 600
+  - caption:
+      C: "The settings"
+      de: "Die Einstellungen"
+      es: "Los ajustes"
+      fr: "Les réglages"
+      it: "Le impostazioni"
+      pt: "As definições"
+      ro: "Setările"
+      ru: "Настройки"
+    source-image:
+      url: "soplos-player/screenshots/screenshot04.png"
+      width: 960
+      height: 600
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1798502400
+    description:
+      C: "<p>First version.</p><ul><li>Video and audio player with its own engine, using FFmpeg to read and decode.</li><li>Videos from web pages such as YouTube, through yt-dlp.</li><li>Playlists with folders, M3U files, shuffle, repeat and resuming where it was left.</li><li>Audio tracks and text subtitles, inside the file or beside it, with their style and delay.</li><li>Ten-band equalizer with presets, loudness control, balance and speed from 0.25 to 4 times.</li><li>Picture adjustments, A-B loop, frame by frame, chapters and snapshots.</li><li>Light and dark theme, accent color, transparency, configurable keys and 8 languages.</li></ul>"
+      de: "<p>Erste Version.</p><ul><li>Video- und Audioplayer mit eigener Engine, die FFmpeg zum Lesen und Dekodieren nutzt.</li><li>Videos von Webseiten wie YouTube über yt-dlp.</li><li>Wiedergabelisten mit Ordnern, M3U-Dateien, Zufall, Wiederholung und Fortsetzen an der letzten Stelle.</li><li>Tonspuren und Textuntertitel, in der Datei oder daneben, mit Stil und Verzögerung.</li><li>Zehnband-Equalizer mit Voreinstellungen, Lautstärkeregelung, Balance und Tempo von 0,25- bis 4-fach.</li><li>Bildeinstellungen, A-B-Schleife, Einzelbild, Kapitel und Schnappschüsse.</li><li>Helles und dunkles Thema, Akzentfarbe, Transparenz, einstellbare Tasten und 8 Sprachen.</li></ul>"
+      es: "<p>Primera versión.</p><ul><li>Reproductor de vídeo y audio con motor propio, que usa FFmpeg para leer y descodificar.</li><li>Vídeos de páginas web como YouTube, mediante yt-dlp.</li><li>Listas con carpetas, ficheros M3U, orden aleatorio, repetición y continuación donde se dejó.</li><li>Pistas de audio y subtítulos de texto, dentro del fichero o junto a él, con su estilo y retardo.</li><li>Ecualizador de diez bandas con patrones, control del volumen, balance y velocidad de 0,25 a 4 veces.</li><li>Ajustes de imagen, repetición de un tramo, fotograma a fotograma, capítulos y capturas.</li><li>Tema claro y oscuro, color de énfasis, transparencia, teclas configurables y 8 idiomas.</li></ul>"
+      fr: "<p>Première version.</p><ul><li>Lecteur vidéo et audio avec son propre moteur, qui utilise FFmpeg pour lire et décoder.</li><li>Vidéos de pages web comme YouTube, grâce à yt-dlp.</li><li>Listes avec dossiers, fichiers M3U, lecture aléatoire, répétition et reprise là où on s'est arrêté.</li><li>Pistes audio et sous-titres texte, dans le fichier ou à côté, avec leur style et leur décalage.</li><li>Égaliseur à dix bandes avec préréglages, contrôle du volume, balance et vitesse de 0,25 à 4 fois.</li><li>Réglages de l'image, boucle A-B, image par image, chapitres et captures.</li><li>Thème clair et sombre, couleur d'accent, transparence, touches configurables et 8 langues.</li></ul>"
+      it: "<p>Prima versione.</p><ul><li>Lettore video e audio con un proprio motore, che usa FFmpeg per leggere e decodificare.</li><li>Video da pagine web come YouTube, tramite yt-dlp.</li><li>Scalette con cartelle, file M3U, ordine casuale, ripetizione e ripresa da dove si era rimasti.</li><li>Tracce audio e sottotitoli di testo, nel file o accanto, con stile e ritardo.</li><li>Equalizzatore a dieci bande con preimpostazioni, controllo del volume, bilanciamento e velocità da 0,25 a 4 volte.</li><li>Regolazioni dell'immagine, ciclo A-B, fotogramma per fotogramma, capitoli e istantanee.</li><li>Tema chiaro e scuro, colore d'accento, trasparenza, tasti configurabili e 8 lingue.</li></ul>"
+      pt: "<p>Primeira versão.</p><ul><li>Reprodutor de vídeo e áudio com motor próprio, que usa o FFmpeg para ler e descodificar.</li><li>Vídeos de páginas web como o YouTube, através do yt-dlp.</li><li>Listas com pastas, ficheiros M3U, ordem aleatória, repetição e retoma onde ficou.</li><li>Faixas de áudio e legendas de texto, no ficheiro ou ao lado, com estilo e atraso.</li><li>Equalizador de dez bandas com predefinições, controlo do volume, balanço e velocidade de 0,25 a 4 vezes.</li><li>Ajustes de imagem, repetição A-B, fotograma a fotograma, capítulos e capturas.</li><li>Tema claro e escuro, cor de destaque, transparência, teclas configuráveis e 8 idiomas.</li></ul>"
+      ro: "<p>Prima versiune.</p><ul><li>Player video și audio cu motor propriu, care folosește FFmpeg pentru citire și decodare.</li><li>Videoclipuri din pagini web precum YouTube, prin yt-dlp.</li><li>Liste cu dosare, fișiere M3U, ordine aleatorie, repetare și reluare de unde a rămas.</li><li>Piste audio și subtitrări text, în fișier sau lângă el, cu stil și întârziere.</li><li>Egalizator cu zece benzi și presetări, controlul volumului, balans și viteză de la 0,25 la 4 ori.</li><li>Ajustări de imagine, buclă A-B, cadru cu cadru, capitole și capturi.</li><li>Temă deschisă și întunecată, culoare de accent, transparență, taste configurabile și 8 limbi.</li></ul>"
+      ru: "<p>Первая версия.</p><ul><li>Проигрыватель видео и аудио с собственным движком; FFmpeg читает и декодирует.</li><li>Видео с веб-страниц, например YouTube, через yt-dlp.</li><li>Списки из папок и файлов M3U, случайный порядок, повтор и продолжение с места остановки.</li><li>Звуковые дорожки и текстовые субтитры, в файле или рядом, со стилем и задержкой.</li><li>Десятиполосный эквалайзер с пресетами, управление громкостью, баланс и скорость от 0,25 до 4.</li><li>Настройки изображения, повтор отрезка, покадровый просмотр, главы и снимки.</li><li>Светлая и тёмная тема, цвет акцента, прозрачность, настраиваемые клавиши и 8 языков.</li></ul>"
 ContentRating:
   oars-1.1: {}
 ---
