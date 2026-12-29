@@ -94,6 +94,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-29">
+      <description>
+        <p>A change in the file dialogs.</p>
+        <p xml:lang="es">Un cambio en los diálogos de archivos.</p>
+        <p xml:lang="fr">Un changement dans les boîtes de dialogue de fichiers.</p>
+        <p xml:lang="de">Eine Änderung in den Dateidialogen.</p>
+        <p xml:lang="pt">Uma alteração nos diálogos de ficheiros.</p>
+        <p xml:lang="it">Una modifica nelle finestre di dialogo dei file.</p>
+        <p xml:lang="ro">O schimbare în dialogurile de fișiere.</p>
+        <p xml:lang="ru">Изменение в диалогах выбора файлов.</p>
+        <ul>
+          <li>The open and save dialogs show the desktop folder in their side bar on every desktop.</li>
+          <li xml:lang="es">Los diálogos de abrir y guardar muestran la carpeta Escritorio en la barra lateral en todos los escritorios.</li>
+          <li xml:lang="fr">Les boîtes d'ouverture et d'enregistrement affichent le dossier Bureau dans la barre latérale sur tous les environnements.</li>
+          <li xml:lang="de">Die Dialoge zum Öffnen und Speichern zeigen auf jedem Desktop den Schreibtisch-Ordner in der Seitenleiste.</li>
+          <li xml:lang="pt">Os diálogos de abrir e guardar mostram a pasta Área de trabalho na barra lateral em todos os ambientes.</li>
+          <li xml:lang="it">Le finestre per aprire e salvare mostrano la cartella Scrivania nella barra laterale in tutti gli ambienti desktop.</li>
+          <li xml:lang="ro">Dialogurile de deschidere și salvare arată dosarul Birou în bara laterală pe toate mediile de lucru.</li>
+          <li xml:lang="ru">В диалогах открытия и сохранения на всех рабочих столах в боковой панели есть папка рабочего стола.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-28">
       <description>
         <p>First version.</p>

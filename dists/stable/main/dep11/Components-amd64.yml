@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261229T133511
+Time: 20261229T211632
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -124,6 +124,18 @@ Screenshots:
       width: 820
       height: 560
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1798502400
+    description:
+      C: "<p>A change in the file dialogs.</p><ul><li>The open and save dialogs show the desktop folder in their side bar on every desktop.</li></ul>"
+      de: "<p>Eine Änderung in den Dateidialogen.</p><ul><li>Die Dialoge zum Öffnen und Speichern zeigen auf jedem Desktop den Schreibtisch-Ordner in der Seitenleiste.</li></ul>"
+      es: "<p>Un cambio en los diálogos de archivos.</p><ul><li>Los diálogos de abrir y guardar muestran la carpeta Escritorio en la barra lateral en todos los escritorios.</li></ul>"
+      fr: "<p>Un changement dans les boîtes de dialogue de fichiers.</p><ul><li>Les boîtes d'ouverture et d'enregistrement affichent le dossier Bureau dans la barre latérale sur tous les environnements.</li></ul>"
+      it: "<p>Una modifica nelle finestre di dialogo dei file.</p><ul><li>Le finestre per aprire e salvare mostrano la cartella Scrivania nella barra laterale in tutti gli ambienti desktop.</li></ul>"
+      pt: "<p>Uma alteração nos diálogos de ficheiros.</p><ul><li>Os diálogos de abrir e guardar mostram a pasta Área de trabalho na barra lateral em todos os ambientes.</li></ul>"
+      ro: "<p>O schimbare în dialogurile de fișiere.</p><ul><li>Dialogurile de deschidere și salvare arată dosarul Birou în bara laterală pe toate mediile de lucru.</li></ul>"
+      ru: "<p>Изменение в диалогах выбора файлов.</p><ul><li>В диалогах открытия и сохранения на всех рабочих столах в боковой панели есть папка рабочего стола.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1798416000
