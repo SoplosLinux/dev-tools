@@ -85,6 +85,44 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-29">
+      <description>
+        <p>Unit and currency conversion, and resizable window.</p>
+        <p xml:lang="es">Conversión de unidades y divisas, y ventana redimensionable.</p>
+        <p xml:lang="fr">Conversion d'unités et de devises, et fenêtre redimensionnable.</p>
+        <p xml:lang="de">Umrechnung von Einheiten und Währungen und ein Fenster mit änderbarer Größe.</p>
+        <p xml:lang="pt">Conversão de unidades e moedas, e janela redimensionável.</p>
+        <p xml:lang="it">Conversione di unità e valute, e finestra ridimensionabile.</p>
+        <p xml:lang="ro">Conversie de unități și valute și fereastră redimensionabilă.</p>
+        <p xml:lang="ru">Перевод единиц и валют и окно изменяемого размера.</p>
+        <ul>
+          <li>Unit converter: length, mass, temperature, area, volume, speed, time and data.</li>
+          <li xml:lang="es">Conversor de unidades: longitud, masa, temperatura, área, volumen, velocidad, tiempo y datos.</li>
+          <li xml:lang="fr">Convertisseur d'unités : longueur, masse, température, surface, volume, vitesse, temps et données.</li>
+          <li xml:lang="de">Einheitenumrechner: Länge, Masse, Temperatur, Fläche, Volumen, Geschwindigkeit, Zeit und Daten.</li>
+          <li xml:lang="pt">Conversor de unidades: comprimento, massa, temperatura, área, volume, velocidade, tempo e dados.</li>
+          <li xml:lang="it">Convertitore di unità: lunghezza, massa, temperatura, area, volume, velocità, tempo e dati.</li>
+          <li xml:lang="ro">Convertor de unități: lungime, masă, temperatură, suprafață, volum, viteză, timp și date.</li>
+          <li xml:lang="ru">Конвертер единиц: длина, масса, температура, площадь, объём, скорость, время и данные.</li>
+          <li>Currency conversion with the daily reference rates of the European Central Bank.</li>
+          <li xml:lang="es">Conversión de divisas con los tipos de referencia diarios del Banco Central Europeo.</li>
+          <li xml:lang="fr">Conversion de devises avec les taux de référence quotidiens de la Banque centrale européenne.</li>
+          <li xml:lang="de">Währungsumrechnung mit den täglichen Referenzkursen der Europäischen Zentralbank.</li>
+          <li xml:lang="pt">Conversão de moedas com as taxas de referência diárias do Banco Central Europeu.</li>
+          <li xml:lang="it">Conversione di valute con i tassi di riferimento giornalieri della Banca centrale europea.</li>
+          <li xml:lang="ro">Conversie valutară cu cursurile de referință zilnice ale Băncii Centrale Europene.</li>
+          <li xml:lang="ru">Перевод валют по ежедневным справочным курсам Европейского центрального банка.</li>
+          <li>Every mode can be resized and maximized, and its contents grow with the window.</li>
+          <li xml:lang="es">Todos los modos se pueden redimensionar y maximizar, y su contenido crece con la ventana.</li>
+          <li xml:lang="fr">Tous les modes peuvent être redimensionnés et agrandis, et leur contenu suit la taille de la fenêtre.</li>
+          <li xml:lang="de">Alle Modi lassen sich in der Größe ändern und maximieren, und ihr Inhalt wächst mit dem Fenster.</li>
+          <li xml:lang="pt">Todos os modos podem ser redimensionados e maximizados, e o conteúdo cresce com a janela.</li>
+          <li xml:lang="it">Tutte le modalità si possono ridimensionare e ingrandire, e il contenuto cresce con la finestra.</li>
+          <li xml:lang="ro">Toate modurile pot fi redimensionate și maximizate, iar conținutul crește odată cu fereastra.</li>
+          <li xml:lang="ru">Все режимы можно растягивать и разворачивать, а содержимое растёт вместе с окном.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-28">
       <description>
         <p>First version.</p>

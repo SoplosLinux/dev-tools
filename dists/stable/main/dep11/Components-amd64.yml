@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261229T114046
+Time: 20261229T115342
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -247,6 +247,18 @@ Screenshots:
       width: 800
       height: 448
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1798502400
+    description:
+      C: "<p>Unit and currency conversion, and resizable window.</p><ul><li>Unit converter: length, mass, temperature, area, volume, speed, time and data.</li><li>Currency conversion with the daily reference rates of the European Central Bank.</li><li>Every mode can be resized and maximized, and its contents grow with the window.</li></ul>"
+      de: "<p>Umrechnung von Einheiten und Währungen und ein Fenster mit änderbarer Größe.</p><ul><li>Einheitenumrechner: Länge, Masse, Temperatur, Fläche, Volumen, Geschwindigkeit, Zeit und Daten.</li><li>Währungsumrechnung mit den täglichen Referenzkursen der Europäischen Zentralbank.</li><li>Alle Modi lassen sich in der Größe ändern und maximieren, und ihr Inhalt wächst mit dem Fenster.</li></ul>"
+      es: "<p>Conversión de unidades y divisas, y ventana redimensionable.</p><ul><li>Conversor de unidades: longitud, masa, temperatura, área, volumen, velocidad, tiempo y datos.</li><li>Conversión de divisas con los tipos de referencia diarios del Banco Central Europeo.</li><li>Todos los modos se pueden redimensionar y maximizar, y su contenido crece con la ventana.</li></ul>"
+      fr: "<p>Conversion d'unités et de devises, et fenêtre redimensionnable.</p><ul><li>Convertisseur d'unités : longueur, masse, température, surface, volume, vitesse, temps et données.</li><li>Conversion de devises avec les taux de référence quotidiens de la Banque centrale européenne.</li><li>Tous les modes peuvent être redimensionnés et agrandis, et leur contenu suit la taille de la fenêtre.</li></ul>"
+      it: "<p>Conversione di unità e valute, e finestra ridimensionabile.</p><ul><li>Convertitore di unità: lunghezza, massa, temperatura, area, volume, velocità, tempo e dati.</li><li>Conversione di valute con i tassi di riferimento giornalieri della Banca centrale europea.</li><li>Tutte le modalità si possono ridimensionare e ingrandire, e il contenuto cresce con la finestra.</li></ul>"
+      pt: "<p>Conversão de unidades e moedas, e janela redimensionável.</p><ul><li>Conversor de unidades: comprimento, massa, temperatura, área, volume, velocidade, tempo e dados.</li><li>Conversão de moedas com as taxas de referência diárias do Banco Central Europeu.</li><li>Todos os modos podem ser redimensionados e maximizados, e o conteúdo cresce com a janela.</li></ul>"
+      ro: "<p>Conversie de unități și valute și fereastră redimensionabilă.</p><ul><li>Convertor de unități: lungime, masă, temperatură, suprafață, volum, viteză, timp și date.</li><li>Conversie valutară cu cursurile de referință zilnice ale Băncii Centrale Europene.</li><li>Toate modurile pot fi redimensionate și maximizate, iar conținutul crește odată cu fereastra.</li></ul>"
+      ru: "<p>Перевод единиц и валют и окно изменяемого размера.</p><ul><li>Конвертер единиц: длина, масса, температура, площадь, объём, скорость, время и данные.</li><li>Перевод валют по ежедневным справочным курсам Европейского центрального банка.</li><li>Все режимы можно растягивать и разворачивать, а содержимое растёт вместе с окном.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1798416000

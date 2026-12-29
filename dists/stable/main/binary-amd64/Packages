@@ -17,19 +17,19 @@ Description: Archive manager for Soplos Linux
  Open, extract and create ZIP, 7z, RAR and TAR archives.
 
 Package: soplos-calc
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 6060
+Installed-Size: 8050
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-calc/soplos-calc_3.0.0_amd64.deb
-Size: 2674118
-SHA256: 6e6332f3c34714df48250f5bfa6b7cacb7b6d636c077108227dd4209093cbf2a
-SHA1: 1f53464e3e6d80d1b1b69b893ca284f12ed4f69a
-MD5sum: e17707a4fb499fcd24347f412c78ec06
+Filename: pool/main/s/soplos-calc/soplos-calc_3.0.0-1_amd64.deb
+Size: 3657936
+SHA256: 324080df0bde28bc962f105633bfb59c31bc5a84c0041cef2f7bfb055e83552c
+SHA1: 27f91dce4b6a9335ae6814bd675d4b0cc6f1c197
+MD5sum: 056c174421c6f4f99d0888384526fdcf
 Description: Calculator for Soplos Linux
  Basic, scientific and graphing calculator for Soplos Linux.
 
