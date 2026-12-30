@@ -94,6 +94,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-30">
+      <description>
+        <p>Files can be handed over to compress.</p>
+        <p xml:lang="es">Se le pueden pasar archivos para comprimir.</p>
+        <p xml:lang="fr">On peut lui confier des fichiers à compresser.</p>
+        <p xml:lang="de">Dateien können zum Packen übergeben werden.</p>
+        <p xml:lang="pt">É possível passar-lhe ficheiros para comprimir.</p>
+        <p xml:lang="it">Si possono passargli file da comprimere.</p>
+        <p xml:lang="ro">I se pot trimite fișiere de comprimat.</p>
+        <p xml:lang="ru">Ему можно передавать файлы для упаковки.</p>
+        <ul>
+          <li>File managers can hand over files to compress.</li>
+          <li xml:lang="es">Los gestores de archivos pueden pasarle archivos para comprimir.</li>
+          <li xml:lang="fr">Les gestionnaires de fichiers peuvent lui confier des fichiers à compresser.</li>
+          <li xml:lang="de">Dateiverwaltungen können ihm Dateien zum Packen übergeben.</li>
+          <li xml:lang="pt">Os gestores de ficheiros podem passar-lhe ficheiros para comprimir.</li>
+          <li xml:lang="it">I gestori di file possono passargli file da comprimere.</li>
+          <li xml:lang="ro">Managerele de fișiere îi pot trimite fișiere de comprimat.</li>
+          <li xml:lang="ru">Файловые менеджеры могут передавать ему файлы для упаковки.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-29">
       <description>
         <p>A change in the file dialogs.</p>
