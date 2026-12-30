@@ -36,6 +36,14 @@
     <p xml:lang="it">Archivi di Soplos apre, estrae e crea archivi ZIP, 7z, RAR e TAR.</p>
     <p xml:lang="ro">Arhivatorul Soplos deschide, extrage și creează arhive ZIP, 7z, RAR și TAR.</p>
     <p xml:lang="ru">Архиватор Soplos открывает, извлекает и создаёт архивы ZIP, 7z, RAR и TAR.</p>
+    <p>To create RAR archives you need to install the rar program yourself. Opening and extracting them does not need it.</p>
+    <p xml:lang="es">Para crear archivos RAR tienes que instalar tú el programa rar. Para abrirlos y extraerlos no hace falta.</p>
+    <p xml:lang="fr">Pour créer des archives RAR, tu dois installer toi-même le programme rar. Il n'est pas nécessaire pour les ouvrir et les extraire.</p>
+    <p xml:lang="de">Um RAR-Archive zu erstellen, musst du das Programm rar selbst installieren. Zum Öffnen und Entpacken wird es nicht gebraucht.</p>
+    <p xml:lang="pt">Para criar arquivos RAR tens de instalar tu o programa rar. Para os abrir e extrair não é preciso.</p>
+    <p xml:lang="it">Per creare archivi RAR devi installare tu il programma rar. Per aprirli ed estrarli non serve.</p>
+    <p xml:lang="ro">Pentru a crea arhive RAR trebuie să instalezi tu programul rar. Pentru a le deschide și extrage nu este nevoie de el.</p>
+    <p xml:lang="ru">Чтобы создавать архивы RAR, нужно самостоятельно установить программу rar. Чтобы открывать и извлекать их, она не нужна.</p>
   </description>
 
   <categories>
@@ -94,6 +102,44 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-30">
+      <description>
+        <p>The proprietary rar program is no longer required.</p>
+        <p xml:lang="es">El programa privativo rar ya no es obligatorio.</p>
+        <p xml:lang="fr">Le programme propriétaire rar n'est plus obligatoire.</p>
+        <p xml:lang="de">Das proprietäre Programm rar ist nicht mehr erforderlich.</p>
+        <p xml:lang="pt">O programa proprietário rar já não é obrigatório.</p>
+        <p xml:lang="it">Il programma proprietario rar non è più obbligatorio.</p>
+        <p xml:lang="ro">Programul proprietar rar nu mai este obligatoriu.</p>
+        <p xml:lang="ru">Проприетарная программа rar больше не обязательна.</p>
+        <ul>
+          <li>The package no longer installs rar.</li>
+          <li xml:lang="es">El paquete ya no instala rar.</li>
+          <li xml:lang="fr">Le paquet n'installe plus rar.</li>
+          <li xml:lang="de">Das Paket installiert rar nicht mehr.</li>
+          <li xml:lang="pt">O pacote já não instala o rar.</li>
+          <li xml:lang="it">Il pacchetto non installa più rar.</li>
+          <li xml:lang="ro">Pachetul nu mai instalează rar.</li>
+          <li xml:lang="ru">Пакет больше не устанавливает rar.</li>
+          <li>RAR archives can be created if you have installed rar; otherwise the option is disabled and says why.</li>
+          <li xml:lang="es">Se pueden crear archivos RAR si has instalado rar; si no, la opción sale desactivada y explica por qué.</li>
+          <li xml:lang="fr">Tu peux créer des archives RAR si tu as installé rar ; sinon, l'option est désactivée et explique pourquoi.</li>
+          <li xml:lang="de">RAR-Archive lassen sich erstellen, wenn du rar installiert hast; sonst ist die Option deaktiviert und nennt den Grund.</li>
+          <li xml:lang="pt">Podes criar arquivos RAR se tiveres instalado o rar; caso contrário, a opção aparece desativada e explica porquê.</li>
+          <li xml:lang="it">Puoi creare archivi RAR se hai installato rar; altrimenti l'opzione è disattivata e spiega perché.</li>
+          <li xml:lang="ro">Poți crea arhive RAR dacă ai instalat rar; altfel, opțiunea este dezactivată și explică de ce.</li>
+          <li xml:lang="ru">Архивы RAR можно создавать, если у тебя установлена программа rar; иначе вариант отключён и указана причина.</li>
+          <li>Opening and extracting RAR archives works as before.</li>
+          <li xml:lang="es">Abrir y extraer archivos RAR funciona igual que antes.</li>
+          <li xml:lang="fr">L'ouverture et l'extraction des archives RAR fonctionnent comme avant.</li>
+          <li xml:lang="de">Das Öffnen und Entpacken von RAR-Archiven funktioniert wie bisher.</li>
+          <li xml:lang="pt">Abrir e extrair arquivos RAR funciona como antes.</li>
+          <li xml:lang="it">Aprire ed estrarre archivi RAR funziona come prima.</li>
+          <li xml:lang="ro">Deschiderea și extragerea arhivelor RAR funcționează ca înainte.</li>
+          <li xml:lang="ru">Архивы RAR открываются и извлекаются как раньше.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2026-12-30">
       <description>
         <p>Files can be handed over to compress.</p>

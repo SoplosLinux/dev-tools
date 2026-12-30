@@ -1,18 +1,18 @@
 Package: soplos-archive
-Version: 3.0.0-2
+Version: 3.0.0-3
 Architecture: amd64
-Installed-Size: 6387
+Installed-Size: 6392
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
-Depends: 7zip, tar, gzip, bzip2, xz-utils, zstd, squashfs-tools, ostree, rar, xdg-utils, libwebkit2gtk-4.1-0, libgtk-3-0
+Depends: 7zip, tar, gzip, bzip2, xz-utils, zstd, squashfs-tools, ostree, xdg-utils, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: 7zip-rar
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-archive/soplos-archive_3.0.0-2_amd64.deb
-Size: 2847782
-SHA256: ba2d3394bd8f5ca018c6e7592e594ff2f8e7995f8b0b029666d7af7709ea618c
-SHA1: 3e4ea5253c40a0026bb201632207142ce70b920b
-MD5sum: e2c7f51ad3fa771d9fe79d23c4b8d919
+Filename: pool/main/s/soplos-archive/soplos-archive_3.0.0-3_amd64.deb
+Size: 2850254
+SHA256: 32fb0b9d0f415d32f7feeaa19a885b61f91ee9308f57d6eb191d677ff49ebf25
+SHA1: 5bd8adfa76e0ea4e20ea24920cf65a3dc2bf1fdc
+MD5sum: a0aaacf82c65d7503130b9c4b7181b93
 Description: Archive manager for Soplos Linux
  Open, extract and create ZIP, 7z, RAR and TAR archives.
 

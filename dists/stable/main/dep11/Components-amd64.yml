@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20261230T015427
+Time: 20261230T180146
 ---
 Type: desktop-application
 ID: "org.soplos.archive"
@@ -27,14 +27,14 @@ Summary:
   ro: "Deschide, extrage și creează arhive"
   ru: "Открытие, извлечение и создание архивов"
 Description:
-  C: "<p>Soplos Archive opens, extracts and creates ZIP, 7z, RAR and TAR archives.</p>"
-  de: "<p>Soplos Archiv öffnet, entpackt und erstellt ZIP-, 7z-, RAR- und TAR-Archive.</p>"
-  es: "<p>El Archivador de Soplos abre, extrae y crea comprimidos ZIP, 7z, RAR y TAR.</p>"
-  fr: "<p>Archives Soplos ouvre, extrait et crée des archives ZIP, 7z, RAR et TAR.</p>"
-  it: "<p>Archivi di Soplos apre, estrae e crea archivi ZIP, 7z, RAR e TAR.</p>"
-  pt: "<p>O Arquivador do Soplos abre, extrai e cria arquivos ZIP, 7z, RAR e TAR.</p>"
-  ro: "<p>Arhivatorul Soplos deschide, extrage și creează arhive ZIP, 7z, RAR și TAR.</p>"
-  ru: "<p>Архиватор Soplos открывает, извлекает и создаёт архивы ZIP, 7z, RAR и TAR.</p>"
+  C: "<p>Soplos Archive opens, extracts and creates ZIP, 7z, RAR and TAR archives.</p><p>To create RAR archives you need to install the rar program yourself. Opening and extracting them does not need it.</p>"
+  de: "<p>Soplos Archiv öffnet, entpackt und erstellt ZIP-, 7z-, RAR- und TAR-Archive.</p><p>Um RAR-Archive zu erstellen, musst du das Programm rar selbst installieren. Zum Öffnen und Entpacken wird es nicht gebraucht.</p>"
+  es: "<p>El Archivador de Soplos abre, extrae y crea comprimidos ZIP, 7z, RAR y TAR.</p><p>Para crear archivos RAR tienes que instalar tú el programa rar. Para abrirlos y extraerlos no hace falta.</p>"
+  fr: "<p>Archives Soplos ouvre, extrait et crée des archives ZIP, 7z, RAR et TAR.</p><p>Pour créer des archives RAR, tu dois installer toi-même le programme rar. Il n'est pas nécessaire pour les ouvrir et les extraire.</p>"
+  it: "<p>Archivi di Soplos apre, estrae e crea archivi ZIP, 7z, RAR e TAR.</p><p>Per creare archivi RAR devi installare tu il programma rar. Per aprirli ed estrarli non serve.</p>"
+  pt: "<p>O Arquivador do Soplos abre, extrai e cria arquivos ZIP, 7z, RAR e TAR.</p><p>Para criar arquivos RAR tens de instalar tu o programa rar. Para os abrir e extrair não é preciso.</p>"
+  ro: "<p>Arhivatorul Soplos deschide, extrage și creează arhive ZIP, 7z, RAR și TAR.</p><p>Pentru a crea arhive RAR trebuie să instalezi tu programul rar. Pentru a le deschide și extrage nu este nevoie de el.</p>"
+  ru: "<p>Архиватор Soplos открывает, извлекает и создаёт архивы ZIP, 7z, RAR и TAR.</p><p>Чтобы создавать архивы RAR, нужно самостоятельно установить программу rar. Чтобы открывать и извлекать их, она не нужна.</p>"
 ProjectLicense: "GPL-3.0-or-later"
 Developer:
   id: "org.soplos"
@@ -124,6 +124,18 @@ Screenshots:
       width: 820
       height: 560
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1798588800
+    description:
+      C: "<p>The proprietary rar program is no longer required.</p><ul><li>The package no longer installs rar.</li><li>RAR archives can be created if you have installed rar; otherwise the option is disabled and says why.</li><li>Opening and extracting RAR archives works as before.</li></ul>"
+      de: "<p>Das proprietäre Programm rar ist nicht mehr erforderlich.</p><ul><li>Das Paket installiert rar nicht mehr.</li><li>RAR-Archive lassen sich erstellen, wenn du rar installiert hast; sonst ist die Option deaktiviert und nennt den Grund.</li><li>Das Öffnen und Entpacken von RAR-Archiven funktioniert wie bisher.</li></ul>"
+      es: "<p>El programa privativo rar ya no es obligatorio.</p><ul><li>El paquete ya no instala rar.</li><li>Se pueden crear archivos RAR si has instalado rar; si no, la opción sale desactivada y explica por qué.</li><li>Abrir y extraer archivos RAR funciona igual que antes.</li></ul>"
+      fr: "<p>Le programme propriétaire rar n'est plus obligatoire.</p><ul><li>Le paquet n'installe plus rar.</li><li>Tu peux créer des archives RAR si tu as installé rar ; sinon, l'option est désactivée et explique pourquoi.</li><li>L'ouverture et l'extraction des archives RAR fonctionnent comme avant.</li></ul>"
+      it: "<p>Il programma proprietario rar non è più obbligatorio.</p><ul><li>Il pacchetto non installa più rar.</li><li>Puoi creare archivi RAR se hai installato rar; altrimenti l'opzione è disattivata e spiega perché.</li><li>Aprire ed estrarre archivi RAR funziona come prima.</li></ul>"
+      pt: "<p>O programa proprietário rar já não é obrigatório.</p><ul><li>O pacote já não instala o rar.</li><li>Podes criar arquivos RAR se tiveres instalado o rar; caso contrário, a opção aparece desativada e explica porquê.</li><li>Abrir e extrair arquivos RAR funciona como antes.</li></ul>"
+      ro: "<p>Programul proprietar rar nu mai este obligatoriu.</p><ul><li>Pachetul nu mai instalează rar.</li><li>Poți crea arhive RAR dacă ai instalat rar; altfel, opțiunea este dezactivată și explică de ce.</li><li>Deschiderea și extragerea arhivelor RAR funcționează ca înainte.</li></ul>"
+      ru: "<p>Проприетарная программа rar больше не обязательна.</p><ul><li>Пакет больше не устанавливает rar.</li><li>Архивы RAR можно создавать, если у тебя установлена программа rar; иначе вариант отключён и указана причина.</li><li>Архивы RAR открываются и извлекаются как раньше.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1798588800
