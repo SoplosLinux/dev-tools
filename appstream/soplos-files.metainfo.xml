@@ -95,6 +95,68 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-30">
+      <description>
+        <p>Places and bookmarks in the order you want, and rar is no longer required.</p>
+        <p xml:lang="es">Lugares y marcadores en el orden que quieras, y rar ya no es obligatorio.</p>
+        <p xml:lang="fr">Emplacements et signets dans l'ordre que tu veux, et rar n'est plus obligatoire.</p>
+        <p xml:lang="de">Orte und Lesezeichen in deiner Reihenfolge, und rar ist nicht mehr erforderlich.</p>
+        <p xml:lang="pt">Locais e marcadores pela ordem que quiseres, e o rar já não é obrigatório.</p>
+        <p xml:lang="it">Risorse e segnalibri nell'ordine che vuoi, e rar non è più obbligatorio.</p>
+        <p xml:lang="ro">Locuri și semne de carte în ordinea dorită, iar rar nu mai este obligatoriu.</p>
+        <p xml:lang="ru">Точки входа и закладки в нужном тебе порядке, а rar больше не обязателен.</p>
+        <ul>
+          <li>Drag the folders in Places and the bookmarks to change their order.</li>
+          <li xml:lang="es">Arrastra las carpetas de Lugares y los marcadores para cambiar su orden.</li>
+          <li xml:lang="fr">Fais glisser les dossiers des emplacements et les signets pour changer leur ordre.</li>
+          <li xml:lang="de">Ziehe die Ordner unter Orte und die Lesezeichen, um ihre Reihenfolge zu ändern.</li>
+          <li xml:lang="pt">Arrasta as pastas dos locais e os marcadores para mudar a sua ordem.</li>
+          <li xml:lang="it">Trascina le cartelle in Risorse e i segnalibri per cambiarne l'ordine.</li>
+          <li xml:lang="ro">Trage dosarele din Locuri și semnele de carte pentru a le schimba ordinea.</li>
+          <li xml:lang="ru">Перетаскивай папки в точках входа и закладки, чтобы изменить их порядок.</li>
+          <li>Drag a folder to the bookmarks to add it, also from another program.</li>
+          <li xml:lang="es">Arrastra una carpeta a los marcadores para añadirla, también desde otro programa.</li>
+          <li xml:lang="fr">Fais glisser un dossier vers les signets pour l'ajouter, même depuis un autre programme.</li>
+          <li xml:lang="de">Ziehe einen Ordner zu den Lesezeichen, um ihn hinzuzufügen, auch aus einem anderen Programm.</li>
+          <li xml:lang="pt">Arrasta uma pasta para os marcadores para a adicionar, também a partir de outro programa.</li>
+          <li xml:lang="it">Trascina una cartella nei segnalibri per aggiungerla, anche da un altro programma.</li>
+          <li xml:lang="ro">Trage un dosar la semnele de carte pentru a-l adăuga, chiar și din alt program.</li>
+          <li xml:lang="ru">Перетащи папку в закладки, чтобы добавить её, в том числе из другой программы.</li>
+          <li>The tabs are in the top bar, as in Soplos Terminal, and leave more room for the files.</li>
+          <li xml:lang="es">Las pestañas están en la barra superior, como en Soplos Terminal, y dejan más sitio a los archivos.</li>
+          <li xml:lang="fr">Les onglets sont dans la barre supérieure, comme dans Soplos Terminal, et laissent plus de place aux fichiers.</li>
+          <li xml:lang="de">Die Tabs sind in der oberen Leiste, wie in Soplos Terminal, und lassen mehr Platz für die Dateien.</li>
+          <li xml:lang="pt">Os separadores estão na barra superior, como no Soplos Terminal, e deixam mais espaço para os ficheiros.</li>
+          <li xml:lang="it">Le schede sono nella barra superiore, come in Soplos Terminal, e lasciano più spazio ai file.</li>
+          <li xml:lang="ro">Filele sunt în bara de sus, ca în Soplos Terminal, și lasă mai mult loc pentru fișiere.</li>
+          <li xml:lang="ru">Вкладки находятся на верхней панели, как в Soplos Terminal, и оставляют больше места для файлов.</li>
+          <li>Adding a bookmark from the menu of a folder works.</li>
+          <li xml:lang="es">Añadir un marcador desde el menú de una carpeta ya funciona.</li>
+          <li xml:lang="fr">L'ajout d'un signet depuis le menu d'un dossier fonctionne.</li>
+          <li xml:lang="de">Das Hinzufügen eines Lesezeichens über das Menü eines Ordners funktioniert.</li>
+          <li xml:lang="pt">Adicionar um marcador a partir do menu de uma pasta já funciona.</li>
+          <li xml:lang="it">Aggiungere un segnalibro dal menu di una cartella ora funziona.</li>
+          <li xml:lang="ro">Adăugarea unui semn de carte din meniul unui dosar funcționează.</li>
+          <li xml:lang="ru">Добавление закладки из меню папки теперь работает.</li>
+          <li>The option to show the full path in the window title is applied.</li>
+          <li xml:lang="es">La opción de mostrar la ruta completa en el título de la ventana ya se aplica.</li>
+          <li xml:lang="fr">L'option d'afficher le chemin complet dans le titre de la fenêtre est appliquée.</li>
+          <li xml:lang="de">Die Option für den vollständigen Pfad im Fenstertitel wird angewendet.</li>
+          <li xml:lang="pt">A opção de mostrar o caminho completo no título da janela já é aplicada.</li>
+          <li xml:lang="it">L'opzione per mostrare il percorso completo nel titolo della finestra viene applicata.</li>
+          <li xml:lang="ro">Opțiunea de a arăta calea completă în titlul ferestrei este aplicată.</li>
+          <li xml:lang="ru">Настройка полного пути в заголовке окна теперь применяется.</li>
+          <li>The proprietary rar program is no longer installed. It is only needed to create rar archives, not to extract them.</li>
+          <li xml:lang="es">Ya no se instala el programa privativo rar. Solo hace falta para crear archivos rar, no para extraerlos.</li>
+          <li xml:lang="fr">Le programme propriétaire rar n'est plus installé. Il ne sert qu'à créer des archives rar, pas à les extraire.</li>
+          <li xml:lang="de">Das proprietäre Programm rar wird nicht mehr installiert. Es ist nur zum Erstellen von rar-Archiven nötig, nicht zum Entpacken.</li>
+          <li xml:lang="pt">O programa proprietário rar já não é instalado. Só é preciso para criar arquivos rar, não para os extrair.</li>
+          <li xml:lang="it">Il programma proprietario rar non viene più installato. Serve solo per creare archivi rar, non per estrarli.</li>
+          <li xml:lang="ro">Programul proprietar rar nu mai este instalat. Este necesar doar pentru a crea arhive rar, nu pentru a le extrage.</li>
+          <li xml:lang="ru">Проприетарная программа rar больше не устанавливается. Она нужна только для создания архивов rar, но не для распаковки.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-30">
       <description>
         <p>First version.</p>
