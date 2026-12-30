@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.files</id>
+  <pkgname>soplos-files</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <name>Soplos Files</name>
+  <name xml:lang="es">Archivos de Soplos</name>
+  <name xml:lang="fr">Fichiers Soplos</name>
+  <name xml:lang="de">Soplos Files</name>
+  <name xml:lang="pt">Ficheiros do Soplos</name>
+  <name xml:lang="it">File di Soplos</name>
+  <name xml:lang="ro">Fișiere Soplos</name>
+  <name xml:lang="ru">Файлы Soplos</name>
+
+  <summary>File manager</summary>
+  <summary xml:lang="es">Gestor de archivos</summary>
+  <summary xml:lang="fr">Gestionnaire de fichiers</summary>
+  <summary xml:lang="de">Dateiverwaltung</summary>
+  <summary xml:lang="pt">Gestor de ficheiros</summary>
+  <summary xml:lang="it">Gestore di file</summary>
+  <summary xml:lang="ro">Manager de fișiere</summary>
+  <summary xml:lang="ru">Файловый менеджер</summary>
+
+  <description>
+    <p>Soplos Files browses and organises your files, with tabs, a split view, a preview panel, searching and many settings.</p>
+    <p xml:lang="es">Archivos de Soplos permite explorar y organizar tus archivos, con pestañas, pantalla dividida, vista previa, búsqueda y muchos ajustes.</p>
+    <p xml:lang="fr">Fichiers Soplos permet de parcourir et d'organiser tes fichiers, avec des onglets, une vue divisée, un aperçu, la recherche et de nombreux réglages.</p>
+    <p xml:lang="de">Soplos Files durchsucht und ordnet deine Dateien, mit Tabs, geteilter Ansicht, Vorschau, Suche und vielen Einstellungen.</p>
+    <p xml:lang="pt">O Ficheiros do Soplos permite explorar e organizar os teus ficheiros, com separadores, vista dividida, pré-visualização, pesquisa e muitas definições.</p>
+    <p xml:lang="it">File di Soplos sfoglia e organizza i tuoi file, con schede, vista divisa, anteprima, ricerca e molte impostazioni.</p>
+    <p xml:lang="ro">Fișiere Soplos răsfoiește și organizează fișierele tale, cu file, vizualizare divizată, previzualizare, căutare și multe setări.</p>
+    <p xml:lang="ru">Файлы Soplos позволяют просматривать и упорядочивать файлы: вкладки, разделённое окно, предпросмотр, поиск и много настроек.</p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>FileTools</category>
+    <category>FileManager</category>
+  </categories>
+  <launchable type="desktop-id">soplos-files.desktop</launchable>
+  <url type="homepage">https://soplos.org</url>
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Home folder in icon view</caption>
+      <caption xml:lang="es">Carpeta personal en vista de iconos</caption>
+      <caption xml:lang="fr">Dossier personnel en vue icônes</caption>
+      <caption xml:lang="de">Persönlicher Ordner in der Symbolansicht</caption>
+      <caption xml:lang="pt">Pasta pessoal na vista de ícones</caption>
+      <caption xml:lang="it">Cartella home nella vista a icone</caption>
+      <caption xml:lang="ro">Dosarul personal în vizualizarea cu pictograme</caption>
+      <caption xml:lang="ru">Домашняя папка в виде значков</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Folder tree in the side bar</caption>
+      <caption xml:lang="es">Árbol de carpetas en la barra lateral</caption>
+      <caption xml:lang="fr">Arborescence dans la barre latérale</caption>
+      <caption xml:lang="de">Ordnerbaum in der Seitenleiste</caption>
+      <caption xml:lang="pt">Árvore de pastas na barra lateral</caption>
+      <caption xml:lang="it">Albero delle cartelle nella barra laterale</caption>
+      <caption xml:lang="ro">Arborele de dosare în bara laterală</caption>
+      <caption xml:lang="ru">Дерево папок на боковой панели</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Terminal panel below the files</caption>
+      <caption xml:lang="es">Panel de terminal bajo los archivos</caption>
+      <caption xml:lang="fr">Panneau de terminal sous les fichiers</caption>
+      <caption xml:lang="de">Terminalfeld unter den Dateien</caption>
+      <caption xml:lang="pt">Painel de terminal por baixo dos ficheiros</caption>
+      <caption xml:lang="it">Pannello terminale sotto i file</caption>
+      <caption xml:lang="ro">Panoul de terminal sub fișiere</caption>
+      <caption xml:lang="ru">Панель терминала под файлами</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Split view with the function keys</caption>
+      <caption xml:lang="es">Pantalla dividida con las teclas de función</caption>
+      <caption xml:lang="fr">Vue divisée avec les touches de fonction</caption>
+      <caption xml:lang="de">Geteilte Ansicht mit den Funktionstasten</caption>
+      <caption xml:lang="pt">Vista dividida com as teclas de função</caption>
+      <caption xml:lang="it">Vista divisa con i tasti funzione</caption>
+      <caption xml:lang="ro">Vizualizare divizată cu tastele funcționale</caption>
+      <caption xml:lang="ru">Разделённое окно с функциональными клавишами</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="3.0.0" date="2026-12-30">
+      <description>
+        <p>First version.</p>
+        <p xml:lang="es">Primera versión.</p>
+        <p xml:lang="fr">Première version.</p>
+        <p xml:lang="de">Erste Version.</p>
+        <p xml:lang="pt">Primeira versão.</p>
+        <p xml:lang="it">Prima versione.</p>
+        <p xml:lang="ro">Prima versiune.</p>
+        <p xml:lang="ru">Первая версия.</p>
+        <ul>
+          <li>Icon, compact and details views, with tabs and a split view.</li>
+          <li xml:lang="es">Vistas de iconos, compacta y de detalles, con pestañas y pantalla dividida.</li>
+          <li xml:lang="fr">Vues icônes, compacte et détails, avec onglets et vue divisée.</li>
+          <li xml:lang="de">Symbol-, Kompakt- und Detailansicht, mit Tabs und geteilter Ansicht.</li>
+          <li xml:lang="pt">Vistas de ícones, compacta e de detalhes, com separadores e vista dividida.</li>
+          <li xml:lang="it">Viste a icone, compatta e a dettagli, con schede e vista divisa.</li>
+          <li xml:lang="ro">Vizualizări cu pictograme, compactă și detaliată, cu file și vizualizare divizată.</li>
+          <li xml:lang="ru">Значки, компактный и подробный вид, вкладки и разделённое окно.</li>
+          <li>Preview panel with quick editing of text files.</li>
+          <li xml:lang="es">Panel de vista previa con edición rápida de ficheros de texto.</li>
+          <li xml:lang="fr">Panneau d'aperçu avec modification rapide des fichiers texte.</li>
+          <li xml:lang="de">Vorschaufeld mit schneller Bearbeitung von Textdateien.</li>
+          <li xml:lang="pt">Painel de pré-visualização com edição rápida de ficheiros de texto.</li>
+          <li xml:lang="it">Pannello di anteprima con modifica rapida dei file di testo.</li>
+          <li xml:lang="ro">Panou de previzualizare cu editare rapidă a fișierelor text.</li>
+          <li xml:lang="ru">Панель предпросмотра с быстрым редактированием текстовых файлов.</li>
+          <li>Search in subfolders, rename several files at once, undo and properties with permissions.</li>
+          <li xml:lang="es">Búsqueda en subcarpetas, renombrar varios a la vez, deshacer y propiedades con permisos.</li>
+          <li xml:lang="fr">Recherche dans les sous-dossiers, renommage multiple, annulation et propriétés avec permissions.</li>
+          <li xml:lang="de">Suche in Unterordnern, mehrere Dateien umbenennen, Rückgängig und Eigenschaften mit Berechtigungen.</li>
+          <li xml:lang="pt">Pesquisa nas subpastas, mudar o nome a vários, anular e propriedades com permissões.</li>
+          <li xml:lang="it">Ricerca nelle sottocartelle, rinomina multipla, annullamento e proprietà con permessi.</li>
+          <li xml:lang="ro">Căutare în subdosare, redenumirea mai multor fișiere, anulare și proprietăți cu permisiuni.</li>
+          <li xml:lang="ru">Поиск во вложенных папках, массовое переименование, отмена и свойства с правами доступа.</li>
+          <li>Thumbnails, and an icon of your choice for any folder.</li>
+          <li xml:lang="es">Miniaturas, y el icono que quieras en cada carpeta.</li>
+          <li xml:lang="fr">Miniatures, et l'icône de ton choix pour chaque dossier.</li>
+          <li xml:lang="de">Vorschaubilder und ein eigenes Symbol für jeden Ordner.</li>
+          <li xml:lang="pt">Miniaturas e o ícone que quiseres em cada pasta.</li>
+          <li xml:lang="it">Miniature e l'icona che preferisci per ogni cartella.</li>
+          <li xml:lang="ro">Miniaturi și pictograma dorită pentru fiecare dosar.</li>
+          <li xml:lang="ru">Миниатюры и свой значок для любой папки.</li>
+          <li>Disks, network browsing, recent files and trash, with drag and drop from and to other programs.</li>
+          <li xml:lang="es">Discos, navegación por la red, recientes y papelera, con arrastrar y soltar desde y hacia otros programas.</li>
+          <li xml:lang="fr">Disques, navigation réseau, fichiers récents et corbeille, avec glisser-déposer depuis et vers d'autres programmes.</li>
+          <li xml:lang="de">Laufwerke, Netzwerkansicht, zuletzt verwendete Dateien und Papierkorb, mit Ziehen und Ablegen von und zu anderen Programmen.</li>
+          <li xml:lang="pt">Discos, navegação na rede, recentes e lixo, com arrastar e largar de e para outros programas.</li>
+          <li xml:lang="it">Dischi, navigazione in rete, file recenti e cestino, con trascinamento da e verso altri programmi.</li>
+          <li xml:lang="ro">Discuri, răsfoirea rețelei, fișiere recente și coș, cu tragere și plasare din și spre alte programe.</li>
+          <li xml:lang="ru">Диски, обзор сети, недавние файлы и корзина, перетаскивание из других программ и в них.</li>
+          <li>Keyboard shortcuts that can be changed, and a function key bar in split view.</li>
+          <li xml:lang="es">Atajos de teclado configurables, y barra de teclas de función con la pantalla dividida.</li>
+          <li xml:lang="fr">Raccourcis clavier modifiables et barre de touches de fonction en vue divisée.</li>
+          <li xml:lang="de">Anpassbare Tastenkürzel und eine Funktionstastenleiste in der geteilten Ansicht.</li>
+          <li xml:lang="pt">Atalhos de teclado configuráveis e barra de teclas de função na vista dividida.</li>
+          <li xml:lang="it">Scorciatoie modificabili e barra dei tasti funzione nella vista divisa.</li>
+          <li xml:lang="ro">Scurtături configurabile și o bară de taste funcționale în vizualizarea divizată.</li>
+          <li xml:lang="ru">Настраиваемые горячие клавиши и панель функциональных клавиш в разделённом окне.</li>
+          <li>Terminal panel with the engine of Soplos Terminal, which follows the folder and the other way round.</li>
+          <li xml:lang="es">Panel de terminal con el motor de Soplos Terminal, que sigue la carpeta y al revés.</li>
+          <li xml:lang="fr">Panneau de terminal avec le moteur de Soplos Terminal, qui suit le dossier et inversement.</li>
+          <li xml:lang="de">Terminalfeld mit der Engine von Soplos Terminal, das dem Ordner folgt und umgekehrt.</li>
+          <li xml:lang="pt">Painel de terminal com o motor do Soplos Terminal, que segue a pasta e vice-versa.</li>
+          <li xml:lang="it">Pannello terminale con il motore di Soplos Terminal, che segue la cartella e viceversa.</li>
+          <li xml:lang="ro">Panou de terminal cu motorul Soplos Terminal, care urmează dosarul și invers.</li>
+          <li xml:lang="ru">Панель терминала на движке Soplos Terminal: следует за папкой, и наоборот.</li>
+          <li>Connections to FTP, FTPS, SFTP, SMB and WebDAV servers.</li>
+          <li xml:lang="es">Conexiones a servidores FTP, FTPS, SFTP, SMB y WebDAV.</li>
+          <li xml:lang="fr">Connexions aux serveurs FTP, FTPS, SFTP, SMB et WebDAV.</li>
+          <li xml:lang="de">Verbindungen zu FTP-, FTPS-, SFTP-, SMB- und WebDAV-Servern.</li>
+          <li xml:lang="pt">Ligações a servidores FTP, FTPS, SFTP, SMB e WebDAV.</li>
+          <li xml:lang="it">Connessioni a server FTP, FTPS, SFTP, SMB e WebDAV.</li>
+          <li xml:lang="ro">Conexiuni la servere FTP, FTPS, SFTP, SMB și WebDAV.</li>
+          <li xml:lang="ru">Подключение к серверам FTP, FTPS, SFTP, SMB и WebDAV.</li>
+          <li>S3 buckets as folders (Cloudflare R2, Amazon, Backblaze, Wasabi, Google and others), with the keys in the system keyring.</li>
+          <li xml:lang="es">Buckets S3 como carpetas (Cloudflare R2, Amazon, Backblaze, Wasabi, Google y otros), con las claves en el llavero del sistema.</li>
+          <li xml:lang="fr">Les buckets S3 comme des dossiers (Cloudflare R2, Amazon, Backblaze, Wasabi, Google et d'autres), avec les clés dans le trousseau du système.</li>
+          <li xml:lang="de">S3-Buckets als Ordner (Cloudflare R2, Amazon, Backblaze, Wasabi, Google und andere), mit den Schlüsseln im Schlüsselbund des Systems.</li>
+          <li xml:lang="pt">Buckets S3 como pastas (Cloudflare R2, Amazon, Backblaze, Wasabi, Google e outros), com as chaves no porta-chaves do sistema.</li>
+          <li xml:lang="it">Bucket S3 come cartelle (Cloudflare R2, Amazon, Backblaze, Wasabi, Google e altri), con le chiavi nel portachiavi di sistema.</li>
+          <li xml:lang="ro">Bucketuri S3 ca dosare (Cloudflare R2, Amazon, Backblaze, Wasabi, Google și altele), cu cheile în inelul de chei al sistemului.</li>
+          <li xml:lang="ru">Бакеты S3 как папки (Cloudflare R2, Amazon, Backblaze, Wasabi, Google и другие), ключи хранятся в связке ключей системы.</li>
+          <li>Compressing to zip, 7z, rar and tar archives, and extracting them.</li>
+          <li xml:lang="es">Compresión en zip, 7z, rar y tar, y extracción.</li>
+          <li xml:lang="fr">Compression en zip, 7z, rar et tar, et extraction.</li>
+          <li xml:lang="de">Packen als zip, 7z, rar und tar sowie Entpacken.</li>
+          <li xml:lang="pt">Compressão em zip, 7z, rar e tar, e extração.</li>
+          <li xml:lang="it">Compressione in zip, 7z, rar e tar, ed estrazione.</li>
+          <li xml:lang="ro">Comprimare în zip, 7z, rar și tar, și extragere.</li>
+          <li xml:lang="ru">Упаковка в zip, 7z, rar и tar и распаковка.</li>
+          <li>Menus to open with another program, open a terminal, create new files and copy or move to a folder.</li>
+          <li xml:lang="es">Menús para abrir con otro programa, abrir una terminal, crear archivos nuevos y copiar o mover a una carpeta.</li>
+          <li xml:lang="fr">Menus pour ouvrir avec un autre programme, ouvrir un terminal, créer des fichiers et copier ou déplacer vers un dossier.</li>
+          <li xml:lang="de">Menüs zum Öffnen mit einem anderen Programm, für ein Terminal, neue Dateien sowie Kopieren oder Verschieben in einen Ordner.</li>
+          <li xml:lang="pt">Menus para abrir com outro programa, abrir um terminal, criar ficheiros e copiar ou mover para uma pasta.</li>
+          <li xml:lang="it">Menu per aprire con un altro programma, aprire un terminale, creare file e copiare o spostare in una cartella.</li>
+          <li xml:lang="ro">Meniuri pentru deschidere cu alt program, deschiderea unui terminal, fișiere noi și copiere sau mutare într-un dosar.</li>
+          <li xml:lang="ru">Меню: открыть другой программой, открыть терминал, создать новые файлы, копировать или переместить в папку.</li>
+          <li>Folders opened as administrator, with Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="es">Carpetas abiertas como administrador, con Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="fr">Dossiers ouverts en tant qu'administrateur, avec Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="de">Ordner als Administrator öffnen, mit Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="pt">Pastas abertas como administrador, com Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="it">Cartelle aperte come amministratore, con Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="ro">Dosare deschise ca administrator, cu Ctrl+Alt+Shift+A.</li>
+          <li xml:lang="ru">Открытие папок от имени администратора, Ctrl+Alt+Shift+A.</li>
+          <li>Menu bar shown with Ctrl+M, and icon size from the menu or with Ctrl+Scroll.</li>
+          <li xml:lang="es">Barra de menús con Ctrl+M, y tamaño de los iconos desde el menú o con Ctrl+rueda.</li>
+          <li xml:lang="fr">Barre de menus avec Ctrl+M, et taille des icônes depuis le menu ou avec Ctrl+molette.</li>
+          <li xml:lang="de">Menüleiste mit Ctrl+M, Symbolgröße über das Menü oder mit Ctrl+Mausrad.</li>
+          <li xml:lang="pt">Barra de menus com Ctrl+M, e tamanho dos ícones pelo menu ou com Ctrl+roda.</li>
+          <li xml:lang="it">Barra dei menu con Ctrl+M, e dimensione delle icone dal menu o con Ctrl+rotellina.</li>
+          <li xml:lang="ro">Bara de meniuri cu Ctrl+M și dimensiunea pictogramelor din meniu sau cu Ctrl+rotiță.</li>
+          <li xml:lang="ru">Строка меню по Ctrl+M, размер значков из меню или Ctrl+колесо.</li>
+          <li>The program that opens each type of file can be changed, and new files can be of several types.</li>
+          <li xml:lang="es">Se puede cambiar el programa que abre cada tipo de archivo, y crear archivos nuevos de varios tipos.</li>
+          <li xml:lang="fr">Tu peux changer le programme qui ouvre chaque type de fichier et créer des fichiers de plusieurs types.</li>
+          <li xml:lang="de">Das Programm für jeden Dateityp lässt sich ändern, und neue Dateien gibt es in mehreren Typen.</li>
+          <li xml:lang="pt">Podes mudar o programa que abre cada tipo de ficheiro e criar ficheiros de vários tipos.</li>
+          <li xml:lang="it">Puoi cambiare il programma che apre ogni tipo di file e creare file di diversi tipi.</li>
+          <li xml:lang="ro">Poți schimba programul care deschide fiecare tip de fișier și poți crea fișiere de mai multe tipuri.</li>
+          <li xml:lang="ru">Можно сменить программу для каждого типа файлов и создавать файлы разных типов.</li>
+          <li>In split view, Shift+F5 compresses into the other view and Shift+F9 extracts there.</li>
+          <li xml:lang="es">Con la pantalla dividida, Shift+F5 comprime en la otra vista y Shift+F9 extrae en ella.</li>
+          <li xml:lang="fr">En vue divisée, Shift+F5 compresse dans l'autre vue et Shift+F9 y extrait.</li>
+          <li xml:lang="de">In der geteilten Ansicht packt Shift+F5 in die andere Ansicht und Shift+F9 entpackt dorthin.</li>
+          <li xml:lang="pt">Na vista dividida, Shift+F5 comprime para a outra vista e Shift+F9 extrai para lá.</li>
+          <li xml:lang="it">Nella vista divisa, Shift+F5 comprime nell'altra vista e Shift+F9 vi estrae.</li>
+          <li xml:lang="ro">În vizualizarea divizată, Shift+F5 comprimă în cealaltă vizualizare, iar Shift+F9 extrage acolo.</li>
+          <li xml:lang="ru">В разделённом окне Shift+F5 упаковывает в другую панель, а Shift+F9 распаковывает туда.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>
