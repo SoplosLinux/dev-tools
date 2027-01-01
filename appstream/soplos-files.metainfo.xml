@@ -95,6 +95,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-3" date="2027-01-01">
+      <description>
+        <p>Soplos Files in the default applications of Xfce.</p>
+        <p xml:lang="es">Soplos Files en las aplicaciones predeterminadas de Xfce.</p>
+        <p xml:lang="fr">Soplos Files dans les applications par défaut de Xfce.</p>
+        <p xml:lang="de">Soplos Files bei den Standardanwendungen von Xfce.</p>
+        <p xml:lang="pt">Soplos Files nas aplicações predefinidas do Xfce.</p>
+        <p xml:lang="it">Soplos Files nelle applicazioni predefinite di Xfce.</p>
+        <p xml:lang="ro">Soplos Files în aplicațiile implicite din Xfce.</p>
+        <p xml:lang="ru">Soplos Files в приложениях по умолчанию Xfce.</p>
+        <ul>
+          <li>In Xfce, choose Soplos Files from the list of file managers in the default applications.</li>
+          <li xml:lang="es">En Xfce, elige Soplos Files en la lista de gestores de archivos de las aplicaciones predeterminadas.</li>
+          <li xml:lang="fr">Dans Xfce, choisis Soplos Files dans la liste des gestionnaires de fichiers des applications par défaut.</li>
+          <li xml:lang="de">Wähle Soplos Files in Xfce aus der Liste der Dateiverwaltungen bei den Standardanwendungen.</li>
+          <li xml:lang="pt">No Xfce, escolhe o Soplos Files na lista de gestores de ficheiros das aplicações predefinidas.</li>
+          <li xml:lang="it">In Xfce, scegli Soplos Files nell'elenco dei gestori di file delle applicazioni predefinite.</li>
+          <li xml:lang="ro">În Xfce, alege Soplos Files din lista managerelor de fișiere de la aplicațiile implicite.</li>
+          <li xml:lang="ru">В Xfce выбери Soplos Files в списке файловых менеджеров в приложениях по умолчанию.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2027-01-01">
       <description>
         <p>Quick look with the space bar, documents seen with no office program, synchronized browsing, a log of what is done, and the whole side bar in the order you want.</p>
