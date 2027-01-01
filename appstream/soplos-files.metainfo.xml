@@ -95,6 +95,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-5" date="2027-01-01">
+      <description>
+        <p>Soplos Files has its own guide, and says more clearly why something cannot be deleted.</p>
+        <p xml:lang="es">Soplos Files tiene su propia guía y explica mejor por qué algo no se puede borrar.</p>
+        <p xml:lang="fr">Soplos Files a son propre guide et explique mieux pourquoi un élément ne peut pas être supprimé.</p>
+        <p xml:lang="de">Soplos Files hat eine eigene Anleitung und erklärt besser, warum sich etwas nicht löschen lässt.</p>
+        <p xml:lang="pt">O Soplos Files tem o seu próprio guia e explica melhor porque é que algo não se pode eliminar.</p>
+        <p xml:lang="it">Soplos Files ha la sua guida e spiega meglio perché qualcosa non si può eliminare.</p>
+        <p xml:lang="ro">Soplos Files are propriul ghid și explică mai bine de ce ceva nu poate fi șters.</p>
+        <p xml:lang="ru">У Soplos Files появилось своё руководство, и он понятнее объясняет, почему что-то нельзя удалить.</p>
+        <ul>
+          <li>Open the guide from the menu of the three dots or from the Help menu: a PDF with pictures, in 8 languages.</li>
+          <li xml:lang="es">Abre la guía desde el menú de los tres puntos o desde el menú Ayuda: un PDF con capturas, en 8 idiomas.</li>
+          <li xml:lang="fr">Ouvre le guide depuis le menu à trois points ou depuis le menu Aide : un PDF avec des captures, en 8 langues.</li>
+          <li xml:lang="de">Öffne die Anleitung über das Menü mit den drei Punkten oder das Menü Hilfe: ein PDF mit Bildern, in 8 Sprachen.</li>
+          <li xml:lang="pt">Abre o guia a partir do menu dos três pontos ou do menu Ajuda: um PDF com capturas, em 8 idiomas.</li>
+          <li xml:lang="it">Apri la guida dal menu dei tre puntini o dal menu Aiuto: un PDF con immagini, in 8 lingue.</li>
+          <li xml:lang="ro">Deschide ghidul din meniul cu trei puncte sau din meniul Ajutor: un PDF cu capturi, în 8 limbi.</li>
+          <li xml:lang="ru">Открой руководство из меню с тремя точками или из меню Справка: PDF с картинками на 8 языках.</li>
+          <li>If you cannot delete something because its folder is not yours, the message tells you so, and that you can do it as administrator.</li>
+          <li xml:lang="es">Si no puedes borrar algo porque su carpeta no es tuya, el mensaje te lo dice, y también que puedes hacerlo como administrador.</li>
+          <li xml:lang="fr">Si tu ne peux pas supprimer un élément parce que son dossier n'est pas à toi, le message te le dit, et t'indique que tu peux le faire en tant qu'administrateur.</li>
+          <li xml:lang="de">Wenn du etwas nicht löschen kannst, weil der Ordner dir nicht gehört, sagt dir die Meldung das, und auch, dass es als Administrator geht.</li>
+          <li xml:lang="pt">Se não podes eliminar algo porque a pasta não é tua, a mensagem diz-te isso, e também que o podes fazer como administrador.</li>
+          <li xml:lang="it">Se non puoi eliminare qualcosa perché la cartella non è tua, il messaggio te lo dice, e ti dice anche che puoi farlo come amministratore.</li>
+          <li xml:lang="ro">Dacă nu poți șterge ceva pentru că dosarul nu este al tău, mesajul îți spune asta și că o poți face ca administrator.</li>
+          <li xml:lang="ru">Если что-то нельзя удалить, потому что папка тебе не принадлежит, сообщение скажет об этом и о том, что это можно сделать от имени администратора.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-4" date="2027-01-01">
       <description>
         <p>The trash works from any partition, the space of each disk is in sight, and copies tell how long they have left.</p>
