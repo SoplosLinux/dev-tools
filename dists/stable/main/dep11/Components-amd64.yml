@@ -3,7 +3,142 @@ File: DEP-11
 Version: '1.0'
 Origin: "Soplos Dev Tools"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/dev-tools/main/media"
-Time: 20270101T182836
+Time: 20270101T220555
+---
+Type: desktop-application
+ID: "org.soplos.argos"
+Package: "argos-file-manager"
+Name:
+  C: "Argos File Manager"
+  de: "Argos File Manager"
+  es: "Argos File Manager"
+  fr: "Argos File Manager"
+  it: "Argos File Manager"
+  pt: "Argos File Manager"
+  ro: "Argos File Manager"
+  ru: "Argos File Manager"
+Summary:
+  C: "File manager"
+  de: "Dateiverwaltung"
+  es: "Gestor de archivos"
+  fr: "Gestionnaire de fichiers"
+  it: "Gestore di file"
+  pt: "Gestor de ficheiros"
+  ro: "Manager de fișiere"
+  ru: "Файловый менеджер"
+Description:
+  C: "<p>Argos File Manager browses and organises your files, with tabs, a split view, a preview panel, searching and many settings.</p>"
+  de: "<p>Argos File Manager durchsucht und ordnet deine Dateien, mit Tabs, geteilter Ansicht, Vorschau, Suche und vielen Einstellungen.</p>"
+  es: "<p>Argos File Manager permite explorar y organizar tus archivos, con pestañas, pantalla dividida, vista previa, búsqueda y muchos ajustes.</p>"
+  fr: "<p>Argos File Manager permet de parcourir et d'organiser tes fichiers, avec des onglets, une vue divisée, un aperçu, la recherche et de nombreux réglages.</p>"
+  it: "<p>Argos File Manager sfoglia e organizza i tuoi file, con schede, vista divisa, anteprima, ricerca e molte impostazioni.</p>"
+  pt: "<p>O Argos File Manager permite explorar e organizar os teus ficheiros, com separadores, vista dividida, pré-visualização, pesquisa e muitas definições.</p>"
+  ro: "<p>Argos File Manager răsfoiește și organizează fișierele tale, cu file, vizualizare divizată, previzualizare, căutare și multe setări.</p>"
+  ru: "<p>Argos File Manager позволяет просматривать и упорядочивать файлы: вкладки, разделённое окно, предпросмотр, поиск и много настроек.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "System"
+  - "FileTools"
+  - "FileManager"
+Icon:
+  cached:
+    - name: "argos-file-manager.png"
+      width: 48
+      height: 48
+    - name: "argos-file-manager.png"
+      width: 64
+      height: 64
+    - name: "argos-file-manager.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "argos-file-manager/icons/48x48/argos-file-manager.png"
+      width: 48
+      height: 48
+    - url: "argos-file-manager/icons/64x64/argos-file-manager.png"
+      width: 64
+      height: 64
+    - url: "argos-file-manager/icons/128x128/argos-file-manager.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "argos-file-manager.desktop"
+Screenshots:
+  - default: true
+    caption:
+      C: "Home folder in icon view"
+      de: "Persönlicher Ordner in der Symbolansicht"
+      es: "Carpeta personal en vista de iconos"
+      fr: "Dossier personnel en vue icônes"
+      it: "Cartella home nella vista a icone"
+      pt: "Pasta pessoal na vista de ícones"
+      ro: "Dosarul personal în vizualizarea cu pictograme"
+      ru: "Домашняя папка в виде значков"
+    source-image:
+      url: "argos-file-manager/screenshots/screenshot01.png"
+      width: 1040
+      height: 660
+  - caption:
+      C: "Folder tree in the side bar"
+      de: "Ordnerbaum in der Seitenleiste"
+      es: "Árbol de carpetas en la barra lateral"
+      fr: "Arborescence dans la barre latérale"
+      it: "Albero delle cartelle nella barra laterale"
+      pt: "Árvore de pastas na barra lateral"
+      ro: "Arborele de dosare în bara laterală"
+      ru: "Дерево папок на боковой панели"
+    source-image:
+      url: "argos-file-manager/screenshots/screenshot02.png"
+      width: 1040
+      height: 660
+  - caption:
+      C: "Terminal panel below the files"
+      de: "Terminalfeld unter den Dateien"
+      es: "Panel de terminal bajo los archivos"
+      fr: "Panneau de terminal sous les fichiers"
+      it: "Pannello terminale sotto i file"
+      pt: "Painel de terminal por baixo dos ficheiros"
+      ro: "Panoul de terminal sub fișiere"
+      ru: "Панель терминала под файлами"
+    source-image:
+      url: "argos-file-manager/screenshots/screenshot03.png"
+      width: 1040
+      height: 660
+  - caption:
+      C: "Split view with the function keys"
+      de: "Geteilte Ansicht mit den Funktionstasten"
+      es: "Pantalla dividida con las teclas de función"
+      fr: "Vue divisée avec les touches de fonction"
+      it: "Vista divisa con i tasti funzione"
+      pt: "Vista dividida com as teclas de função"
+      ro: "Vizualizare divizată cu tastele funcționale"
+      ru: "Разделённое окно с функциональными клавишами"
+    source-image:
+      url: "argos-file-manager/screenshots/screenshot04.png"
+      width: 1040
+      height: 660
+Releases:
+  - version: "1.0.0~1"
+    type: development
+    unix-timestamp: 1798761600
+    description:
+      C: "<p>Soplos Files is now called Argos File Manager. This is the first beta of its version 1.0.0.</p><ul><li>A new name and a new icon: a folder with the eye of Argos, the guardian that sees everything.</li><li>Installing it takes the place of Soplos Files. Your settings start from the beginning, and S3 buckets have to be added again.</li></ul>"
+      de: "<p>Soplos Files heißt jetzt Argos File Manager. Dies ist die erste Beta der Version 1.0.0.</p><ul><li>Ein neuer Name und ein neues Symbol: ein Ordner mit dem Auge von Argos, dem Wächter, der alles sieht.</li><li>Bei der Installation ersetzt es Soplos Files. Deine Einstellungen beginnen von vorn, und S3-Buckets musst du neu hinzufügen.</li></ul>"
+      es: "<p>Soplos Files pasa a llamarse Argos File Manager. Esta es la primera beta de su versión 1.0.0.</p><ul><li>Nombre nuevo e icono nuevo: una carpeta con el ojo de Argos, el guardián que todo lo ve.</li><li>Al instalarlo ocupa el lugar de Soplos Files. Tus ajustes empiezan de cero y tienes que volver a añadir los buckets S3.</li></ul>"
+      fr: "<p>Soplos Files s'appelle désormais Argos File Manager. Voici la première bêta de sa version 1.0.0.</p><ul><li>Un nouveau nom et une nouvelle icône : un dossier avec l'œil d'Argos, le gardien qui voit tout.</li><li>En l'installant, il remplace Soplos Files. Tes réglages repartent de zéro et tu dois ajouter à nouveau les buckets S3.</li></ul>"
+      it: "<p>Soplos Files ora si chiama Argos File Manager. Questa è la prima beta della versione 1.0.0.</p><ul><li>Un nuovo nome e una nuova icona: una cartella con l'occhio di Argo, il guardiano che vede tutto.</li><li>Installandolo prende il posto di Soplos Files. Le tue impostazioni ripartono da zero e devi aggiungere di nuovo i bucket S3.</li></ul>"
+      pt: "<p>O Soplos Files passa a chamar-se Argos File Manager. Esta é a primeira beta da versão 1.0.0.</p><ul><li>Um novo nome e um novo ícone: uma pasta com o olho de Argos, o guardião que tudo vê.</li><li>Ao instalá-lo, ocupa o lugar do Soplos Files. As tuas definições começam do zero e tens de voltar a adicionar os buckets S3.</li></ul>"
+      ro: "<p>Soplos Files se numește acum Argos File Manager. Aceasta este prima versiune beta a versiunii 1.0.0.</p><ul><li>Un nume nou și o pictogramă nouă: un dosar cu ochiul lui Argos, paznicul care vede tot.</li><li>La instalare ia locul lui Soplos Files. Setările tale pornesc de la zero și trebuie să adaugi din nou bucketurile S3.</li></ul>"
+      ru: "<p>Soplos Files теперь называется Argos File Manager. Это первая бета-версия выпуска 1.0.0.</p><ul><li>Новое имя и новый значок: папка с глазом Аргоса, стража, который видит всё.</li><li>При установке он заменяет Soplos Files. Твои настройки начнутся с нуля, а бакеты S3 нужно добавить заново.</li></ul>"
+ContentRating:
+  oars-1.1: {}
 ---
 Type: desktop-application
 ID: "org.soplos.archive"

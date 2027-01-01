@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.argos</id>
+  <pkgname>argos-file-manager</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <name>Argos File Manager</name>
+  <name xml:lang="es">Argos File Manager</name>
+  <name xml:lang="fr">Argos File Manager</name>
+  <name xml:lang="de">Argos File Manager</name>
+  <name xml:lang="pt">Argos File Manager</name>
+  <name xml:lang="it">Argos File Manager</name>
+  <name xml:lang="ro">Argos File Manager</name>
+  <name xml:lang="ru">Argos File Manager</name>
+
+  <summary>File manager</summary>
+  <summary xml:lang="es">Gestor de archivos</summary>
+  <summary xml:lang="fr">Gestionnaire de fichiers</summary>
+  <summary xml:lang="de">Dateiverwaltung</summary>
+  <summary xml:lang="pt">Gestor de ficheiros</summary>
+  <summary xml:lang="it">Gestore di file</summary>
+  <summary xml:lang="ro">Manager de fișiere</summary>
+  <summary xml:lang="ru">Файловый менеджер</summary>
+
+  <description>
+    <p>Argos File Manager browses and organises your files, with tabs, a split view, a preview panel, searching and many settings.</p>
+    <p xml:lang="es">Argos File Manager permite explorar y organizar tus archivos, con pestañas, pantalla dividida, vista previa, búsqueda y muchos ajustes.</p>
+    <p xml:lang="fr">Argos File Manager permet de parcourir et d'organiser tes fichiers, avec des onglets, une vue divisée, un aperçu, la recherche et de nombreux réglages.</p>
+    <p xml:lang="de">Argos File Manager durchsucht und ordnet deine Dateien, mit Tabs, geteilter Ansicht, Vorschau, Suche und vielen Einstellungen.</p>
+    <p xml:lang="pt">O Argos File Manager permite explorar e organizar os teus ficheiros, com separadores, vista dividida, pré-visualização, pesquisa e muitas definições.</p>
+    <p xml:lang="it">Argos File Manager sfoglia e organizza i tuoi file, con schede, vista divisa, anteprima, ricerca e molte impostazioni.</p>
+    <p xml:lang="ro">Argos File Manager răsfoiește și organizează fișierele tale, cu file, vizualizare divizată, previzualizare, căutare și multe setări.</p>
+    <p xml:lang="ru">Argos File Manager позволяет просматривать и упорядочивать файлы: вкладки, разделённое окно, предпросмотр, поиск и много настроек.</p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>FileTools</category>
+    <category>FileManager</category>
+  </categories>
+  <launchable type="desktop-id">argos-file-manager.desktop</launchable>
+  <url type="homepage">https://soplos.org</url>
+  <content_rating type="oars-1.1"/>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Home folder in icon view</caption>
+      <caption xml:lang="es">Carpeta personal en vista de iconos</caption>
+      <caption xml:lang="fr">Dossier personnel en vue icônes</caption>
+      <caption xml:lang="de">Persönlicher Ordner in der Symbolansicht</caption>
+      <caption xml:lang="pt">Pasta pessoal na vista de ícones</caption>
+      <caption xml:lang="it">Cartella home nella vista a icone</caption>
+      <caption xml:lang="ro">Dosarul personal în vizualizarea cu pictograme</caption>
+      <caption xml:lang="ru">Домашняя папка в виде значков</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Folder tree in the side bar</caption>
+      <caption xml:lang="es">Árbol de carpetas en la barra lateral</caption>
+      <caption xml:lang="fr">Arborescence dans la barre latérale</caption>
+      <caption xml:lang="de">Ordnerbaum in der Seitenleiste</caption>
+      <caption xml:lang="pt">Árvore de pastas na barra lateral</caption>
+      <caption xml:lang="it">Albero delle cartelle nella barra laterale</caption>
+      <caption xml:lang="ro">Arborele de dosare în bara laterală</caption>
+      <caption xml:lang="ru">Дерево папок на боковой панели</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Terminal panel below the files</caption>
+      <caption xml:lang="es">Panel de terminal bajo los archivos</caption>
+      <caption xml:lang="fr">Panneau de terminal sous les fichiers</caption>
+      <caption xml:lang="de">Terminalfeld unter den Dateien</caption>
+      <caption xml:lang="pt">Painel de terminal por baixo dos ficheiros</caption>
+      <caption xml:lang="it">Pannello terminale sotto i file</caption>
+      <caption xml:lang="ro">Panoul de terminal sub fișiere</caption>
+      <caption xml:lang="ru">Панель терминала под файлами</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-files/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Split view with the function keys</caption>
+      <caption xml:lang="es">Pantalla dividida con las teclas de función</caption>
+      <caption xml:lang="fr">Vue divisée avec les touches de fonction</caption>
+      <caption xml:lang="de">Geteilte Ansicht mit den Funktionstasten</caption>
+      <caption xml:lang="pt">Vista dividida com as teclas de função</caption>
+      <caption xml:lang="it">Vista divisa con i tasti funzione</caption>
+      <caption xml:lang="ro">Vizualizare divizată cu tastele funcționale</caption>
+      <caption xml:lang="ru">Разделённое окно с функциональными клавишами</caption>
+    </screenshot>
+  </screenshots>
+
+  <!-- The versions of Soplos Files, up to 3.0.0-5, are in CHANGELOG.md and, in the 8 languages, in
+       org.soplos.files.metainfo.xml, next to this file. Here they would pass for newer ones. -->
+  <releases>
+    <release version="1.0.0~1" date="2027-01-01" type="development">
+      <description>
+        <p>Soplos Files is now called Argos File Manager. This is the first beta of its version 1.0.0.</p>
+        <p xml:lang="es">Soplos Files pasa a llamarse Argos File Manager. Esta es la primera beta de su versión 1.0.0.</p>
+        <p xml:lang="fr">Soplos Files s'appelle désormais Argos File Manager. Voici la première bêta de sa version 1.0.0.</p>
+        <p xml:lang="de">Soplos Files heißt jetzt Argos File Manager. Dies ist die erste Beta der Version 1.0.0.</p>
+        <p xml:lang="pt">O Soplos Files passa a chamar-se Argos File Manager. Esta é a primeira beta da versão 1.0.0.</p>
+        <p xml:lang="it">Soplos Files ora si chiama Argos File Manager. Questa è la prima beta della versione 1.0.0.</p>
+        <p xml:lang="ro">Soplos Files se numește acum Argos File Manager. Aceasta este prima versiune beta a versiunii 1.0.0.</p>
+        <p xml:lang="ru">Soplos Files теперь называется Argos File Manager. Это первая бета-версия выпуска 1.0.0.</p>
+        <ul>
+          <li>A new name and a new icon: a folder with the eye of Argos, the guardian that sees everything.</li>
+          <li xml:lang="es">Nombre nuevo e icono nuevo: una carpeta con el ojo de Argos, el guardián que todo lo ve.</li>
+          <li xml:lang="fr">Un nouveau nom et une nouvelle icône : un dossier avec l'œil d'Argos, le gardien qui voit tout.</li>
+          <li xml:lang="de">Ein neuer Name und ein neues Symbol: ein Ordner mit dem Auge von Argos, dem Wächter, der alles sieht.</li>
+          <li xml:lang="pt">Um novo nome e um novo ícone: uma pasta com o olho de Argos, o guardião que tudo vê.</li>
+          <li xml:lang="it">Un nuovo nome e una nuova icona: una cartella con l'occhio di Argo, il guardiano che vede tutto.</li>
+          <li xml:lang="ro">Un nume nou și o pictogramă nouă: un dosar cu ochiul lui Argos, paznicul care vede tot.</li>
+          <li xml:lang="ru">Новое имя и новый значок: папка с глазом Аргоса, стража, который видит всё.</li>
+          <li>Installing it takes the place of Soplos Files. Your settings start from the beginning, and S3 buckets have to be added again.</li>
+          <li xml:lang="es">Al instalarlo ocupa el lugar de Soplos Files. Tus ajustes empiezan de cero y tienes que volver a añadir los buckets S3.</li>
+          <li xml:lang="fr">En l'installant, il remplace Soplos Files. Tes réglages repartent de zéro et tu dois ajouter à nouveau les buckets S3.</li>
+          <li xml:lang="de">Bei der Installation ersetzt es Soplos Files. Deine Einstellungen beginnen von vorn, und S3-Buckets musst du neu hinzufügen.</li>
+          <li xml:lang="pt">Ao instalá-lo, ocupa o lugar do Soplos Files. As tuas definições começam do zero e tens de voltar a adicionar os buckets S3.</li>
+          <li xml:lang="it">Installandolo prende il posto di Soplos Files. Le tue impostazioni ripartono da zero e devi aggiungere di nuovo i bucket S3.</li>
+          <li xml:lang="ro">La instalare ia locul lui Soplos Files. Setările tale pornesc de la zero și trebuie să adaugi din nou bucketurile S3.</li>
+          <li xml:lang="ru">При установке он заменяет Soplos Files. Твои настройки начнутся с нуля, а бакеты S3 нужно добавить заново.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

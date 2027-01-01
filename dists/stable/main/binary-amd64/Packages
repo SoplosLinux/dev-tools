@@ -1,3 +1,23 @@
+Package: argos-file-manager
+Version: 1.0.0~1
+Architecture: amd64
+Installed-Size: 17792
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, poppler-utils, 7zip, tar, xz-utils, zstd, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: 7zip-rar, gvfs-backends, gvfs-fuse, ffmpegthumbnailer, rclone, fuse3, libsecret-tools
+Conflicts: soplos-files
+Replaces: soplos-files
+Priority: optional
+Section: utils
+Filename: pool/main/a/argos-file-manager/argos-file-manager_1.0.0~1_amd64.deb
+Size: 8061404
+SHA256: b31ac23507a53898d426240f35f12815a8a52f5f310b1c6193fd32b6109f7a62
+SHA1: 90f48e39ef45310e7d8af41ffbb07e8a61a21c22
+MD5sum: e9ab5d058742a6f8aa1a5ef68d012b8f
+Description: File manager for Soplos Linux
+ File manager with tabs, split view, preview panel, search in subfolders, thumbnails and network browsing.
+
 Package: soplos-archive
 Version: 3.0.0-3
 Architecture: amd64
