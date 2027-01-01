@@ -95,6 +95,108 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-2" date="2027-01-01">
+      <description>
+        <p>Quick look with the space bar, documents seen with no office program, synchronized browsing, a log of what is done, and the whole side bar in the order you want.</p>
+        <p xml:lang="es">Vista rápida con la barra espaciadora, documentos sin programa de oficina, navegación sincronizada, un registro de lo que se hace y toda la barra lateral en el orden que quieras.</p>
+        <p xml:lang="fr">Coup d'œil avec la barre d'espace, documents visibles sans programme de bureautique, navigation synchronisée, un journal de ce qui est fait et tout le panneau latéral dans l'ordre que tu veux.</p>
+        <p xml:lang="de">Schnellansicht mit der Leertaste, Dokumente ohne Büroprogramm ansehen, synchrones Navigieren, ein Protokoll der Vorgänge und die ganze Seitenleiste in deiner Reihenfolge.</p>
+        <p xml:lang="pt">Vista rápida com a barra de espaço, documentos sem programa de escritório, navegação sincronizada, um registo do que é feito e toda a barra lateral pela ordem que quiseres.</p>
+        <p xml:lang="it">Vista rapida con la barra spaziatrice, documenti visibili senza programma per ufficio, navigazione sincronizzata, un registro di ciò che viene fatto e tutta la barra laterale nell'ordine che vuoi.</p>
+        <p xml:lang="ro">Vizualizare rapidă cu bara de spațiu, documente fără program de birou, navigare sincronizată, un jurnal cu ce se face și toată bara laterală în ordinea dorită.</p>
+        <p xml:lang="ru">Быстрый просмотр по пробелу, документы без офисной программы, синхронная навигация, журнал действий и вся боковая панель в нужном тебе порядке.</p>
+        <ul>
+          <li>Press the space bar for a quick look at pictures, video, audio, PDF and text without opening another program.</li>
+          <li xml:lang="es">Pulsa la barra espaciadora para echar un vistazo a imágenes, vídeo, audio, PDF y texto sin abrir otro programa.</li>
+          <li xml:lang="fr">Appuie sur la barre d'espace pour jeter un coup d'œil aux images, vidéos, sons, PDF et textes sans ouvrir un autre programme.</li>
+          <li xml:lang="de">Drücke die Leertaste für einen schnellen Blick auf Bilder, Videos, Audio, PDF und Text, ohne ein anderes Programm zu öffnen.</li>
+          <li xml:lang="pt">Prime a barra de espaço para ver rapidamente imagens, vídeo, áudio, PDF e texto sem abrir outro programa.</li>
+          <li xml:lang="it">Premi la barra spaziatrice per dare un'occhiata a immagini, video, audio, PDF e testo senza aprire un altro programma.</li>
+          <li xml:lang="ro">Apasă bara de spațiu pentru a arunca o privire la imagini, video, audio, PDF și text fără a deschide alt program.</li>
+          <li xml:lang="ru">Нажми пробел, чтобы быстро посмотреть изображения, видео, аудио, PDF и текст, не открывая другую программу.</li>
+          <li>Preview LibreOffice, Word, Excel and PowerPoint documents with no office program installed.</li>
+          <li xml:lang="es">Previsualiza documentos de LibreOffice, Word, Excel y PowerPoint sin tener ningún programa de oficina instalado.</li>
+          <li xml:lang="fr">Prévisualise les documents LibreOffice, Word, Excel et PowerPoint sans aucun programme de bureautique installé.</li>
+          <li xml:lang="de">Sieh dir eine Vorschau von LibreOffice-, Word-, Excel- und PowerPoint-Dokumenten an, ganz ohne installiertes Büroprogramm.</li>
+          <li xml:lang="pt">Pré-visualiza documentos do LibreOffice, Word, Excel e PowerPoint sem nenhum programa de escritório instalado.</li>
+          <li xml:lang="it">Guarda l'anteprima dei documenti di LibreOffice, Word, Excel e PowerPoint senza alcun programma per ufficio installato.</li>
+          <li xml:lang="ro">Previzualizează documente LibreOffice, Word, Excel și PowerPoint fără niciun program de birou instalat.</li>
+          <li xml:lang="ru">Просматривай документы LibreOffice, Word, Excel и PowerPoint без установленных офисных программ.</li>
+          <li>With the window split, link both views to go through a local folder and that of a server together.</li>
+          <li xml:lang="es">Con la ventana dividida, enlaza las dos vistas para recorrer a la vez una carpeta local y la de un servidor.</li>
+          <li xml:lang="fr">Avec la fenêtre divisée, lie les deux vues pour parcourir ensemble un dossier local et celui d'un serveur.</li>
+          <li xml:lang="de">Verknüpfe bei geteiltem Fenster beide Ansichten, um einen lokalen Ordner und den eines Servers gemeinsam zu durchgehen.</li>
+          <li xml:lang="pt">Com a janela dividida, liga as duas vistas para percorrer em conjunto uma pasta local e a de um servidor.</li>
+          <li xml:lang="it">Con la finestra divisa, collega le due viste per scorrere insieme una cartella locale e quella di un server.</li>
+          <li xml:lang="ro">Cu fereastra împărțită, leagă cele două vederi pentru a parcurge împreună un dosar local și cel al unui server.</li>
+          <li xml:lang="ru">В разделённом окне свяжи обе панели, чтобы вместе проходить по локальной папке и папке сервера.</li>
+          <li>With the window split, the details view starts with a [..] row to go to the folder above.</li>
+          <li xml:lang="es">Con la ventana dividida, la vista de detalles empieza con una fila [..] para subir a la carpeta superior.</li>
+          <li xml:lang="fr">Avec la fenêtre divisée, la vue détails commence par une ligne [..] pour remonter au dossier parent.</li>
+          <li xml:lang="de">Bei geteiltem Fenster beginnt die Detailansicht mit einer Zeile [..], die zum übergeordneten Ordner führt.</li>
+          <li xml:lang="pt">Com a janela dividida, a vista de detalhes começa com uma linha [..] para subir à pasta superior.</li>
+          <li xml:lang="it">Con la finestra divisa, la vista dettagli inizia con una riga [..] per salire alla cartella superiore.</li>
+          <li xml:lang="ro">Cu fereastra împărțită, vederea cu detalii începe cu un rând [..] pentru a urca la dosarul superior.</li>
+          <li xml:lang="ru">В разделённом окне подробный вид начинается со строки [..] для перехода в родительскую папку.</li>
+          <li>The log, beside the terminal, shows each file copied, moved or deleted and the servers you connect to. It opens with Ctrl+Shift+L.</li>
+          <li xml:lang="es">El registro, junto al terminal, muestra cada archivo copiado, movido o borrado y los servidores a los que te conectas. Se abre con Ctrl+Shift+L.</li>
+          <li xml:lang="fr">Le journal, à côté du terminal, montre chaque fichier copié, déplacé ou supprimé et les serveurs auxquels tu te connectes. Il s'ouvre avec Ctrl+Shift+L.</li>
+          <li xml:lang="de">Das Protokoll neben dem Terminal zeigt jede kopierte, verschobene oder gelöschte Datei und die Server, mit denen du dich verbindest. Du öffnest es mit Ctrl+Shift+L.</li>
+          <li xml:lang="pt">O registo, ao lado do terminal, mostra cada ficheiro copiado, movido ou eliminado e os servidores a que te ligas. Abre-se com Ctrl+Shift+L.</li>
+          <li xml:lang="it">Il registro, accanto al terminale, mostra ogni file copiato, spostato o eliminato e i server a cui ti connetti. Si apre con Ctrl+Shift+L.</li>
+          <li xml:lang="ro">Jurnalul, lângă terminal, arată fiecare fișier copiat, mutat sau șters și serverele la care te conectezi. Se deschide cu Ctrl+Shift+L.</li>
+          <li xml:lang="ru">Журнал рядом с терминалом показывает каждый скопированный, перемещённый или удалённый файл и серверы, к которым ты подключаешься. Он открывается по Ctrl+Shift+L.</li>
+          <li>Edit the text files of a server in the preview panel.</li>
+          <li xml:lang="es">Edita los archivos de texto de un servidor en el panel de vista previa.</li>
+          <li xml:lang="fr">Modifie les fichiers texte d'un serveur dans le panneau d'aperçu.</li>
+          <li xml:lang="de">Bearbeite die Textdateien eines Servers im Vorschaubereich.</li>
+          <li xml:lang="pt">Edita os ficheiros de texto de um servidor no painel de pré-visualização.</li>
+          <li xml:lang="it">Modifica i file di testo di un server nel pannello di anteprima.</li>
+          <li xml:lang="ro">Editează fișierele text ale unui server în panoul de previzualizare.</li>
+          <li xml:lang="ru">Редактируй текстовые файлы сервера на панели предпросмотра.</li>
+          <li>With the window split, F3 shows a file in the side panel and F4 edits it there. In the settings you can choose other programs.</li>
+          <li xml:lang="es">Con la ventana dividida, F3 muestra un archivo en el panel lateral y F4 lo edita ahí. En los ajustes puedes elegir otros programas.</li>
+          <li xml:lang="fr">Avec la fenêtre divisée, F3 affiche un fichier dans le panneau latéral et F4 l'y modifie. Tu peux choisir d'autres programmes dans les paramètres.</li>
+          <li xml:lang="de">Bei geteiltem Fenster zeigt F3 eine Datei im Seitenbereich und F4 bearbeitet sie dort. In den Einstellungen kannst du andere Programme wählen.</li>
+          <li xml:lang="pt">Com a janela dividida, F3 mostra um ficheiro no painel lateral e F4 edita-o aí. Nas definições podes escolher outros programas.</li>
+          <li xml:lang="it">Con la finestra divisa, F3 mostra un file nel pannello laterale e F4 lo modifica lì. Nelle impostazioni puoi scegliere altri programmi.</li>
+          <li xml:lang="ro">Cu fereastra împărțită, F3 arată un fișier în panoul lateral, iar F4 îl editează acolo. În setări poți alege alte programe.</li>
+          <li xml:lang="ru">В разделённом окне F3 показывает файл на боковой панели, а F4 редактирует его там. В настройках можно выбрать другие программы.</li>
+          <li>The arrows that unfold a folder in the details view are now off. Turn them on with "Expandable folders" in the settings.</li>
+          <li xml:lang="es">Las flechas para desplegar carpetas en la vista de detalles vienen ahora desactivadas. Actívalas en los ajustes con "Carpetas desplegables".</li>
+          <li xml:lang="fr">Les flèches qui déplient un dossier dans la vue détails sont maintenant désactivées. Active-les dans les paramètres avec "Dossiers dépliables".</li>
+          <li xml:lang="de">Die Pfeile zum Aufklappen von Ordnern in der Detailansicht sind jetzt ausgeschaltet. Schalte sie in den Einstellungen mit "Aufklappbare Ordner" ein.</li>
+          <li xml:lang="pt">As setas para expandir pastas na vista de detalhes vêm agora desativadas. Ativa-as nas definições com "Pastas expansíveis".</li>
+          <li xml:lang="it">Le frecce per espandere le cartelle nella vista dettagli ora sono disattivate. Attivale nelle impostazioni con "Cartelle espandibili".</li>
+          <li xml:lang="ro">Săgețile care extind un dosar în vederea cu detalii sunt acum dezactivate. Activează-le în setări cu "Dosare extensibile".</li>
+          <li xml:lang="ru">Стрелки, раскрывающие папки в подробном виде, теперь отключены. Включи их в настройках: "Раскрываемые папки".</li>
+          <li>What is copied to a server is checked once it is there.</li>
+          <li xml:lang="es">Lo que se copia a un servidor se comprueba una vez allí.</li>
+          <li xml:lang="fr">Ce qui est copié vers un serveur est vérifié une fois arrivé.</li>
+          <li xml:lang="de">Was auf einen Server kopiert wird, wird dort nach der Ankunft geprüft.</li>
+          <li xml:lang="pt">O que é copiado para um servidor é verificado depois de lá chegar.</li>
+          <li xml:lang="it">Ciò che viene copiato su un server viene controllato una volta arrivato.</li>
+          <li xml:lang="ro">Ce se copiază pe un server este verificat după ce ajunge acolo.</li>
+          <li xml:lang="ru">То, что копируется на сервер, проверяется после передачи.</li>
+          <li>Drag the items of any section of the side bar to change their order. Disks and servers keep their place when they are not there.</li>
+          <li xml:lang="es">Arrastra los elementos de cualquier sección de la barra lateral para cambiar su orden. Los discos y servidores conservan su sitio cuando no están.</li>
+          <li xml:lang="fr">Fais glisser les éléments de chaque section du panneau latéral pour changer leur ordre. Les disques et serveurs gardent leur place quand ils sont absents.</li>
+          <li xml:lang="de">Ziehe die Einträge jedes Abschnitts der Seitenleiste, um ihre Reihenfolge zu ändern. Datenträger und Server behalten ihren Platz, auch wenn sie nicht da sind.</li>
+          <li xml:lang="pt">Arrasta os elementos de qualquer secção da barra lateral para mudar a sua ordem. Os discos e servidores mantêm o seu lugar quando não estão.</li>
+          <li xml:lang="it">Trascina gli elementi di ogni sezione della barra laterale per cambiarne l'ordine. Dischi e server mantengono il loro posto quando non ci sono.</li>
+          <li xml:lang="ro">Trage elementele din orice secțiune a barei laterale pentru a le schimba ordinea. Discurile și serverele își păstrează locul când lipsesc.</li>
+          <li xml:lang="ru">Перетаскивай элементы любого раздела боковой панели, чтобы изменить их порядок. Диски и серверы сохраняют своё место, когда их нет.</li>
+          <li>Removable devices have a section of their own.</li>
+          <li xml:lang="es">Los dispositivos extraíbles tienen su propia sección.</li>
+          <li xml:lang="fr">Les périphériques amovibles ont leur propre section.</li>
+          <li xml:lang="de">Wechseldatenträger haben einen eigenen Abschnitt.</li>
+          <li xml:lang="pt">Os dispositivos amovíveis têm a sua própria secção.</li>
+          <li xml:lang="it">I dispositivi rimovibili hanno una sezione propria.</li>
+          <li xml:lang="ro">Dispozitivele amovibile au o secțiune proprie.</li>
+          <li xml:lang="ru">У съёмных устройств есть свой раздел.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-30">
       <description>
         <p>Places and bookmarks in the order you want, and rar is no longer required.</p>
