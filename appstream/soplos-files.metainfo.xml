@@ -95,6 +95,100 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-4" date="2027-01-01">
+      <description>
+        <p>The trash works from any partition, the space of each disk is in sight, and copies tell how long they have left.</p>
+        <p xml:lang="es">La papelera funciona desde cualquier partición, el espacio de cada disco está a la vista y las copias dicen cuánto les queda.</p>
+        <p xml:lang="fr">La corbeille fonctionne depuis n'importe quelle partition, l'espace de chaque disque est visible et les copies indiquent le temps restant.</p>
+        <p xml:lang="de">Der Papierkorb funktioniert von jeder Partition aus, der Platz jedes Datenträgers ist sichtbar und Kopiervorgänge zeigen die Restzeit.</p>
+        <p xml:lang="pt">O lixo funciona a partir de qualquer partição, o espaço de cada disco está à vista e as cópias dizem quanto tempo falta.</p>
+        <p xml:lang="it">Il cestino funziona da qualsiasi partizione, lo spazio di ogni disco è in vista e le copie dicono quanto manca.</p>
+        <p xml:lang="ro">Coșul funcționează de pe orice partiție, spațiul fiecărui disc este la vedere, iar copierile arată cât timp mai este.</p>
+        <p xml:lang="ru">Корзина работает с любого раздела, место на каждом диске на виду, а при копировании видно оставшееся время.</p>
+        <ul>
+          <li>Move to the trash your files of another partition, restore them and undo it.</li>
+          <li xml:lang="es">Mueve a la papelera tus archivos de otra partición, restáuralos y deshazlo.</li>
+          <li xml:lang="fr">Mets à la corbeille tes fichiers d'une autre partition, restaure-les et annule l'action.</li>
+          <li xml:lang="de">Verschiebe deine Dateien von einer anderen Partition in den Papierkorb, stelle sie wieder her und mache es rückgängig.</li>
+          <li xml:lang="pt">Move para o lixo os teus ficheiros de outra partição, restaura-os e anula a ação.</li>
+          <li xml:lang="it">Sposta nel cestino i tuoi file di un'altra partizione, ripristinali e annulla l'operazione.</li>
+          <li xml:lang="ro">Mută în coș fișierele tale de pe altă partiție, restaurează-le și anulează acțiunea.</li>
+          <li xml:lang="ru">Перемещай в корзину свои файлы с другого раздела, восстанавливай их и отменяй действие.</li>
+          <li>What you copy or move is left selected and in sight where it arrives, also with the window split.</li>
+          <li xml:lang="es">Lo que copias o mueves queda seleccionado y a la vista donde llega, también con la ventana dividida.</li>
+          <li xml:lang="fr">Ce que tu copies ou déplaces reste sélectionné et visible à l'arrivée, même avec la fenêtre divisée.</li>
+          <li xml:lang="de">Was du kopierst oder verschiebst, ist am Ziel ausgewählt und sichtbar, auch bei geteiltem Fenster.</li>
+          <li xml:lang="pt">O que copias ou moves fica selecionado e à vista no destino, também com a janela dividida.</li>
+          <li xml:lang="it">Ciò che copi o sposti resta selezionato e in vista dove arriva, anche con la finestra divisa.</li>
+          <li xml:lang="ro">Ce copiezi sau muți rămâne selectat și la vedere acolo unde ajunge, chiar și cu fereastra împărțită.</li>
+          <li xml:lang="ru">То, что ты копируешь или перемещаешь, остаётся выделенным и на виду в месте назначения, даже если окно разделено.</li>
+          <li>See the speed and the time left of a copy, and a notification when the window is not in front.</li>
+          <li xml:lang="es">Mira la velocidad y el tiempo que le queda a una copia, y una notificación cuando la ventana no está delante.</li>
+          <li xml:lang="fr">Vois la vitesse et le temps restant d'une copie, et une notification quand la fenêtre n'est pas au premier plan.</li>
+          <li xml:lang="de">Sieh Geschwindigkeit und Restzeit eines Kopiervorgangs und eine Benachrichtigung, wenn das Fenster nicht im Vordergrund ist.</li>
+          <li xml:lang="pt">Vê a velocidade e o tempo que falta a uma cópia, e uma notificação quando a janela não está à frente.</li>
+          <li xml:lang="it">Guarda la velocità e il tempo rimanente di una copia, e una notifica quando la finestra non è in primo piano.</li>
+          <li xml:lang="ro">Vezi viteza și timpul rămas al unei copieri, și o notificare când fereastra nu este în față.</li>
+          <li xml:lang="ru">Смотри скорость и оставшееся время копирования, а если окно не на переднем плане, придёт уведомление.</li>
+          <li>A bar under each mounted disk shows the space used.</li>
+          <li xml:lang="es">Una barra debajo de cada disco montado muestra el espacio ocupado.</li>
+          <li xml:lang="fr">Une barre sous chaque disque monté montre l'espace utilisé.</li>
+          <li xml:lang="de">Ein Balken unter jedem eingehängten Datenträger zeigt den belegten Platz.</li>
+          <li xml:lang="pt">Uma barra por baixo de cada disco montado mostra o espaço ocupado.</li>
+          <li xml:lang="it">Una barra sotto ogni disco montato mostra lo spazio occupato.</li>
+          <li xml:lang="ro">O bară sub fiecare disc montat arată spațiul ocupat.</li>
+          <li xml:lang="ru">Полоса под каждым подключённым диском показывает занятое место.</li>
+          <li>See and change the permissions, the owner and the group of what you open as administrator.</li>
+          <li xml:lang="es">Mira y cambia los permisos, el propietario y el grupo de lo que abres como administrador.</li>
+          <li xml:lang="fr">Vois et modifie les permissions, le propriétaire et le groupe de ce que tu ouvres en tant qu'administrateur.</li>
+          <li xml:lang="de">Sieh und ändere Zugriffsrechte, Besitzer und Gruppe von allem, was du als Administrator öffnest.</li>
+          <li xml:lang="pt">Vê e altera as permissões, o proprietário e o grupo do que abres como administrador.</li>
+          <li xml:lang="it">Guarda e cambia i permessi, il proprietario e il gruppo di ciò che apri come amministratore.</li>
+          <li xml:lang="ro">Vezi și schimbă permisiunile, proprietarul și grupul pentru ce deschizi ca administrator.</li>
+          <li xml:lang="ru">Смотри и меняй права доступа, владельца и группу того, что открываешь от имени администратора.</li>
+          <li>A warning before entering as administrator, and the password is asked only once.</li>
+          <li xml:lang="es">Una advertencia antes de entrar como administrador, y la contraseña se pide una sola vez.</li>
+          <li xml:lang="fr">Un avertissement avant d'entrer en tant qu'administrateur, et le mot de passe n'est demandé qu'une seule fois.</li>
+          <li xml:lang="de">Eine Warnung, bevor du als Administrator öffnest, und das Passwort wird nur einmal abgefragt.</li>
+          <li xml:lang="pt">Um aviso antes de entrares como administrador, e a palavra-passe é pedida uma só vez.</li>
+          <li xml:lang="it">Un avviso prima di entrare come amministratore, e la password viene chiesta una sola volta.</li>
+          <li xml:lang="ro">Un avertisment înainte de a intra ca administrator, iar parola se cere o singură dată.</li>
+          <li xml:lang="ru">Предупреждение перед входом от имени администратора, а пароль запрашивается только один раз.</li>
+          <li>Open Soplos Sys Cleaner from the menu of the trash, or from the free space in the full width status bar.</li>
+          <li xml:lang="es">Abre Soplos Sys Cleaner desde el menú de la papelera, o desde el espacio libre en la barra de estado a todo lo ancho.</li>
+          <li xml:lang="fr">Ouvre Soplos Sys Cleaner depuis le menu de la corbeille, ou depuis l'espace libre dans la barre d'état pleine largeur.</li>
+          <li xml:lang="de">Öffne Soplos Sys Cleaner über das Menü des Papierkorbs oder über den freien Platz in der Statusleiste mit voller Breite.</li>
+          <li xml:lang="pt">Abre o Soplos Sys Cleaner a partir do menu do lixo, ou do espaço livre na barra de estado a toda a largura.</li>
+          <li xml:lang="it">Apri Soplos Sys Cleaner dal menu del cestino, o dallo spazio libero nella barra di stato a tutta larghezza.</li>
+          <li xml:lang="ro">Deschide Soplos Sys Cleaner din meniul coșului sau din spațiul liber din bara de stare pe toată lățimea.</li>
+          <li xml:lang="ru">Открывай Soplos Sys Cleaner из меню корзины или через свободное место в строке состояния во всю ширину.</li>
+          <li>In Vega, other programs open and save files with the side bar, the network and the views of Soplos Files.</li>
+          <li xml:lang="es">En Vega, los demás programas abren y guardan archivos con la barra lateral, la red y las vistas de Soplos Files.</li>
+          <li xml:lang="fr">Dans Vega, les autres programmes ouvrent et enregistrent des fichiers avec le panneau latéral, le réseau et les vues de Soplos Files.</li>
+          <li xml:lang="de">In Vega öffnen und speichern andere Programme Dateien mit der Seitenleiste, dem Netzwerk und den Ansichten von Soplos Files.</li>
+          <li xml:lang="pt">No Vega, os outros programas abrem e guardam ficheiros com a barra lateral, a rede e as vistas do Soplos Files.</li>
+          <li xml:lang="it">In Vega, gli altri programmi aprono e salvano file con la barra laterale, la rete e le viste di Soplos Files.</li>
+          <li xml:lang="ro">În Vega, celelalte programe deschid și salvează fișiere cu bara laterală, rețeaua și vederile din Soplos Files.</li>
+          <li xml:lang="ru">В Vega другие программы открывают и сохраняют файлы с боковой панелью, сетью и видами Soplos Files.</li>
+          <li>Saving over a file that is already there asks first.</li>
+          <li xml:lang="es">Antes de guardar encima de un archivo que ya existe, te pregunta.</li>
+          <li xml:lang="fr">Avant d'enregistrer par-dessus un fichier existant, il te demande confirmation.</li>
+          <li xml:lang="de">Bevor eine vorhandene Datei überschrieben wird, wirst du gefragt.</li>
+          <li xml:lang="pt">Antes de guardar por cima de um ficheiro que já existe, pergunta-te.</li>
+          <li xml:lang="it">Prima di salvare sopra un file già esistente, te lo chiede.</li>
+          <li xml:lang="ro">Înainte de a salva peste un fișier existent, te întreabă.</li>
+          <li xml:lang="ru">Перед сохранением поверх существующего файла программа спросит тебя.</li>
+          <li>The selected text has the colour of Soplos Files with any GTK theme.</li>
+          <li xml:lang="es">El texto seleccionado tiene el color de Soplos Files con cualquier tema de GTK.</li>
+          <li xml:lang="fr">Le texte sélectionné a la couleur de Soplos Files avec n'importe quel thème GTK.</li>
+          <li xml:lang="de">Ausgewählter Text hat mit jedem GTK-Thema die Farbe von Soplos Files.</li>
+          <li xml:lang="pt">O texto selecionado tem a cor do Soplos Files com qualquer tema GTK.</li>
+          <li xml:lang="it">Il testo selezionato ha il colore di Soplos Files con qualsiasi tema GTK.</li>
+          <li xml:lang="ro">Textul selectat are culoarea Soplos Files cu orice temă GTK.</li>
+          <li xml:lang="ru">Выделенный текст имеет цвет Soplos Files с любой темой GTK.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2027-01-01">
       <description>
         <p>Soplos Files in the default applications of Xfce.</p>
