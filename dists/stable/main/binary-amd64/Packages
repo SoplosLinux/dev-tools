@@ -50,24 +50,6 @@ MD5sum: 0c5875d6a3e79f69be898c5a8ae881f7
 Description: Text and code editor for Soplos Linux
  Text and code editor with tabs, syntax highlighting and search in folders.
 
-Package: soplos-files
-Version: 3.0.0-4
-Architecture: amd64
-Installed-Size: 16435
-Maintainer: Sergi Perich <info@soploslinux.com>
-Homepage: https://soplos.org
-Depends: pkexec, poppler-utils, 7zip, tar, xz-utils, zstd, libwebkit2gtk-4.1-0, libgtk-3-0
-Recommends: 7zip-rar, gvfs-backends, gvfs-fuse, ffmpegthumbnailer, rclone, fuse3, libsecret-tools
-Priority: optional
-Section: utils
-Filename: pool/main/s/soplos-files/soplos-files_3.0.0-4_amd64.deb
-Size: 4779764
-SHA256: f55c652e0fa049a8e423e092e7f447830ff178ae37cc2721944cc9485a028c4b
-SHA1: d47ed2eb4e241cb3888be899d781e61ba8ee6c2f
-MD5sum: c0d7072c69974d2b39717e99b272bd62
-Description: File manager for Soplos Linux
- File manager with tabs, split view, preview panel, search in subfolders, thumbnails and network browsing.
-
 Package: soplos-iso-builder
 Version: 3.0.0-6
 Architecture: amd64
